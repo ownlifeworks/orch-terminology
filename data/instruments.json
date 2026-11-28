@@ -566,6 +566,12 @@
       "iconKey": "bfl.png"
     },
     {
+      "id": "contrabass-flute",
+      "name": "Contrabass Flute",
+      "aliases": ["CBFl", "contrabass-flute", "contrabass-fl"],
+      "iconKey": "bfl.png"
+    },
+    {
       "id": "english-horn",
       "name": "English Horn",
       "aliases": [

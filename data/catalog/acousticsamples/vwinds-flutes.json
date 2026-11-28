@@ -1,0 +1,32 @@
+[
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vwinds-flutes",
+    "instrumentId": "flute",
+    "articulations": [{ "articulationId": "performance", "variantIds": [] }]
+  },
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vwinds-flutes",
+    "instrumentId": "piccolo",
+    "articulations": [{ "articulationId": "performance", "variantIds": [] }]
+  },
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vwinds-flutes",
+    "instrumentId": "alto-flute",
+    "articulations": [{ "articulationId": "performance", "variantIds": [] }]
+  },
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vwinds-flutes",
+    "instrumentId": "bass-flute",
+    "articulations": [{ "articulationId": "performance", "variantIds": [] }]
+  },
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vwinds-flutes",
+    "instrumentId": "contrabass-flute",
+    "articulations": [{ "articulationId": "performance", "variantIds": [] }]
+  }
+]

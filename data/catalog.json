@@ -2776,6 +2776,160 @@
     ]
   },
   {
+    "vendorId": "acousticsamples",
+    "libraryId": "vwinds-clarinets",
+    "instrumentId": "bass-clarinet",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vwinds-clarinets",
+    "instrumentId": "basset-horn",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vwinds-clarinets",
+    "instrumentId": "clarinet",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vwinds-clarinets",
+    "instrumentId": "contrabass-clarinet",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vwinds-clarinets",
+    "instrumentId": "eb-clarinet",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vwinds-double-reeds",
+    "instrumentId": "bassoon",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vwinds-double-reeds",
+    "instrumentId": "contrabassoon",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vwinds-double-reeds",
+    "instrumentId": "english-horn",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vwinds-double-reeds",
+    "instrumentId": "oboe",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vwinds-flutes",
+    "instrumentId": "alto-flute",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vwinds-flutes",
+    "instrumentId": "bass-flute",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vwinds-flutes",
+    "instrumentId": "contrabass-flute",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vwinds-flutes",
+    "instrumentId": "flute",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vwinds-flutes",
+    "instrumentId": "piccolo",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
     "vendorId": "audio-imperia",
     "libraryId": "dolce",
     "instrumentId": "basses",

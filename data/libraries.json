@@ -632,6 +632,27 @@
 	  "aliases": ["vho"]
     },
     {
+      "id": "vwinds-flutes",
+      "name": "VWinds Flutes",
+      "vendorId": "acousticsamples",
+      "weblink": "https://www.acousticsamples.net/vwindsflutes",
+      "aliases": ["vwfl"]
+    },
+    {
+      "id": "vwinds-clarinets",
+      "name": "VWinds Clarinets",
+      "vendorId": "acousticsamples",
+      "weblink": "https://www.acousticsamples.net/vwindsclarinets",
+      "aliases": ["vwcl"]
+    },
+    {
+      "id": "vwinds-double-reeds",
+      "name": "VWinds Double Reeds",
+      "vendorId": "acousticsamples",
+      "weblink": "https://www.acousticsamples.net/vwindsdoublereeds",
+      "aliases": ["vwdr"]
+    },
+    {
       "id": "cinematic-strings-2",
       "name": "Cinematic Strings 2",
       "vendorId": "cinematic-studio-series",

@@ -1,0 +1,26 @@
+[
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vwinds-double-reeds",
+    "instrumentId": "oboe",
+    "articulations": [{ "articulationId": "performance", "variantIds": [] }]
+  },
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vwinds-double-reeds",
+    "instrumentId": "english-horn",
+    "articulations": [{ "articulationId": "performance", "variantIds": [] }]
+  },
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vwinds-double-reeds",
+    "instrumentId": "bassoon",
+    "articulations": [{ "articulationId": "performance", "variantIds": [] }]
+  },
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vwinds-double-reeds",
+    "instrumentId": "contrabassoon",
+    "articulations": [{ "articulationId": "performance", "variantIds": [] }]
+  }
+]

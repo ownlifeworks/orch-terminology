@@ -1,0 +1,32 @@
+[
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vwinds-clarinets",
+    "instrumentId": "clarinet",
+    "articulations": [{ "articulationId": "performance", "variantIds": [] }]
+  },
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vwinds-clarinets",
+    "instrumentId": "bass-clarinet",
+    "articulations": [{ "articulationId": "performance", "variantIds": [] }]
+  },
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vwinds-clarinets",
+    "instrumentId": "eb-clarinet",
+    "articulations": [{ "articulationId": "performance", "variantIds": [] }]
+  },
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vwinds-clarinets",
+    "instrumentId": "basset-horn",
+    "articulations": [{ "articulationId": "performance", "variantIds": [] }]
+  },
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vwinds-clarinets",
+    "instrumentId": "contrabass-clarinet",
+    "articulations": [{ "articulationId": "performance", "variantIds": [] }]
+  }
+]
