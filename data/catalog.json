@@ -1336,6 +1336,182 @@
   },
   {
     "vendorId": "8dio",
+    "libraryId": "century-ostinato-woodwinds",
+    "instrumentId": "bassoons-a2",
+    "articulations": [
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "ostinato",
+        "variantIds": [
+          "agile",
+          "flowing"
+        ]
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": [
+          "fast",
+          "harmonic",
+          "major",
+          "melodic",
+          "octave"
+        ]
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "triples",
+        "variantIds": [
+          "fast"
+        ]
+      },
+      {
+        "articulationId": "tuplet",
+        "variantIds": [
+          "fast"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "8dio",
+    "libraryId": "century-ostinato-woodwinds",
+    "instrumentId": "clarinets-a2",
+    "articulations": [
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "ostinato",
+        "variantIds": [
+          "agile",
+          "flowing"
+        ]
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": [
+          "fast",
+          "harmonic",
+          "major",
+          "melodic",
+          "octave"
+        ]
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "triples",
+        "variantIds": [
+          "fast"
+        ]
+      },
+      {
+        "articulationId": "tuplet",
+        "variantIds": [
+          "fast"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "8dio",
+    "libraryId": "century-ostinato-woodwinds",
+    "instrumentId": "flutes-a2",
+    "articulations": [
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "ostinato",
+        "variantIds": [
+          "agile",
+          "flowing"
+        ]
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": [
+          "fast",
+          "harmonic",
+          "major",
+          "melodic",
+          "octave"
+        ]
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "triples",
+        "variantIds": [
+          "fast"
+        ]
+      },
+      {
+        "articulationId": "tuplet",
+        "variantIds": [
+          "fast"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "8dio",
+    "libraryId": "century-ostinato-woodwinds",
+    "instrumentId": "oboes-a2",
+    "articulations": [
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "ostinato",
+        "variantIds": [
+          "agile",
+          "flowing"
+        ]
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": [
+          "fast",
+          "harmonic",
+          "major",
+          "melodic",
+          "octave"
+        ]
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "triples",
+        "variantIds": [
+          "fast"
+        ]
+      },
+      {
+        "articulationId": "tuplet",
+        "variantIds": [
+          "fast"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "8dio",
     "libraryId": "century-solo-brass",
     "instrumentId": "bass-trombone",
     "articulations": [

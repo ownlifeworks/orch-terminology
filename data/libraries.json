@@ -492,6 +492,13 @@
       "aliases": ["cntob"]
     },
     {
+      "id": "century-ostinato-woodwinds",
+      "name": "Century Ostinato Woodwinds",
+      "vendorId": "8dio",
+      "weblink": "https://8dio.com/products/century-ostinato-woodwinds",
+      "aliases": ["cntow"]
+    },
+    {
       "id": "century-solo-brass",
       "name": "Century Solo Brass",
       "vendorId": "8dio",
