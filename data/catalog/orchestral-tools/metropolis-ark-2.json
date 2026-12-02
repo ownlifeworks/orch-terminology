@@ -1,0 +1,706 @@
+[
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-2",
+    "instrumentId": "high-strings-ensemble",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "non-vibrato",
+          "vibrato"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "non-vibrato",
+          "vibrato"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "col-legno",
+        "variantIds": []
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": [
+          "slow",
+          "fast"
+        ]
+      },
+      {
+        "articulationId": "flageolet",
+        "variantIds": []
+      },
+      {
+        "articulationId": "arpeggio",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-2",
+    "instrumentId": "mid-strings-ensemble",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "non-vibrato",
+          "vibrato"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "non-vibrato",
+          "vibrato"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "col-legno",
+        "variantIds": []
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": [
+          "slow",
+          "fast"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-2",
+    "instrumentId": "low-strings-ensemble",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "non-vibrato",
+          "vibrato"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "non-vibrato",
+          "vibrato"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "col-legno",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": [
+          "slow",
+          "fast"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-2",
+    "instrumentId": "harps-a6",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "chords",
+        "variantIds": [
+          "perfect-5th",
+          "major",
+          "minor"
+        ]
+      },
+      {
+        "articulationId": "glissando",
+        "variantIds": [
+          "major",
+          "minor",
+          "pentatonic",
+          "wholetone"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-2",
+    "instrumentId": "alto-flutes-a3",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "non-vibrato",
+          "vibrato"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "non-vibrato",
+          "vibrato"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "multiphonics",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-2",
+    "instrumentId": "bass-flutes-a3",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "non-vibrato",
+          "vibrato"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "non-vibrato",
+          "vibrato"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "multiphonics",
+        "variantIds": []
+      },
+      {
+        "articulationId": "jet-whistles",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-2",
+    "instrumentId": "bass-clarinets-a3",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "multiphonics",
+        "variantIds": []
+      },
+      {
+        "articulationId": "slaps",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-2",
+    "instrumentId": "contrabass-clarinets-a3",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "multiphonics",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-2",
+    "instrumentId": "wagner-tubas-a3",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "acc"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-2",
+    "instrumentId": "flugelhorns-a3",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-2",
+    "instrumentId": "bass-trumpets-a3",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-2",
+    "instrumentId": "euphoniums-a3",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-2",
+    "instrumentId": "tubas-a3",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "multiphonics",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-2",
+    "instrumentId": "childrens-choir",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "oh"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "oh"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-2",
+    "instrumentId": "womens-choir",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "oh"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "oh"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-2",
+    "instrumentId": "choir",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "oh"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "oh"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-2",
+    "instrumentId": "percussion",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-2",
+    "instrumentId": "drums",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-2",
+    "instrumentId": "unpitched-metal",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      },
+      {
+        "articulationId": "bowed",
+        "variantIds": []
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-2",
+    "instrumentId": "synthetic-percussion",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      },
+      {
+        "articulationId": "textures",
+        "variantIds": []
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-2",
+    "instrumentId": "boomers",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-2",
+    "instrumentId": "waterphone",
+    "articulations": [
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-2",
+    "instrumentId": "grand-piano",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-2",
+    "instrumentId": "pianos-a3",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "chords",
+        "variantIds": [
+          "perfect-5th"
+        ]
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-2",
+    "instrumentId": "harmonium",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-2",
+    "instrumentId": "organ",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      }
+    ]
+  }
+]

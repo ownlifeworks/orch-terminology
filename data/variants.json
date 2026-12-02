@@ -1,6 +1,12 @@
 {
   "schemaVersion": 1,
   "variants": [
+    { "id": "up", "name": "Up", "aliases": ["up", "upward"] },
+    { "id": "down", "name": "Down", "aliases": ["down", "downward"] },
+    { "id": "pad", "name": "Pad", "aliases": ["pad"] },
+    { "id": "mixed", "name": "Mixed", "aliases": ["mixed"] },
+    { "id": "trash", "name": "Trash", "aliases": ["trash"] },
+    { "id": "perfect-5th", "name": "Perfect 5th", "aliases": ["perfect-5th", "fifth"] },
     { "id": "unison", "name": "Unison", "aliases": ["unison"] },
     { "id": "power-chords", "name": "Power Chords", "aliases": ["power-chords", "power-chord"] },
     { "id": "alternative-power-chords", "name": "Alternative Power Chords", "aliases": ["alternative-power-chords"] },

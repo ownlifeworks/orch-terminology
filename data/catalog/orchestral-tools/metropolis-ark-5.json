@@ -1,0 +1,654 @@
+[
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-5",
+    "instrumentId": "high-strings-ensemble",
+    "articulations": [
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "pad"
+        ]
+      },
+      {
+        "articulationId": "stabs",
+        "variantIds": [
+          "long"
+        ]
+      },
+      {
+        "articulationId": "rips",
+        "variantIds": [
+          "up",
+          "down"
+        ]
+      },
+      {
+        "articulationId": "chords",
+        "variantIds": [
+          "major",
+          "minor",
+          "open"
+        ]
+      },
+      {
+        "articulationId": "gliss-fx",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shepard-tones",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-5",
+    "instrumentId": "low-strings-ensemble",
+    "articulations": [
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "pad"
+        ]
+      },
+      {
+        "articulationId": "stabs",
+        "variantIds": [
+          "long"
+        ]
+      },
+      {
+        "articulationId": "rips",
+        "variantIds": [
+          "up",
+          "down"
+        ]
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "long",
+          "medium",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "gliss-fx",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shepard-tones",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-5",
+    "instrumentId": "strings-ensemble",
+    "articulations": [
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "pad"
+        ]
+      },
+      {
+        "articulationId": "stabs",
+        "variantIds": [
+          "long"
+        ]
+      },
+      {
+        "articulationId": "rips",
+        "variantIds": [
+          "up",
+          "down"
+        ]
+      },
+      {
+        "articulationId": "gliss-fx",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-5",
+    "instrumentId": "string-quartet",
+    "articulations": [
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-5",
+    "instrumentId": "high-woodwinds-ensemble",
+    "articulations": [
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "fanfare"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "fanfare"
+        ]
+      },
+      {
+        "articulationId": "rips",
+        "variantIds": [
+          "up",
+          "down"
+        ]
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": []
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "long",
+          "medium",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "chords",
+        "variantIds": [
+          "major",
+          "minor",
+          "open"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-5",
+    "instrumentId": "low-woodwinds-ensemble",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "stabs",
+        "variantIds": [
+          "long"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "fanfare"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "fanfare"
+        ]
+      },
+      {
+        "articulationId": "rips",
+        "variantIds": [
+          "up",
+          "down"
+        ]
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": []
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "long",
+          "medium",
+          "short"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-5",
+    "instrumentId": "woodwinds-ensemble",
+    "articulations": [
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "fanfare"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "fanfare"
+        ]
+      },
+      {
+        "articulationId": "rips",
+        "variantIds": [
+          "up",
+          "down"
+        ]
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "long",
+          "medium",
+          "short"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-5",
+    "instrumentId": "trumpets-a4",
+    "articulations": [
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "fanfare"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "fanfare"
+        ]
+      },
+      {
+        "articulationId": "rips",
+        "variantIds": [
+          "up",
+          "down"
+        ]
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-5",
+    "instrumentId": "flugelhorns-a4",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "pad"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-5",
+    "instrumentId": "low-brass-ensemble",
+    "articulations": [
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "fanfare"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "fanfare"
+        ]
+      },
+      {
+        "articulationId": "rips",
+        "variantIds": [
+          "up",
+          "down"
+        ]
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": []
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "long",
+          "medium",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "shepard-tones",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-5",
+    "instrumentId": "mellow-low-brass",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "pad"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-5",
+    "instrumentId": "brass-ensemble",
+    "articulations": [
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "fanfare"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "fanfare"
+        ]
+      },
+      {
+        "articulationId": "rips",
+        "variantIds": [
+          "up",
+          "down"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-5",
+    "instrumentId": "mellow-brass-ensemble",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "pad"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-5",
+    "instrumentId": "womens-choir",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "pad"
+        ]
+      },
+      {
+        "articulationId": "rips",
+        "variantIds": [
+          "up",
+          "down"
+        ]
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "long",
+          "medium",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "gliss-fx",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shepard-tones",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-5",
+    "instrumentId": "mens-choir",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "pad"
+        ]
+      },
+      {
+        "articulationId": "rips",
+        "variantIds": [
+          "up"
+        ]
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "long",
+          "medium",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "gliss-fx",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shepard-tones",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-5",
+    "instrumentId": "mixed-choir",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "pad"
+        ]
+      },
+      {
+        "articulationId": "rips",
+        "variantIds": [
+          "up",
+          "down"
+        ]
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "long",
+          "medium",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "gliss-fx",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shepard-tones",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-5",
+    "instrumentId": "flute-violins",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "soft"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "fanfare"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "fanfare"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-5",
+    "instrumentId": "trumpet-violins",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "soft"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-5",
+    "instrumentId": "horns-woodwinds-violas",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "pad"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "fanfare"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "fanfare"
+        ]
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": []
+      },
+      {
+        "articulationId": "chords",
+        "variantIds": [
+          "major",
+          "minor",
+          "open"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-5",
+    "instrumentId": "8-horns-12-celli",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "soft"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "metropolis-ark-5",
+    "instrumentId": "analog-synths",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "pad"
+        ]
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "stabs",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "rips",
+        "variantIds": [
+          "up",
+          "down"
+        ]
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "long",
+          "medium",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "shepard-tones",
+        "variantIds": []
+      }
+    ]
+  }
+]

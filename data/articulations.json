@@ -1,6 +1,11 @@
 {
   "schemaVersion": 1,
   "articulations": [
+    { "id": "stabs", "name": "Stabs", "aliases": ["stabs", "stab"] },
+    { "id": "shepard-tones", "name": "Shepard Tones", "aliases": ["shepard-tones", "shepard-tone"] },
+    { "id": "multiphonics", "name": "Multiphonics", "aliases": ["multiphonics", "multiphonic"] },
+    { "id": "jet-whistles", "name": "Jet Whistles", "aliases": ["jet-whistles", "jet-whistle", "jetwhistle"] },
+    { "id": "slaps", "name": "Slaps", "aliases": ["slaps", "slap"] },
     { "id": "syllables", "name": "Syllables", "aliases": ["syllables", "syllable"] },
     { "id": "quarter-notes", "name": "Quarter Notes", "aliases": ["quarter-notes", "quarter-note"] },
     { "id": "pitch-bend", "name": "Pitch Bend", "aliases": ["pitchbend", "pitch-bend"] },
