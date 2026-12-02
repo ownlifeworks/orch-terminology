@@ -1,6 +1,21 @@
 {
   "schemaVersion": 1,
   "variants": [
+    { "id": "unison", "name": "Unison", "aliases": ["unison"] },
+    { "id": "power-chords", "name": "Power Chords", "aliases": ["power-chords", "power-chord"] },
+    { "id": "alternative-power-chords", "name": "Alternative Power Chords", "aliases": ["alternative-power-chords"] },
+    { "id": "double-power-chords", "name": "Double Power Chords", "aliases": ["double-power-chords"] },
+    { "id": "ee", "name": "Ee", "aliases": ["ee"] },
+    { "id": "mmh", "name": "Mmh", "aliases": ["mmh"] },
+    { "id": "eh", "name": "Eh", "aliases": ["eh"] },
+    { "id": "eeh", "name": "Eeh", "aliases": ["eeh"] },
+    { "id": "oh", "name": "Oh", "aliases": ["oh"] },
+    { "id": "traditional", "name": "Traditional", "aliases": ["traditional"] },
+    { "id": "effects-loops", "name": "Effects Loops", "aliases": ["effects-loops", "fx-loops"] },
+    { "id": "effects-risers", "name": "Effects Risers", "aliases": ["effects-risers", "fx-risers"] },
+    { "id": "effects-shorts", "name": "Effects Shorts", "aliases": ["effects-shorts", "fx-shorts"] },
+    { "id": "effects-sustains", "name": "Effects Sustains", "aliases": ["effects-sustains", "fx-sustains"] },
+    { "id": "open-strings", "name": "Open Strings", "aliases": ["open-strings", "open-string"] },
     { "id": "key-noise", "name": "Key Noise", "aliases": ["keynoise", "key-noise"] },
     { "id": "air", "name": "Air", "aliases": ["air"] },
     { "id": "repetition", "name": "Repetition", "aliases": ["repetition"] },
@@ -495,7 +510,7 @@
     {
       "id": "aah",
       "name": "Aah",
-      "aliases": ["aah"]
+      "aliases": ["aah", "ah"]
     },
     {
       "id": "ooh",

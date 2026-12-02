@@ -1,6 +1,9 @@
 {
   "schemaVersion": 1,
   "libraries": [
+    { "id": "metropolis-ark-1", "name": "Metropolis Ark 1", "vendorId": "orchestral-tools", "weblink": "https://www.orchestraltools.com/metropolis-ark-1", "aliases": ["ma1", "metropolisark1"] },
+    { "id": "helheim", "name": "Chorus Helheim", "vendorId": "audio-imperia", "weblink": "https://www.audioimperia.com/product/helheim/", "aliases": ["helheim"] },
+    { "id": "chorus", "name": "Chorus", "vendorId": "audio-imperia", "weblink": "https://www.audioimperia.com/product/chorus/", "aliases": ["chorus"] },
     { "id": "sordino-strings", "name": "Sordino Strings", "vendorId": "sonokinetic", "weblink": "https://www.sonokinetic.net/products/classical/sordino-strings/", "aliases": ["sost"] },
     { "id": "orchestral-strings", "name": "Orchestral Strings", "vendorId": "sonokinetic", "weblink": "https://www.sonokinetic.net/products/classical/orchestral-strings/", "aliases": ["orst"] },
     { "id": "studio-woodwinds", "name": "Studio Woodwinds", "vendorId": "spitfire-audio", "weblink": "https://www.spitfireaudio.com/products/spitfire-studio-woodwinds-professional", "aliases": ["studiowoodwinds"] },
@@ -86,6 +89,41 @@
       "vendorId": "cinesamples",
       "weblink": "https://store.cinesamples.com/products/cinebrass-sonore",
       "aliases": ["cbs"]
+    },
+    {
+      "id": "tina-guo",
+      "name": "Artist Series: Tina Guo",
+      "vendorId": "cinesamples",
+      "weblink": "https://store.cinesamples.com/products/tina-guo",
+      "aliases": ["tinaguo"]
+    },
+    {
+      "id": "tina-guo-acoustic-cello-legato",
+      "name": "Tina Guo Acoustic Cello Legato",
+      "vendorId": "cinesamples",
+      "weblink": "https://store.cinesamples.com/products/tina-guo-acoustic-cello-legato",
+      "aliases": ["tinaguolegato"]
+    },
+    {
+      "id": "tina-guo-vol-2",
+      "name": "Tina Guo Vol 2",
+      "vendorId": "cinesamples",
+      "weblink": "https://store.cinesamples.com/products/tina-guo-vol-2",
+      "aliases": ["tinaguov2"]
+    },
+    {
+      "id": "caspian",
+      "name": "Caspian",
+      "vendorId": "performance-samples",
+      "weblink": "https://www.performancesamples.com/caspian/",
+      "aliases": ["caspian"]
+    },
+    {
+      "id": "cinematic-studio-piano",
+      "name": "Cinematic Studio Piano",
+      "vendorId": "cinematic-studio-series",
+      "weblink": "https://cinematicstudioseries.com/piano/",
+      "aliases": ["csp"]
     },
     {
       "id": "the-trumpet",

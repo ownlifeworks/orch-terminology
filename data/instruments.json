@@ -1,6 +1,16 @@
 {
   "schemaVersion": 1,
   "instruments": [
+    { "id": "bassoons-a4", "name": "Bassoons a4", "aliases": ["bassoons-a4"], "iconKey": "bsns3.png" },
+    { "id": "contrabassoons-a4", "name": "Contrabassoons a4", "aliases": ["contrabassoons-a4"], "iconKey": "cbn.png" },
+    { "id": "horns-a9", "name": "Horns a9", "aliases": ["horns-a9"], "iconKey": "hns8.png" },
+    { "id": "horns-a3", "name": "Horns a3", "aliases": ["horns-a3"], "iconKey": "hns4.png" },
+    { "id": "cimbassi-a3", "name": "Cimbassi a3", "aliases": ["cimbassi-a3"], "iconKey": "2cimbassi.png" },
+    { "id": "electric-guitar-bass-ensemble", "name": "Electric Guitar and Bass Ensemble", "aliases": ["electric-guitar-bass-ensemble"], "iconKey": "default.png" },
+    { "id": "electric-bass-guitar", "name": "Electric Bass Guitar", "aliases": ["electric-bass-guitar", "electric-bass", "bass-guitar"], "iconKey": "default.png" },
+    { "id": "womens-choir", "name": "Women's Choir", "aliases": ["womens-choir", "women-choir", "female-choir"], "iconKey": "default.png" },
+    { "id": "mens-choir", "name": "Men's Choir", "aliases": ["mens-choir", "men-choir", "male-choir"], "iconKey": "default.png" },
+    { "id": "mixed-choir", "name": "Mixed Choir", "aliases": ["mixed-choir", "full-choir"], "iconKey": "default.png" },
     {
       "id": "baroque-trumpet",
       "name": "Baroque Trumpet",
@@ -314,6 +324,18 @@
         "vc-solo"
       ],
       "iconKey": "solvlc.png"
+    },
+    {
+      "id": "electric-cello",
+      "name": "Electric Cello",
+      "aliases": ["electric-cello", "electric-vc"],
+      "iconKey": "solvlc.png"
+    },
+    {
+      "id": "erhu",
+      "name": "Erhu",
+      "aliases": ["erhu", "er-hu"],
+      "iconKey": "default.png"
     },
     {
       "id": "celli",

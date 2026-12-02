@@ -1,0 +1,41 @@
+[
+  {
+    "vendorId": "cinesamples",
+    "libraryId": "tina-guo",
+    "instrumentId": "cello",
+    "articulations": [
+      { "articulationId": "legato", "variantIds": [] },
+      { "articulationId": "sustains", "variantIds": [] },
+      { "articulationId": "shorts", "variantIds": [] },
+      { "articulationId": "quarter-notes", "variantIds": [] },
+      { "articulationId": "pizzicato", "variantIds": [] },
+      { "articulationId": "phrase", "variantIds": [] },
+      { "articulationId": "effects", "variantIds": [] }
+    ]
+  },
+  {
+    "vendorId": "cinesamples",
+    "libraryId": "tina-guo",
+    "instrumentId": "electric-cello",
+    "articulations": [
+      { "articulationId": "sustains", "variantIds": [] },
+      { "articulationId": "shorts", "variantIds": [] },
+      { "articulationId": "pizzicato", "variantIds": [] },
+      { "articulationId": "tremolo", "variantIds": [] },
+      { "articulationId": "harmonics", "variantIds": [] },
+      { "articulationId": "phrase", "variantIds": [] },
+      { "articulationId": "effects", "variantIds": [] }
+    ]
+  },
+  {
+    "vendorId": "cinesamples",
+    "libraryId": "tina-guo",
+    "instrumentId": "erhu",
+    "articulations": [
+      { "articulationId": "sustains", "variantIds": [] },
+      { "articulationId": "tremolo", "variantIds": [] },
+      { "articulationId": "phrase", "variantIds": [] },
+      { "articulationId": "effects", "variantIds": [] }
+    ]
+  }
+]

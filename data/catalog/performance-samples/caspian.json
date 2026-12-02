@@ -1,0 +1,26 @@
+[
+  {
+    "vendorId": "performance-samples",
+    "libraryId": "caspian",
+    "instrumentId": "horns-a6",
+    "articulations": [
+      { "articulationId": "sustains", "variantIds": [] }
+    ]
+  },
+  {
+    "vendorId": "performance-samples",
+    "libraryId": "caspian",
+    "instrumentId": "trumpets-a3",
+    "articulations": [
+      { "articulationId": "sustains", "variantIds": [] }
+    ]
+  },
+  {
+    "vendorId": "performance-samples",
+    "libraryId": "caspian",
+    "instrumentId": "bass-trombones-a3",
+    "articulations": [
+      { "articulationId": "sustains", "variantIds": [] }
+    ]
+  }
+]

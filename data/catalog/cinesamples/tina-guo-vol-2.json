@@ -1,0 +1,17 @@
+[
+  {
+    "vendorId": "cinesamples",
+    "libraryId": "tina-guo-vol-2",
+    "instrumentId": "cello",
+    "articulations": [
+      { "articulationId": "legato", "variantIds": [] },
+      { "articulationId": "sustains", "variantIds": ["open-strings", "sul-ponticello"] },
+      { "articulationId": "spiccato", "variantIds": [] },
+      { "articulationId": "marcato", "variantIds": [] },
+      { "articulationId": "harmonics", "variantIds": [] },
+      { "articulationId": "pizzicato", "variantIds": ["vibrato"] },
+      { "articulationId": "phrase", "variantIds": [] },
+      { "articulationId": "effects", "variantIds": [] }
+    ]
+  }
+]

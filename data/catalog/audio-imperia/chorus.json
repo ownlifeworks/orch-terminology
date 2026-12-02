@@ -1,0 +1,38 @@
+[
+  {
+    "vendorId": "audio-imperia",
+    "libraryId": "chorus",
+    "instrumentId": "womens-choir",
+    "articulations": [
+      { "articulationId": "legato", "variantIds": ["aah", "ooh", "mmh"] },
+      { "articulationId": "sustains", "variantIds": ["aah", "ooh", "mmh", "eh", "eeh", "oh"] },
+      { "articulationId": "staccato", "variantIds": ["aah"] },
+      { "articulationId": "syllables", "variantIds": ["traditional", "energetic", "slow"] },
+      { "articulationId": "effects", "variantIds": ["effects-loops", "effects-risers", "effects-shorts", "effects-sustains"] }
+    ]
+  },
+  {
+    "vendorId": "audio-imperia",
+    "libraryId": "chorus",
+    "instrumentId": "mens-choir",
+    "articulations": [
+      { "articulationId": "legato", "variantIds": ["aah", "ooh", "mmh"] },
+      { "articulationId": "sustains", "variantIds": ["aah", "ooh", "mmh", "eh", "eeh", "oh"] },
+      { "articulationId": "staccato", "variantIds": ["aah"] },
+      { "articulationId": "syllables", "variantIds": ["traditional", "energetic", "slow"] },
+      { "articulationId": "effects", "variantIds": ["effects-loops", "effects-risers", "effects-shorts", "effects-sustains"] }
+    ]
+  },
+  {
+    "vendorId": "audio-imperia",
+    "libraryId": "chorus",
+    "instrumentId": "mixed-choir",
+    "articulations": [
+      { "articulationId": "legato", "variantIds": ["aah", "ooh", "mmh"] },
+      { "articulationId": "sustains", "variantIds": ["aah", "ooh", "mmh", "eh", "eeh", "oh"] },
+      { "articulationId": "staccato", "variantIds": ["aah"] },
+      { "articulationId": "syllables", "variantIds": ["traditional", "energetic", "slow"] },
+      { "articulationId": "effects", "variantIds": ["effects-loops", "effects-risers", "effects-shorts", "effects-sustains"] }
+    ]
+  }
+]

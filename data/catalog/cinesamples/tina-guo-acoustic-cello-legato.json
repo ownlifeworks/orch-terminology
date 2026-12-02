@@ -1,0 +1,11 @@
+[
+  {
+    "vendorId": "cinesamples",
+    "libraryId": "tina-guo-acoustic-cello-legato",
+    "instrumentId": "cello",
+    "articulations": [
+      { "articulationId": "legato", "variantIds": [] },
+      { "articulationId": "sustains", "variantIds": [] }
+    ]
+  }
+]

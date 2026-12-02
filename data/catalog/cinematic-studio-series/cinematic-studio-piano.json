@@ -1,0 +1,11 @@
+[
+  {
+    "vendorId": "cinematic-studio-series",
+    "libraryId": "cinematic-studio-piano",
+    "instrumentId": "grand-piano",
+    "articulations": [
+      { "articulationId": "natural", "variantIds": [] },
+      { "articulationId": "effects", "variantIds": [] }
+    ]
+  }
+]

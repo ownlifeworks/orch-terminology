@@ -1,0 +1,11 @@
+[
+  {
+    "vendorId": "audio-imperia",
+    "libraryId": "helheim",
+    "instrumentId": "mens-choir",
+    "articulations": [
+      { "articulationId": "sustains", "variantIds": ["aah", "ooh", "mmh", "ee"] },
+      { "articulationId": "syllables", "variantIds": ["traditional", "energetic", "slow"] }
+    ]
+  }
+]

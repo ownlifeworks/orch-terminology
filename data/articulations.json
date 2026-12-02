@@ -1,6 +1,8 @@
 {
   "schemaVersion": 1,
   "articulations": [
+    { "id": "syllables", "name": "Syllables", "aliases": ["syllables", "syllable"] },
+    { "id": "quarter-notes", "name": "Quarter Notes", "aliases": ["quarter-notes", "quarter-note"] },
     { "id": "pitch-bend", "name": "Pitch Bend", "aliases": ["pitchbend", "pitch-bend"] },
     { "id": "movement", "name": "Movement", "aliases": ["movement"] },
     { "id": "trill-figure", "name": "Trill Figure", "aliases": ["trillFigure", "trill-figure"] },
