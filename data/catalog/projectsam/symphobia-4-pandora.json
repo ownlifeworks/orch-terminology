@@ -1,0 +1,546 @@
+[
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "horn-ensemble",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "rips",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pitch-bend",
+        "variantIds": []
+      },
+      {
+        "articulationId": "clusters",
+        "variantIds": []
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "horns-trombones",
+    "articulations": [
+      {
+        "articulationId": "effects",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "clusters",
+        "variantIds": []
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "low-brass-ensemble",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "clusters",
+        "variantIds": []
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "trumpet-ensemble",
+    "articulations": [
+      {
+        "articulationId": "repetitions",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "textures",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "strings-ensemble",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "adaptive",
+          "sul-ponticello"
+        ]
+      },
+      {
+        "articulationId": "risers",
+        "variantIds": [
+          "adaptive",
+          "sul-ponticello"
+        ]
+      },
+      {
+        "articulationId": "falls",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "high-strings-ensemble",
+    "articulations": [
+      {
+        "articulationId": "clusters",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "low-strings-ensemble",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "col-legno",
+        "variantIds": []
+      },
+      {
+        "articulationId": "glissando",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "mid-strings-ensemble",
+    "articulations": [
+      {
+        "articulationId": "chords",
+        "variantIds": []
+      },
+      {
+        "articulationId": "textures",
+        "variantIds": []
+      },
+      {
+        "articulationId": "col-legno",
+        "variantIds": []
+      },
+      {
+        "articulationId": "glissando",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "high-woodwinds-ensemble",
+    "articulations": [
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "grace-notes",
+        "variantIds": []
+      },
+      {
+        "articulationId": "clusters",
+        "variantIds": []
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "textures",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "low-woodwinds-ensemble",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "clusters",
+        "variantIds": []
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "full-orchestra",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "clusters",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "harp",
+    "articulations": [
+      {
+        "articulationId": "glissando",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "grand-piano",
+    "articulations": [
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "drums",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      },
+      {
+        "articulationId": "rolls",
+        "variantIds": [
+          "adaptive"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "cymbal",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      },
+      {
+        "articulationId": "rolls",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "gran-cassa",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      },
+      {
+        "articulationId": "rolls",
+        "variantIds": [
+          "adaptive"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "tam-tam",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      },
+      {
+        "articulationId": "rolls",
+        "variantIds": [
+          "adaptive"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "timpani",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      },
+      {
+        "articulationId": "rolls",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "concert-toms",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      },
+      {
+        "articulationId": "rolls",
+        "variantIds": [
+          "adaptive"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "percussion",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      },
+      {
+        "articulationId": "rolls",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "rolls-damped",
+        "variantIds": [
+          "adaptive"
+        ]
+      }
+    ]
+  }
+]

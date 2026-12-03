@@ -1,0 +1,156 @@
+[
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "string-contours",
+    "instrumentId": "strings-ensemble",
+    "articulations": [
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "expressive",
+          "loure",
+          "sul-ponticello",
+          "sul-tasto"
+        ]
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": [
+          "sul-ponticello"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "string-contours",
+    "instrumentId": "violin",
+    "articulations": [
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "expressive",
+          "loure",
+          "sul-ponticello",
+          "sul-tasto"
+        ]
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": [
+          "sul-ponticello"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "string-contours",
+    "instrumentId": "cello",
+    "articulations": [
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "expressive",
+          "loure",
+          "sul-ponticello",
+          "sul-tasto"
+        ]
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": [
+          "sul-ponticello"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "string-contours",
+    "instrumentId": "violins",
+    "articulations": [
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "expressive",
+          "loure",
+          "sul-ponticello",
+          "sul-tasto"
+        ]
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": [
+          "sul-ponticello"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "string-contours",
+    "instrumentId": "violas",
+    "articulations": [
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "expressive",
+          "loure",
+          "sul-ponticello",
+          "sul-tasto"
+        ]
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": [
+          "sul-ponticello"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "string-contours",
+    "instrumentId": "celli",
+    "articulations": [
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "expressive",
+          "loure",
+          "sul-ponticello",
+          "sul-tasto"
+        ]
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": [
+          "sul-ponticello"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "string-contours",
+    "instrumentId": "basses",
+    "articulations": [
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "expressive",
+          "loure",
+          "sul-ponticello",
+          "sul-tasto"
+        ]
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": [
+          "sul-ponticello"
+        ]
+      }
+    ]
+  }
+]

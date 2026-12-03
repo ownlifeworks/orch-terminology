@@ -20133,6 +20133,82 @@
   },
   {
     "vendorId": "performance-samples",
+    "libraryId": "oceania",
+    "instrumentId": "mens-choir",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "performance-samples",
+    "libraryId": "oceania",
+    "instrumentId": "womens-choir",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "performance-samples",
+    "libraryId": "oceania-ii",
+    "instrumentId": "mens-choir",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "performance-samples",
+    "libraryId": "oceania-ii",
+    "instrumentId": "womens-choir",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "performance-samples",
     "libraryId": "pacific-brass",
     "instrumentId": "bass-trombones-a2",
     "articulations": [
@@ -20820,6 +20896,680 @@
   },
   {
     "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "anvil",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "bell-tree",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "bongos",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "cabasa",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "castanets",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "celeste",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "claves",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "concert-toms",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "conga",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "cowbells",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "crotales",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "cymbal",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "glockenspiel",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "gran-cassa",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      },
+      {
+        "articulationId": "rolls",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "guiro",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "marimba",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "rototoms",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "shakers",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "sleigh-bells",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "snare",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "snare-ensemble",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "suspended-cymbals",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "tam-tam",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "tambourine",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "temple-blocks",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "timbales",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "timpani",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "triangle",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "tubular-bells",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "vibraphone",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "vibraslap",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "whip",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "wind-chimes",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "woodblocks",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "xylophone",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-strings",
+    "instrumentId": "basses",
+    "articulations": [
+      {
+        "articulationId": "harmonics",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "portamento"
+        ]
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "spiccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-strings",
+    "instrumentId": "celli",
+    "articulations": [
+      {
+        "articulationId": "grace-notes",
+        "variantIds": [
+          "down",
+          "up"
+        ]
+      },
+      {
+        "articulationId": "harmonics",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "portamento"
+        ]
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "spiccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": [
+          "major-2nd",
+          "minor-2nd"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-strings",
+    "instrumentId": "violas",
+    "articulations": [
+      {
+        "articulationId": "grace-notes",
+        "variantIds": [
+          "down",
+          "up"
+        ]
+      },
+      {
+        "articulationId": "harmonics",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "portamento"
+        ]
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "spiccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": [
+          "major-2nd",
+          "minor-2nd"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-strings",
+    "instrumentId": "violins-i",
+    "articulations": [
+      {
+        "articulationId": "grace-notes",
+        "variantIds": [
+          "down",
+          "up"
+        ]
+      },
+      {
+        "articulationId": "harmonics",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "portamento"
+        ]
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "spiccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": [
+          "major-2nd",
+          "minor-2nd"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-strings",
+    "instrumentId": "violins-ii",
+    "articulations": [
+      {
+        "articulationId": "grace-notes",
+        "variantIds": [
+          "down",
+          "up"
+        ]
+      },
+      {
+        "articulationId": "harmonics",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "portamento"
+        ]
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "spiccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": [
+          "major-2nd",
+          "minor-2nd"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
     "libraryId": "symphobia",
     "instrumentId": "brass-ensemble",
     "articulations": [
@@ -21192,6 +21942,1303 @@
       },
       {
         "articulationId": "sustains",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-2",
+    "instrumentId": "brass-ensemble",
+    "articulations": [
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-2",
+    "instrumentId": "celli",
+    "articulations": [
+      {
+        "articulationId": "pizzicato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": [
+          "sul-ponticello"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-2",
+    "instrumentId": "flute",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-2",
+    "instrumentId": "flute-piccolo",
+    "articulations": [
+      {
+        "articulationId": "clusters",
+        "variantIds": []
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-2",
+    "instrumentId": "flute-violins",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-2",
+    "instrumentId": "full-orchestra",
+    "articulations": [
+      {
+        "articulationId": "chords",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": [
+          "octave"
+        ]
+      },
+      {
+        "articulationId": "rips",
+        "variantIds": []
+      },
+      {
+        "articulationId": "stabs",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "octave"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "octave"
+        ]
+      },
+      {
+        "articulationId": "swirls",
+        "variantIds": []
+      },
+      {
+        "articulationId": "textures",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-2",
+    "instrumentId": "horn",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-2",
+    "instrumentId": "horn-ensemble",
+    "articulations": [
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-2",
+    "instrumentId": "horns-trombones",
+    "articulations": [
+      {
+        "articulationId": "effects",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "octave"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-2",
+    "instrumentId": "low-strings-ensemble",
+    "articulations": [
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-2",
+    "instrumentId": "low-whistle",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-2",
+    "instrumentId": "strings-ensemble",
+    "articulations": [
+      {
+        "articulationId": "chords",
+        "variantIds": []
+      },
+      {
+        "articulationId": "clusters",
+        "variantIds": []
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "spiccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "expressive"
+        ]
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-2",
+    "instrumentId": "trumpet-ensemble",
+    "articulations": [
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "octave"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "octave"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-2",
+    "instrumentId": "uilleann-pipes",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-2",
+    "instrumentId": "violins",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "octave"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-2",
+    "instrumentId": "woodwinds-ensemble",
+    "articulations": [
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-3-lumina",
+    "instrumentId": "alto-flute",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-3-lumina",
+    "instrumentId": "altos",
+    "articulations": [
+      {
+        "articulationId": "glissando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "aah",
+          "ooh"
+        ]
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-3-lumina",
+    "instrumentId": "basses-voice",
+    "articulations": [
+      {
+        "articulationId": "glissando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "aah",
+          "ooh"
+        ]
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-3-lumina",
+    "instrumentId": "bassoon",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-3-lumina",
+    "instrumentId": "bell-tree",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-3-lumina",
+    "instrumentId": "castanets",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-3-lumina",
+    "instrumentId": "celeste",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-3-lumina",
+    "instrumentId": "cello",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-3-lumina",
+    "instrumentId": "clarinet",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-3-lumina",
+    "instrumentId": "doublebass",
+    "articulations": [
+      {
+        "articulationId": "flageolet",
+        "variantIds": []
+      },
+      {
+        "articulationId": "glissando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "slaps",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-3-lumina",
+    "instrumentId": "full-orchestra",
+    "articulations": [
+      {
+        "articulationId": "chords",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "textures",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-3-lumina",
+    "instrumentId": "gran-cassa",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-3-lumina",
+    "instrumentId": "harp",
+    "articulations": [
+      {
+        "articulationId": "chords",
+        "variantIds": []
+      },
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-3-lumina",
+    "instrumentId": "mixed-choir",
+    "articulations": [
+      {
+        "articulationId": "glissando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "aah",
+          "ooh"
+        ]
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-3-lumina",
+    "instrumentId": "oboe",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-3-lumina",
+    "instrumentId": "sopranos",
+    "articulations": [
+      {
+        "articulationId": "glissando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "aah",
+          "ooh"
+        ]
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": []
+      },
+      {
+        "articulationId": "textures",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-3-lumina",
+    "instrumentId": "strings-ensemble",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "con-sordino"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-3-lumina",
+    "instrumentId": "suspended-cymbals",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      },
+      {
+        "articulationId": "rolls",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-3-lumina",
+    "instrumentId": "tenors",
+    "articulations": [
+      {
+        "articulationId": "glissando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "aah",
+          "ooh"
+        ]
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-3-lumina",
+    "instrumentId": "tin-whistle",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "non-vibrato",
+          "vibrato"
+        ]
+      },
+      {
+        "articulationId": "pitch-bend",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-3-lumina",
+    "instrumentId": "triangle",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-3-lumina",
+    "instrumentId": "trumpet",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-3-lumina",
+    "instrumentId": "viola",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-3-lumina",
+    "instrumentId": "violin",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-3-lumina",
+    "instrumentId": "wind-chimes",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "concert-toms",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      },
+      {
+        "articulationId": "rolls",
+        "variantIds": [
+          "adaptive"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "cymbal",
+    "articulations": [
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      },
+      {
+        "articulationId": "rolls",
+        "variantIds": [
+          "adaptive"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "drums",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      },
+      {
+        "articulationId": "rolls",
+        "variantIds": [
+          "adaptive"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "full-orchestra",
+    "articulations": [
+      {
+        "articulationId": "clusters",
+        "variantIds": []
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "adaptive"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "gran-cassa",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      },
+      {
+        "articulationId": "rolls",
+        "variantIds": [
+          "adaptive"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "grand-piano",
+    "articulations": [
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": [
+          "adaptive"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "harp",
+    "articulations": [
+      {
+        "articulationId": "glissando",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "high-strings-ensemble",
+    "articulations": [
+      {
+        "articulationId": "clusters",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "high-woodwinds-ensemble",
+    "articulations": [
+      {
+        "articulationId": "clusters",
+        "variantIds": []
+      },
+      {
+        "articulationId": "grace-notes",
+        "variantIds": []
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "textures",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "horn-ensemble",
+    "articulations": [
+      {
+        "articulationId": "clusters",
+        "variantIds": []
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pitch-bend",
+        "variantIds": []
+      },
+      {
+        "articulationId": "rips",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "horns-trombones",
+    "articulations": [
+      {
+        "articulationId": "clusters",
+        "variantIds": []
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "low-brass-ensemble",
+    "articulations": [
+      {
+        "articulationId": "clusters",
+        "variantIds": []
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "adaptive"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "low-strings-ensemble",
+    "articulations": [
+      {
+        "articulationId": "col-legno",
+        "variantIds": []
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "glissando",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "adaptive"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "low-woodwinds-ensemble",
+    "articulations": [
+      {
+        "articulationId": "clusters",
+        "variantIds": []
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "adaptive"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "mid-strings-ensemble",
+    "articulations": [
+      {
+        "articulationId": "chords",
+        "variantIds": []
+      },
+      {
+        "articulationId": "col-legno",
+        "variantIds": []
+      },
+      {
+        "articulationId": "glissando",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "textures",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "percussion",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      },
+      {
+        "articulationId": "rolls",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "rolls-damped",
+        "variantIds": [
+          "adaptive"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "strings-ensemble",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "adaptive",
+          "sul-ponticello"
+        ]
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "falls",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "risers",
+        "variantIds": [
+          "adaptive",
+          "sul-ponticello"
+        ]
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": [
+          "adaptive"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "tam-tam",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      },
+      {
+        "articulationId": "rolls",
+        "variantIds": [
+          "adaptive"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "timpani",
+    "articulations": [
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      },
+      {
+        "articulationId": "rolls",
+        "variantIds": [
+          "adaptive"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-4-pandora",
+    "instrumentId": "trumpet-ensemble",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "textures",
         "variantIds": []
       }
     ]
@@ -32043,6 +34090,1930 @@
           "major",
           "minor"
         ]
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-i-strings",
+    "instrumentId": "basses",
+    "articulations": [
+      {
+        "articulationId": "bartok",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "spiccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-i-strings",
+    "instrumentId": "basses-leader",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "spiccato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-i-strings",
+    "instrumentId": "celli",
+    "articulations": [
+      {
+        "articulationId": "harmonics",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "spiccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-i-strings",
+    "instrumentId": "celli-leader",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "spiccato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-i-strings",
+    "instrumentId": "high-strings-ensemble",
+    "articulations": [
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-i-strings",
+    "instrumentId": "low-strings-ensemble",
+    "articulations": [
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-i-strings",
+    "instrumentId": "string-quartet",
+    "articulations": [
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "spiccato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-i-strings",
+    "instrumentId": "strings-ensemble",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "spiccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-i-strings",
+    "instrumentId": "violas",
+    "articulations": [
+      {
+        "articulationId": "harmonics",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "spiccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-i-strings",
+    "instrumentId": "violas-leader",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "spiccato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-i-strings",
+    "instrumentId": "violins-i",
+    "articulations": [
+      {
+        "articulationId": "harmonics",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "spiccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-i-strings",
+    "instrumentId": "violins-i-leader",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "spiccato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-i-strings",
+    "instrumentId": "violins-ii",
+    "articulations": [
+      {
+        "articulationId": "harmonics",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "spiccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-i-strings",
+    "instrumentId": "violins-ii-leader",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "spiccato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-ii-brass",
+    "instrumentId": "bass-trombone",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "glissando",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": [
+          "muted"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-ii-brass",
+    "instrumentId": "brass-ensemble",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-ii-brass",
+    "instrumentId": "cimbasso",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "glissando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": [
+          "muted"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-ii-brass",
+    "instrumentId": "horn",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "hand-muted",
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": [
+          "hand-muted",
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "hand-muted",
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "hand-muted",
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "rips",
+        "variantIds": [
+          "hand-muted",
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": [
+          "hand-muted",
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "hand-muted",
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "hand-muted",
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": [
+          "hand-muted",
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": [
+          "hand-muted",
+          "muted"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-ii-brass",
+    "instrumentId": "horns-a2",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "hand-muted",
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": [
+          "hand-muted",
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "hand-muted",
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "hand-muted",
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "rips",
+        "variantIds": [
+          "hand-muted",
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": [
+          "hand-muted",
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "hand-muted",
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "hand-muted",
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": [
+          "hand-muted",
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": [
+          "hand-muted",
+          "muted"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-ii-brass",
+    "instrumentId": "horns-a4",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "hand-muted",
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": [
+          "hand-muted",
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "hand-muted",
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "hand-muted",
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "rips",
+        "variantIds": [
+          "hand-muted",
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": [
+          "hand-muted",
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "hand-muted",
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "hand-muted",
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": [
+          "hand-muted",
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": [
+          "hand-muted",
+          "muted"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-ii-brass",
+    "instrumentId": "horns-trombones",
+    "articulations": [
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "cup-mute"
+        ]
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": [
+          "cup-mute"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-ii-brass",
+    "instrumentId": "low-brass-ensemble",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-ii-brass",
+    "instrumentId": "tenor-trombone",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "glissando",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": [
+          "muted"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-ii-brass",
+    "instrumentId": "trombone-ensemble",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "glissando",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": [
+          "muted"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-ii-brass",
+    "instrumentId": "trumpet",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": [
+          "muted"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-ii-brass",
+    "instrumentId": "trumpets-a3",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": [
+          "muted"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-ii-brass",
+    "instrumentId": "trumpets-horns",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-ii-brass",
+    "instrumentId": "trumpets-trombones",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-ii-brass",
+    "instrumentId": "tuba",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": [
+          "muted"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-ii-brass",
+    "instrumentId": "tubas-a2",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "glissando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "choir-essentials",
+    "instrumentId": "altos",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "choir-essentials",
+    "instrumentId": "basses-voice",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "choir-essentials",
+    "instrumentId": "childrens-choir",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "choir-essentials",
+    "instrumentId": "mens-choir",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "choir-essentials",
+    "instrumentId": "mixed-choir",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "choir-essentials",
+    "instrumentId": "sopranos",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "choir-essentials",
+    "instrumentId": "tenors",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "choir-essentials",
+    "instrumentId": "womens-choir",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "storm-choir-ultimate",
+    "instrumentId": "mens-choir",
+    "articulations": [
+      {
+        "articulationId": "clusters",
+        "variantIds": []
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": [
+          "whisper"
+        ]
+      },
+      {
+        "articulationId": "falls",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "aah",
+          "oh"
+        ]
+      },
+      {
+        "articulationId": "risers",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "storm-choir-ultimate",
+    "instrumentId": "mixed-choir",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "storm-choir-ultimate",
+    "instrumentId": "womens-choir",
+    "articulations": [
+      {
+        "articulationId": "clusters",
+        "variantIds": []
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": [
+          "whisper"
+        ]
+      },
+      {
+        "articulationId": "falls",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "aah",
+          "oh"
+        ]
+      },
+      {
+        "articulationId": "risers",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "string-contours",
+    "instrumentId": "basses",
+    "articulations": [
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "expressive",
+          "loure",
+          "sul-ponticello",
+          "sul-tasto"
+        ]
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": [
+          "sul-ponticello"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "string-contours",
+    "instrumentId": "celli",
+    "articulations": [
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "expressive",
+          "loure",
+          "sul-ponticello",
+          "sul-tasto"
+        ]
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": [
+          "sul-ponticello"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "string-contours",
+    "instrumentId": "cello",
+    "articulations": [
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "expressive",
+          "loure",
+          "sul-ponticello",
+          "sul-tasto"
+        ]
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": [
+          "sul-ponticello"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "string-contours",
+    "instrumentId": "strings-ensemble",
+    "articulations": [
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "expressive",
+          "loure",
+          "sul-ponticello",
+          "sul-tasto"
+        ]
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": [
+          "sul-ponticello"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "string-contours",
+    "instrumentId": "violas",
+    "articulations": [
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "expressive",
+          "loure",
+          "sul-ponticello",
+          "sul-tasto"
+        ]
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": [
+          "sul-ponticello"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "string-contours",
+    "instrumentId": "violin",
+    "articulations": [
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "expressive",
+          "loure",
+          "sul-ponticello",
+          "sul-tasto"
+        ]
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": [
+          "sul-ponticello"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "string-contours",
+    "instrumentId": "violins",
+    "articulations": [
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "expressive",
+          "loure",
+          "sul-ponticello",
+          "sul-tasto"
+        ]
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": [
+          "sul-ponticello"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "string-contours-2",
+    "instrumentId": "basses",
+    "articulations": [
+      {
+        "articulationId": "detache",
+        "variantIds": [
+          "slow"
+        ]
+      },
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pitch-bend",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "expressive"
+        ]
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "string-contours-2",
+    "instrumentId": "celli",
+    "articulations": [
+      {
+        "articulationId": "detache",
+        "variantIds": [
+          "slow"
+        ]
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pitch-bend",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "expressive"
+        ]
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "string-contours-2",
+    "instrumentId": "cello",
+    "articulations": [
+      {
+        "articulationId": "detache",
+        "variantIds": [
+          "slow"
+        ]
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pitch-bend",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "expressive"
+        ]
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "string-contours-2",
+    "instrumentId": "strings-ensemble",
+    "articulations": [
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "expressive"
+        ]
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "string-contours-2",
+    "instrumentId": "violas",
+    "articulations": [
+      {
+        "articulationId": "detache",
+        "variantIds": [
+          "slow"
+        ]
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pitch-bend",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "expressive"
+        ]
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "string-contours-2",
+    "instrumentId": "violin",
+    "articulations": [
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pitch-bend",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "expressive"
+        ]
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "string-contours-2",
+    "instrumentId": "violins",
+    "articulations": [
+      {
+        "articulationId": "detache",
+        "variantIds": [
+          "slow"
+        ]
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pitch-bend",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "expressive"
+        ]
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
       }
     ]
   },

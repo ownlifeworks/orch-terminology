@@ -1,0 +1,105 @@
+[
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "storm-choir-ultimate",
+    "instrumentId": "mens-choir",
+    "articulations": [
+      {
+        "articulationId": "syllables",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "aah",
+          "oh"
+        ]
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": [
+          "whisper"
+        ]
+      },
+      {
+        "articulationId": "clusters",
+        "variantIds": []
+      },
+      {
+        "articulationId": "risers",
+        "variantIds": []
+      },
+      {
+        "articulationId": "falls",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "storm-choir-ultimate",
+    "instrumentId": "womens-choir",
+    "articulations": [
+      {
+        "articulationId": "syllables",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "aah",
+          "oh"
+        ]
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": [
+          "whisper"
+        ]
+      },
+      {
+        "articulationId": "clusters",
+        "variantIds": []
+      },
+      {
+        "articulationId": "risers",
+        "variantIds": []
+      },
+      {
+        "articulationId": "falls",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "storm-choir-ultimate",
+    "instrumentId": "mixed-choir",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": []
+      }
+    ]
+  }
+]

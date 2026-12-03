@@ -1,0 +1,110 @@
+[
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "choir-essentials",
+    "instrumentId": "childrens-choir",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "choir-essentials",
+    "instrumentId": "mixed-choir",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "choir-essentials",
+    "instrumentId": "mens-choir",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "choir-essentials",
+    "instrumentId": "womens-choir",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "choir-essentials",
+    "instrumentId": "altos",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "choir-essentials",
+    "instrumentId": "basses-voice",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "choir-essentials",
+    "instrumentId": "sopranos",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "choir-essentials",
+    "instrumentId": "tenors",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      }
+    ]
+  }
+]

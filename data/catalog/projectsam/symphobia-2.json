@@ -1,0 +1,336 @@
+[
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-2",
+    "instrumentId": "strings-ensemble",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "expressive"
+        ]
+      },
+      {
+        "articulationId": "spiccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "chords",
+        "variantIds": []
+      },
+      {
+        "articulationId": "clusters",
+        "variantIds": []
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-2",
+    "instrumentId": "horn-ensemble",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": []
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-2",
+    "instrumentId": "horns-trombones",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "octave"
+        ]
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": [
+          "adaptive"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-2",
+    "instrumentId": "flute-piccolo",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      },
+      {
+        "articulationId": "clusters",
+        "variantIds": []
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": [
+          "adaptive"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-2",
+    "instrumentId": "full-orchestra",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "octave"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "octave"
+        ]
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": [
+          "octave"
+        ]
+      },
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      },
+      {
+        "articulationId": "stabs",
+        "variantIds": []
+      },
+      {
+        "articulationId": "rips",
+        "variantIds": []
+      },
+      {
+        "articulationId": "swirls",
+        "variantIds": []
+      },
+      {
+        "articulationId": "chords",
+        "variantIds": [
+          "adaptive"
+        ]
+      },
+      {
+        "articulationId": "textures",
+        "variantIds": []
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-2",
+    "instrumentId": "celli",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": [
+          "sul-ponticello"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-2",
+    "instrumentId": "trumpet-ensemble",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "octave"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "octave"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-2",
+    "instrumentId": "brass-ensemble",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-2",
+    "instrumentId": "woodwinds-ensemble",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-2",
+    "instrumentId": "violins",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "octave"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-2",
+    "instrumentId": "flute",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-2",
+    "instrumentId": "horn",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-2",
+    "instrumentId": "flute-violins",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-2",
+    "instrumentId": "low-whistle",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-2",
+    "instrumentId": "uilleann-pipes",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "symphobia-2",
+    "instrumentId": "low-strings-ensemble",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      }
+    ]
+  }
+]

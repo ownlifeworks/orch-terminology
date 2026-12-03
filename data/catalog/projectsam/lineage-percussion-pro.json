@@ -1,0 +1,395 @@
+[
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "timpani",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "glockenspiel",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "vibraphone",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "xylophone",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "marimba",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "tubular-bells",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "crotales",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "celeste",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "suspended-cymbals",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "cymbal",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "tam-tam",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "snare",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "snare-ensemble",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "gran-cassa",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      },
+      {
+        "articulationId": "rolls",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "bongos",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "conga",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "timbales",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "concert-toms",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "rototoms",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "woodblocks",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "temple-blocks",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "cowbells",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "triangle",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "bell-tree",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "wind-chimes",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "anvil",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "claves",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "castanets",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "cabasa",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "shakers",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "tambourine",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "sleigh-bells",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "whip",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "guiro",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "projectsam",
+    "libraryId": "lineage-percussion-pro",
+    "instrumentId": "vibraslap",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      }
+    ]
+  }
+]

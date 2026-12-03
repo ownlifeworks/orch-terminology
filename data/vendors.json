@@ -99,6 +99,7 @@
       "name": "Insanity Samples",
       "aliases": ["is"]
     },
+    { "id": "strezov-sampling", "name": "Strezov Sampling", "aliases": ["strezov"] },
     { "id": "fracture-sounds", "name": "Fracture Sounds", "aliases": ["fs"] }
   ]
 }

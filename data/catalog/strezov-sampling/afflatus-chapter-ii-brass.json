@@ -1,0 +1,906 @@
+[
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-ii-brass",
+    "instrumentId": "horns-a2",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "muted",
+          "hand-muted"
+        ]
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": [
+          "muted",
+          "hand-muted"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "muted",
+          "hand-muted"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "muted",
+          "hand-muted"
+        ]
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": [
+          "muted",
+          "hand-muted"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "muted",
+          "hand-muted"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "muted",
+          "hand-muted"
+        ]
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": [
+          "muted",
+          "hand-muted"
+        ]
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": [
+          "muted",
+          "hand-muted"
+        ]
+      },
+      {
+        "articulationId": "rips",
+        "variantIds": [
+          "muted",
+          "hand-muted"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-ii-brass",
+    "instrumentId": "horns-a4",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "muted",
+          "hand-muted"
+        ]
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": [
+          "muted",
+          "hand-muted"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "muted",
+          "hand-muted"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "muted",
+          "hand-muted"
+        ]
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": [
+          "muted",
+          "hand-muted"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "muted",
+          "hand-muted"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "muted",
+          "hand-muted"
+        ]
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": [
+          "muted",
+          "hand-muted"
+        ]
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": [
+          "muted",
+          "hand-muted"
+        ]
+      },
+      {
+        "articulationId": "rips",
+        "variantIds": [
+          "muted",
+          "hand-muted"
+        ]
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-ii-brass",
+    "instrumentId": "trumpets-a3",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-ii-brass",
+    "instrumentId": "trombone-ensemble",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "glissando",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-ii-brass",
+    "instrumentId": "tubas-a2",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": []
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "glissando",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-ii-brass",
+    "instrumentId": "low-brass-ensemble",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": []
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-ii-brass",
+    "instrumentId": "horn",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "muted",
+          "hand-muted"
+        ]
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": [
+          "muted",
+          "hand-muted"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "muted",
+          "hand-muted"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "muted",
+          "hand-muted"
+        ]
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": [
+          "muted",
+          "hand-muted"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "muted",
+          "hand-muted"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "muted",
+          "hand-muted"
+        ]
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": [
+          "muted",
+          "hand-muted"
+        ]
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": [
+          "muted",
+          "hand-muted"
+        ]
+      },
+      {
+        "articulationId": "rips",
+        "variantIds": [
+          "muted",
+          "hand-muted"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-ii-brass",
+    "instrumentId": "trumpet",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": [
+          "muted"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-ii-brass",
+    "instrumentId": "tenor-trombone",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "glissando",
+        "variantIds": [
+          "muted"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-ii-brass",
+    "instrumentId": "bass-trombone",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "glissando",
+        "variantIds": [
+          "muted"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-ii-brass",
+    "instrumentId": "cimbasso",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "glissando",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-ii-brass",
+    "instrumentId": "tuba",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-ii-brass",
+    "instrumentId": "brass-ensemble",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-ii-brass",
+    "instrumentId": "trumpets-horns",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-ii-brass",
+    "instrumentId": "trumpets-trombones",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "afflatus-chapter-ii-brass",
+    "instrumentId": "horns-trombones",
+    "articulations": [
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "cup-mute"
+        ]
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": [
+          "cup-mute"
+        ]
+      }
+    ]
+  }
+]

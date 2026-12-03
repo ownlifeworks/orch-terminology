@@ -1,0 +1,271 @@
+[
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "string-contours-2",
+    "instrumentId": "strings-ensemble",
+    "articulations": [
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "expressive"
+        ]
+      },
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "string-contours-2",
+    "instrumentId": "violin",
+    "articulations": [
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "expressive"
+        ]
+      },
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pitch-bend",
+        "variantIds": []
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "string-contours-2",
+    "instrumentId": "cello",
+    "articulations": [
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "expressive"
+        ]
+      },
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pitch-bend",
+        "variantIds": []
+      },
+      {
+        "articulationId": "detache",
+        "variantIds": [
+          "slow"
+        ]
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "string-contours-2",
+    "instrumentId": "violins",
+    "articulations": [
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "expressive"
+        ]
+      },
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pitch-bend",
+        "variantIds": []
+      },
+      {
+        "articulationId": "detache",
+        "variantIds": [
+          "slow"
+        ]
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "string-contours-2",
+    "instrumentId": "violas",
+    "articulations": [
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "expressive"
+        ]
+      },
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pitch-bend",
+        "variantIds": []
+      },
+      {
+        "articulationId": "detache",
+        "variantIds": [
+          "slow"
+        ]
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "string-contours-2",
+    "instrumentId": "celli",
+    "articulations": [
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "expressive"
+        ]
+      },
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pitch-bend",
+        "variantIds": []
+      },
+      {
+        "articulationId": "detache",
+        "variantIds": [
+          "slow"
+        ]
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "strezov-sampling",
+    "libraryId": "string-contours-2",
+    "instrumentId": "basses",
+    "articulations": [
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "expressive"
+        ]
+      },
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pitch-bend",
+        "variantIds": []
+      },
+      {
+        "articulationId": "detache",
+        "variantIds": [
+          "slow"
+        ]
+      }
+    ]
+  }
+]
