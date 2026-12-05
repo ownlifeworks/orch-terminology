@@ -886,6 +886,1269 @@
         }
       }
     },
+    "flugelhorns-a4": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 48,
+          "max": 79
+        },
+        "measurementRange": {
+          "min": 55,
+          "max": 72
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Approximation based on canonical flugelhorn pitch range."
+    },
+    "flugelhorns-a3": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 48,
+          "max": 79
+        },
+        "measurementRange": {
+          "min": 55,
+          "max": 72
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Approximation based on canonical flugelhorn pitch range."
+    },
+    "mellow-low-brass": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 26,
+          "max": 77
+        },
+        "measurementRange": {
+          "min": 36,
+          "max": 53
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Approximation based on canonical low-brass-ensemble pitch range."
+    },
+    "mellow-brass-ensemble": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 26,
+          "max": 91
+        },
+        "measurementRange": {
+          "min": 46,
+          "max": 72
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Approximation based on canonical brass-ensemble pitch range."
+    },
+    "harps-a6": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 24,
+          "max": 103
+        },
+        "measurementRange": {
+          "min": 48,
+          "max": 84
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Approximation based on canonical harp pitch range."
+    },
+    "alto-flutes-a3": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 55,
+          "max": 91
+        },
+        "measurementRange": {
+          "min": 60,
+          "max": 72
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Approximation based on canonical alto-flute pitch range."
+    },
+    "bass-clarinets-a3": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 34,
+          "max": 83
+        },
+        "measurementRange": {
+          "min": 43,
+          "max": 55
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Approximation based on canonical bass-clarinet pitch range."
+    },
+    "contrabass-clarinets-a3": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 24,
+          "max": 60
+        },
+        "measurementRange": {
+          "min": 43,
+          "max": 55
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Approximation based on canonical contrabass-clarinet pitch range."
+    },
+    "wagner-tubas-a3": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 35,
+          "max": 77
+        },
+        "measurementRange": {
+          "min": 48,
+          "max": 65
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Approximation based on canonical wagner-tuba pitch range."
+    },
+    "bass-trumpets-a3": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 40,
+          "max": 70
+        },
+        "measurementRange": {
+          "min": 48,
+          "max": 65
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Approximation based on canonical bass-trumpet pitch range."
+    },
+    "pianos-a3": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 21,
+          "max": 108
+        },
+        "measurementRange": {
+          "min": 36,
+          "max": 96
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Approximation based on canonical grand-piano pitch range."
+    },
+    "bassoons-a4": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 34,
+          "max": 75
+        },
+        "measurementRange": {
+          "min": 43,
+          "max": 55
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Approximation based on canonical bassoon pitch range."
+    },
+    "contrabassoons-a4": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 22,
+          "max": 60
+        },
+        "measurementRange": {
+          "min": 34,
+          "max": 46
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Approximation based on canonical contrabassoon pitch range."
+    },
+    "horns-a9": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 35,
+          "max": 77
+        },
+        "measurementRange": {
+          "min": 52,
+          "max": 64
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Approximation based on canonical horn pitch range."
+    },
+    "horns-a3": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 35,
+          "max": 77
+        },
+        "measurementRange": {
+          "min": 52,
+          "max": 64
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Approximation based on canonical horn pitch range."
+    },
+    "cimbassi-a3": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 35,
+          "max": 65
+        },
+        "measurementRange": {
+          "min": 40,
+          "max": 60
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Approximation based on canonical cimbasso pitch range."
+    },
+    "cornet": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 52,
+          "max": 84
+        },
+        "measurementRange": {
+          "min": 60,
+          "max": 72
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Approximation based on canonical trumpet pitch range."
+    },
+    "trumpets-a8": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 52,
+          "max": 84
+        },
+        "measurementRange": {
+          "min": 60,
+          "max": 72
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Approximation based on canonical trumpet pitch range."
+    },
+    "triple-horn": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 35,
+          "max": 77
+        },
+        "measurementRange": {
+          "min": 52,
+          "max": 64
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Approximation based on canonical horn pitch range."
+    },
+    "euphoniums-a3": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 40,
+          "max": 70
+        },
+        "measurementRange": {
+          "min": 46,
+          "max": 60
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Approximation based on canonical euphonium pitch range."
+    },
+    "electric-cello": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 36,
+          "max": 81
+        },
+        "measurementRange": {
+          "min": 48,
+          "max": 60
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Approximation based on canonical cello pitch range."
+    },
+    "upright-bass": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 23,
+          "max": 67
+        },
+        "measurementRange": {
+          "min": 28,
+          "max": 40
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Approximation based on canonical doublebass pitch range."
+    },
+    "trombone-ensemble": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 40,
+          "max": 77
+        },
+        "measurementRange": {
+          "min": 46,
+          "max": 58
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Approximation based on canonical trombones-a4 pitch range."
+    },
+    "tubas-a3": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 26,
+          "max": 67
+        },
+        "measurementRange": {
+          "min": 36,
+          "max": 48
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Approximation based on canonical tuba pitch range."
+    },
+    "viennese-oboe": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 58,
+          "max": 91
+        },
+        "measurementRange": {
+          "min": 67,
+          "max": 79
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Approximation based on canonical oboe pitch range."
+    },
+    "tenor-trombones-a4": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 40,
+          "max": 77
+        },
+        "measurementRange": {
+          "min": 46,
+          "max": 58
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Approximation based on canonical tenor-trombone pitch range."
+    },
+    "horn-ensemble": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 35,
+          "max": 77
+        },
+        "measurementRange": {
+          "min": 52,
+          "max": 64
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Approximation based on canonical horn pitch range."
+    },
+    "trumpet-ensemble": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 52,
+          "max": 84
+        },
+        "measurementRange": {
+          "min": 60,
+          "max": 72
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Approximation based on canonical trumpet pitch range."
+    },
+    "trombones-a6": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 40,
+          "max": 77
+        },
+        "measurementRange": {
+          "min": 46,
+          "max": 58
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Approximation based on canonical tenor-trombone pitch range."
+    },
+    "trombones-a8": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 40,
+          "max": 77
+        },
+        "measurementRange": {
+          "min": 46,
+          "max": 58
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Approximation based on canonical tenor-trombone pitch range."
+    },
+    "bass-flute": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 48,
+          "max": 84
+        },
+        "measurementRange": {
+          "min": 60,
+          "max": 72
+        }
+      },
+      "loudness": {},
+      "rangeSource": "https://thiagoancelmo.com/reference/instrument-ranges/",
+      "rangeNote": "Representative calibration range estimated from the middle of the playable range."
+    },
+    "contrabass-flute": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 36,
+          "max": 72
+        },
+        "measurementRange": {
+          "min": 48,
+          "max": 60
+        }
+      },
+      "loudness": {},
+      "rangeSource": "https://omeka-s.grinnell.edu/s/musicalinstruments/item/8209",
+      "rangeNote": "Representative calibration range estimated from the middle of the playable range."
+    },
+    "oboe-damore": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 56,
+          "max": 85
+        },
+        "measurementRange": {
+          "min": 64,
+          "max": 76
+        }
+      },
+      "loudness": {},
+      "rangeSource": "https://thiagoancelmo.com/reference/instrument-ranges/",
+      "rangeNote": "Representative calibration range estimated from the middle of the playable range."
+    },
+    "basset-horn": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 41,
+          "max": 84
+        },
+        "measurementRange": {
+          "min": 56,
+          "max": 68
+        }
+      },
+      "loudness": {},
+      "rangeSource": "https://thiagoancelmo.com/reference/instrument-ranges/",
+      "rangeNote": "Representative calibration range estimated from the middle of the playable range."
+    },
+    "soprano-saxophone": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 56,
+          "max": 88
+        },
+        "measurementRange": {
+          "min": 66,
+          "max": 78
+        }
+      },
+      "loudness": {},
+      "rangeSource": "https://thiagoancelmo.com/reference/instrument-ranges/",
+      "rangeNote": "Representative calibration range estimated from the middle of the playable range."
+    },
+    "alto-saxophone": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 49,
+          "max": 81
+        },
+        "measurementRange": {
+          "min": 59,
+          "max": 71
+        }
+      },
+      "loudness": {},
+      "rangeSource": "https://thiagoancelmo.com/reference/instrument-ranges/",
+      "rangeNote": "Representative calibration range estimated from the middle of the playable range."
+    },
+    "tenor-saxophone": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 44,
+          "max": 76
+        },
+        "measurementRange": {
+          "min": 54,
+          "max": 66
+        }
+      },
+      "loudness": {},
+      "rangeSource": "https://thiagoancelmo.com/reference/instrument-ranges/",
+      "rangeNote": "Representative calibration range estimated from the middle of the playable range."
+    },
+    "baritone-saxophone": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 36,
+          "max": 69
+        },
+        "measurementRange": {
+          "min": 46,
+          "max": 58
+        }
+      },
+      "loudness": {},
+      "rangeSource": "https://thiagoancelmo.com/reference/instrument-ranges/",
+      "rangeNote": "Representative calibration range estimated from the middle of the playable range."
+    },
+    "harpsichord": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 29,
+          "max": 89
+        },
+        "measurementRange": {
+          "min": 53,
+          "max": 65
+        }
+      },
+      "loudness": {},
+      "rangeSource": "https://thiagoancelmo.com/reference/instrument-ranges/",
+      "rangeNote": "Representative calibration range estimated from the middle of the playable range."
+    },
+    "electric-bass-guitar": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 28,
+          "max": 67
+        },
+        "measurementRange": {
+          "min": 41,
+          "max": 53
+        }
+      },
+      "loudness": {},
+      "rangeSource": "https://thiagoancelmo.com/reference/instrument-ranges/",
+      "rangeNote": "Representative calibration range estimated from the middle of the playable range."
+    },
+    "concert-guitar": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 40,
+          "max": 83
+        },
+        "measurementRange": {
+          "min": 55,
+          "max": 67
+        }
+      },
+      "loudness": {},
+      "rangeSource": "https://thiagoancelmo.com/reference/instrument-ranges/",
+      "rangeNote": "Representative calibration range estimated from the middle of the playable range."
+    },
+    "electric-guitar": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 40,
+          "max": 86
+        },
+        "measurementRange": {
+          "min": 57,
+          "max": 69
+        }
+      },
+      "loudness": {},
+      "rangeSource": "https://musica-terra.com/interactive/instrumentarium/electric-guitar/?lang=en",
+      "rangeNote": "Representative calibration range estimated from the middle of the playable range."
+    },
+    "mandolin": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 55,
+          "max": 93
+        },
+        "measurementRange": {
+          "min": 68,
+          "max": 80
+        }
+      },
+      "loudness": {},
+      "rangeSource": "https://thiagoancelmo.com/reference/instrument-ranges/",
+      "rangeNote": "Representative calibration range estimated from the middle of the playable range."
+    },
+    "accordion": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 53,
+          "max": 93
+        },
+        "measurementRange": {
+          "min": 67,
+          "max": 79
+        }
+      },
+      "loudness": {},
+      "rangeSource": "https://thiagoancelmo.com/reference/instrument-ranges/",
+      "rangeNote": "Representative calibration range estimated from the middle of the playable range."
+    },
+    "alto-trombone": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 45,
+          "max": 79
+        },
+        "measurementRange": {
+          "min": 56,
+          "max": 68
+        }
+      },
+      "loudness": {},
+      "rangeSource": "https://orchestralibrary.com/reftables/rang.html",
+      "rangeNote": "Representative calibration range estimated from the middle of the playable range."
+    },
+    "erhu": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 62,
+          "max": 98
+        },
+        "measurementRange": {
+          "min": 74,
+          "max": 86
+        }
+      },
+      "loudness": {},
+      "rangeSource": "https://omeka-s.grinnell.edu/s/MusicalInstruments/item/645",
+      "rangeNote": "Representative calibration range estimated from the middle of the playable range."
+    },
+    "bansuri": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 59,
+          "max": 89
+        },
+        "measurementRange": {
+          "min": 68,
+          "max": 80
+        }
+      },
+      "loudness": {},
+      "rangeSource": "https://musica-terra.com/interactive/instrumentarium/?lang=en",
+      "rangeNote": "Representative calibration range estimated from the middle of the playable range."
+    },
+    "dizi": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 69,
+          "max": 98
+        },
+        "measurementRange": {
+          "min": 77,
+          "max": 89
+        }
+      },
+      "loudness": {},
+      "rangeSource": "https://musica-terra.com/interactive/instrumentarium/?lang=en",
+      "rangeNote": "Representative calibration range estimated from the middle of the playable range."
+    },
+    "shakuhachi": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 62,
+          "max": 86
+        },
+        "measurementRange": {
+          "min": 68,
+          "max": 80
+        }
+      },
+      "loudness": {},
+      "rangeSource": "https://musica-terra.com/interactive/instrumentarium/electric-guitar/?lang=en",
+      "rangeNote": "Representative calibration range estimated from the middle of the playable range."
+    },
+    "duduk": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 55,
+          "max": 74
+        },
+        "measurementRange": {
+          "min": 58,
+          "max": 70
+        }
+      },
+      "loudness": {},
+      "rangeSource": "https://musica-terra.com/interactive/instrumentarium/electric-guitar/?lang=en",
+      "rangeNote": "Representative calibration range estimated from the middle of the playable range."
+    },
+    "tin-whistle": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 74,
+          "max": 98
+        },
+        "measurementRange": {
+          "min": 80,
+          "max": 92
+        }
+      },
+      "loudness": {},
+      "rangeSource": "https://thiagoancelmo.com/reference/instrument-ranges/",
+      "rangeNote": "Representative calibration range estimated from the middle of the playable range."
+    },
+    "bass-flutes-a3": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 48,
+          "max": 84
+        },
+        "measurementRange": {
+          "min": 60,
+          "max": 72
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Approximation based on canonical bass-flute pitch range."
+    },
+    "flute-violins": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 55,
+          "max": 105
+        },
+        "measurementRange": {
+          "min": 74,
+          "max": 86
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Combined outer span of canonical ranges: flute, violin.",
+      "rangeNote": "Outer span only; not every member can play every note. Calibration range is estimated."
+    },
+    "trumpet-violins": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 52,
+          "max": 105
+        },
+        "measurementRange": {
+          "min": 72,
+          "max": 84
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Combined outer span of canonical ranges: trumpet, violin.",
+      "rangeNote": "Outer span only; not every member can play every note. Calibration range is estimated."
+    },
+    "horns-woodwinds-violas": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 34,
+          "max": 110
+        },
+        "measurementRange": {
+          "min": 66,
+          "max": 78
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Combined outer span of canonical ranges: horn, woodwinds-ensemble, viola.",
+      "rangeNote": "Outer span only; not every member can play every note. Calibration range is estimated."
+    },
+    "8-horns-12-celli": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 35,
+          "max": 81
+        },
+        "measurementRange": {
+          "min": 52,
+          "max": 64
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Combined outer span of canonical ranges: horn, cello.",
+      "rangeNote": "Outer span only; not every member can play every note. Calibration range is estimated."
+    },
+    "string-quartet": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 36,
+          "max": 105
+        },
+        "measurementRange": {
+          "min": 64,
+          "max": 76
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Combined outer span of canonical ranges: violin, viola, cello.",
+      "rangeNote": "Outer span only; not every member can play every note. Calibration range is estimated."
+    },
+    "flute-piccolo": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 59,
+          "max": 110
+        },
+        "measurementRange": {
+          "min": 78,
+          "max": 90
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Combined outer span of canonical ranges: flute, piccolo.",
+      "rangeNote": "Outer span only; not every member can play every note. Calibration range is estimated."
+    },
+    "flute-oboe-clarinet": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 50,
+          "max": 98
+        },
+        "measurementRange": {
+          "min": 68,
+          "max": 80
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Combined outer span of canonical ranges: flute, oboe, clarinet.",
+      "rangeNote": "Outer span only; not every member can play every note. Calibration range is estimated."
+    },
+    "horn-wagner-tuba-trombone": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 35,
+          "max": 77
+        },
+        "measurementRange": {
+          "min": 50,
+          "max": 62
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Combined outer span of canonical ranges: horn, wagner-tuba, tenor-trombone.",
+      "rangeNote": "Outer span only; not every member can play every note. Calibration range is estimated."
+    },
+    "trumpet-muted-trumpet": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 52,
+          "max": 84
+        },
+        "measurementRange": {
+          "min": 62,
+          "max": 74
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Combined outer span of canonical ranges: trumpet.",
+      "rangeNote": "Outer span only; not every member can play every note. Calibration range is estimated."
+    },
+    "flute-english-horn-muted-trumpet": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 52,
+          "max": 98
+        },
+        "measurementRange": {
+          "min": 69,
+          "max": 81
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Combined outer span of canonical ranges: flute, english-horn, trumpet.",
+      "rangeNote": "Outer span only; not every member can play every note. Calibration range is estimated."
+    },
+    "bassoon-horn": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 34,
+          "max": 77
+        },
+        "measurementRange": {
+          "min": 49,
+          "max": 61
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Combined outer span of canonical ranges: bassoon, horn.",
+      "rangeNote": "Outer span only; not every member can play every note. Calibration range is estimated."
+    },
+    "bass-clarinet-muted-bass-trombone": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 22,
+          "max": 83
+        },
+        "measurementRange": {
+          "min": 46,
+          "max": 58
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Combined outer span of canonical ranges: bass-clarinet, bass-trombone.",
+      "rangeNote": "Outer span only; not every member can play every note. Calibration range is estimated."
+    },
+    "contrabassoon-euphonium-tuba": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 22,
+          "max": 70
+        },
+        "measurementRange": {
+          "min": 40,
+          "max": 52
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Combined outer span of canonical ranges: contrabassoon, euphonium, tuba.",
+      "rangeNote": "Outer span only; not every member can play every note. Calibration range is estimated."
+    },
+    "marimba-xylophone-piano": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 21,
+          "max": 108
+        },
+        "measurementRange": {
+          "min": 58,
+          "max": 70
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Combined outer span of canonical ranges: marimba, xylophone, grand-piano.",
+      "rangeNote": "Outer span only; not every member can play every note. Calibration range is estimated."
+    },
+    "trumpets-horns": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 35,
+          "max": 84
+        },
+        "measurementRange": {
+          "min": 53,
+          "max": 65
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Combined outer span of canonical ranges: trumpet, horn.",
+      "rangeNote": "Outer span only; not every member can play every note. Calibration range is estimated."
+    },
+    "horns-trombones": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 22,
+          "max": 77
+        },
+        "measurementRange": {
+          "min": 43,
+          "max": 55
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Combined outer span of canonical ranges: horn, tenor-trombone, bass-trombone.",
+      "rangeNote": "Outer span only; not every member can play every note. Calibration range is estimated."
+    },
+    "strings-brass-ensemble": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 23,
+          "max": 105
+        },
+        "measurementRange": {
+          "min": 58,
+          "max": 70
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Combined outer span of canonical ranges: strings-ensemble, brass-ensemble.",
+      "rangeNote": "Outer span only; not every member can play every note. Calibration range is estimated."
+    },
+    "choir": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 36,
+          "max": 81
+        },
+        "measurementRange": {
+          "min": 52,
+          "max": 64
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Combined outer span of canonical ranges: sopranos, altos, tenors, basses-voice.",
+      "rangeNote": "Outer span only; not every member can play every note. Calibration range is estimated."
+    },
+    "mixed-choir": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 36,
+          "max": 81
+        },
+        "measurementRange": {
+          "min": 52,
+          "max": 64
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Combined outer span of canonical ranges: sopranos, altos, tenors, basses-voice.",
+      "rangeNote": "Outer span only; not every member can play every note. Calibration range is estimated."
+    },
+    "womens-choir": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 53,
+          "max": 81
+        },
+        "measurementRange": {
+          "min": 61,
+          "max": 73
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Combined outer span of canonical ranges: sopranos, altos.",
+      "rangeNote": "Outer span only; not every member can play every note. Calibration range is estimated."
+    },
+    "mens-choir": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 36,
+          "max": 69
+        },
+        "measurementRange": {
+          "min": 46,
+          "max": 58
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Combined outer span of canonical ranges: tenors, basses-voice.",
+      "rangeNote": "Outer span only; not every member can play every note. Calibration range is estimated."
+    },
+    "electric-guitar-bass-ensemble": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 28,
+          "max": 86
+        },
+        "measurementRange": {
+          "min": 51,
+          "max": 63
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Combined outer span of canonical ranges: electric-guitar, electric-bass-guitar.",
+      "rangeNote": "Outer span only; not every member can play every note. Calibration range is estimated."
+    },
+    "bass-oboe": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 47,
+          "max": 78
+        },
+        "measurementRange": {
+          "min": 58,
+          "max": 66
+        }
+      },
+      "loudness": {},
+      "rangeSource": "https://andrewhugill.com/OrchestraManual/oboe_range.html",
+      "rangeNote": "Representative calibration range estimated from the middle of the playable range."
+    },
+    "basset-clarinet": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 45,
+          "max": 93
+        },
+        "measurementRange": {
+          "min": 65,
+          "max": 73
+        }
+      },
+      "loudness": {},
+      "rangeSource": "https://en.wikipedia.org/wiki/Basset_clarinet",
+      "rangeNote": "Representative calibration range estimated from the middle of the playable range."
+    },
+    "low-whistle": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 62,
+          "max": 86
+        },
+        "measurementRange": {
+          "min": 70,
+          "max": 78
+        }
+      },
+      "loudness": {},
+      "rangeSource": "https://en.wikipedia.org/wiki/Low_whistle",
+      "rangeNote": "Representative calibration range estimated from the middle of the playable range."
+    },
+    "uilleann-pipes": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 62,
+          "max": 86
+        },
+        "measurementRange": {
+          "min": 70,
+          "max": 78
+        }
+      },
+      "loudness": {},
+      "rangeSource": "https://micarchive.com/instruments/uilleann-pipes/",
+      "rangeNote": "Representative calibration range estimated from the middle of the playable range."
+    },
+    "childrens-choir": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 60,
+          "max": 77
+        },
+        "measurementRange": {
+          "min": 64,
+          "max": 72
+        }
+      },
+      "loudness": {},
+      "rangeSource": "https://acda-publications.s3.us-east-2.amazonaws.com/CJ/MarchApril2023/HoutsMarApr23.pdf",
+      "rangeNote": "Representative calibration range estimated from the middle of the playable range."
+    },
+    "bass-oboe-basset-horn": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 41,
+          "max": 84
+        },
+        "measurementRange": {
+          "min": 56,
+          "max": 68
+        }
+      },
+      "loudness": {},
+      "rangeSource": "Combined outer span of canonical ranges: bass-oboe, basset-horn.",
+      "rangeNote": "Outer span only; not every member can play every note. Calibration range is estimated."
+    },
+    "german-trumpet": {
+      "dataQuality": "approximation",
+      "pitch": {
+        "range": {
+          "min": 52,
+          "max": 84
+        },
+        "measurementRange": {
+          "min": 60,
+          "max": 72
+        }
+      },
+      "loudness": {}
+    },
     "trumpet": {
       "pitch": {
         "range": {
