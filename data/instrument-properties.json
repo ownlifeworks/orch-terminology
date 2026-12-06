@@ -38,7 +38,39 @@
         ]
       }
     },
+    "flute-1": {
+      "synchron": {
+        "all": [
+          "Flute 1",
+          "Flute 2"
+        ]
+      }
+    },
+    "flute-2": {
+      "synchron": {
+        "all": [
+          "Flute 1",
+          "Flute 2"
+        ]
+      }
+    },
     "oboe": {
+      "synchron": {
+        "all": [
+          "Oboe 1",
+          "Oboe 2"
+        ]
+      }
+    },
+    "oboe-1": {
+      "synchron": {
+        "all": [
+          "Oboe 1",
+          "Oboe 2"
+        ]
+      }
+    },
+    "oboe-2": {
       "synchron": {
         "all": [
           "Oboe 1",
@@ -54,7 +86,39 @@
         ]
       }
     },
+    "clarinet-1": {
+      "synchron": {
+        "all": [
+          "Clarinet 1",
+          "Clarinet 2"
+        ]
+      }
+    },
+    "clarinet-2": {
+      "synchron": {
+        "all": [
+          "Clarinet 1",
+          "Clarinet 2"
+        ]
+      }
+    },
     "bassoon": {
+      "synchron": {
+        "all": [
+          "Bassoon 1",
+          "Bassoon 2"
+        ]
+      }
+    },
+    "bassoon-1": {
+      "synchron": {
+        "all": [
+          "Bassoon 1",
+          "Bassoon 2"
+        ]
+      }
+    },
+    "bassoon-2": {
       "synchron": {
         "all": [
           "Bassoon 1",
@@ -70,6 +134,38 @@
         ]
       }
     },
+    "trumpet-1": {
+      "synchron": {
+        "all": [
+          "Trumpet 1",
+          "Trumpet 2"
+        ]
+      }
+    },
+    "trumpet-2": {
+      "synchron": {
+        "all": [
+          "Trumpet 1",
+          "Trumpet 2"
+        ]
+      }
+    },
+    "trumpet-3": {
+      "synchron": {
+        "all": [
+          "Trumpet 1",
+          "Trumpet 2"
+        ]
+      }
+    },
+    "trumpet-4": {
+      "synchron": {
+        "all": [
+          "Trumpet 1",
+          "Trumpet 2"
+        ]
+      }
+    },
     "horn": {
       "synchron": {
         "all": [
@@ -78,7 +174,63 @@
         ]
       }
     },
+    "horn-1": {
+      "synchron": {
+        "all": [
+          "Horn 1",
+          "Horn 2"
+        ]
+      }
+    },
+    "horn-2": {
+      "synchron": {
+        "all": [
+          "Horn 1",
+          "Horn 2"
+        ]
+      }
+    },
+    "horn-3": {
+      "synchron": {
+        "all": [
+          "Horn 1",
+          "Horn 2"
+        ]
+      }
+    },
+    "horn-4": {
+      "synchron": {
+        "all": [
+          "Horn 1",
+          "Horn 2"
+        ]
+      }
+    },
     "tenor-trombone": {
+      "synchron": {
+        "long": [
+          "Trombone 1",
+          "Trombone 2"
+        ]
+      }
+    },
+    "trombone-1": {
+      "synchron": {
+        "long": [
+          "Trombone 1",
+          "Trombone 2"
+        ]
+      }
+    },
+    "trombone-2": {
+      "synchron": {
+        "long": [
+          "Trombone 1",
+          "Trombone 2"
+        ]
+      }
+    },
+    "trombone-3": {
       "synchron": {
         "long": [
           "Trombone 1",
@@ -195,6 +347,118 @@
       }
     },
     "flute": {
+      "pitch": {
+        "range": {
+          "min": 59,
+          "max": 98
+        },
+        "measurementRange": {
+          "min": 72,
+          "max": 84
+        }
+      },
+      "loudness": {
+        "long": {
+          "working": -35.5,
+          "max": -31.5
+        },
+        "short": {
+          "working": -44.0,
+          "max": -37.5
+        }
+      },
+      "references": {
+        "berklee": {
+          "long": {
+            "working": -34.1,
+            "max": -30.4
+          },
+          "short": {
+            "working": -41.8,
+            "max": -36.2
+          }
+        },
+        "synchron": {
+          "long": {
+            "working": [
+              -37.3,
+              -35.7
+            ],
+            "max": [
+              -31.2,
+              -33.3
+            ]
+          },
+          "short": {
+            "working": [
+              -45.0,
+              -46.4
+            ],
+            "max": [
+              -38.7,
+              -39.0
+            ]
+          }
+        }
+      }
+    },
+    "flute-1": {
+      "pitch": {
+        "range": {
+          "min": 59,
+          "max": 98
+        },
+        "measurementRange": {
+          "min": 72,
+          "max": 84
+        }
+      },
+      "loudness": {
+        "long": {
+          "working": -35.5,
+          "max": -31.5
+        },
+        "short": {
+          "working": -44.0,
+          "max": -37.5
+        }
+      },
+      "references": {
+        "berklee": {
+          "long": {
+            "working": -34.1,
+            "max": -30.4
+          },
+          "short": {
+            "working": -41.8,
+            "max": -36.2
+          }
+        },
+        "synchron": {
+          "long": {
+            "working": [
+              -37.3,
+              -35.7
+            ],
+            "max": [
+              -31.2,
+              -33.3
+            ]
+          },
+          "short": {
+            "working": [
+              -45.0,
+              -46.4
+            ],
+            "max": [
+              -38.7,
+              -39.0
+            ]
+          }
+        }
+      }
+    },
+    "flute-2": {
       "pitch": {
         "range": {
           "min": 59,
@@ -410,6 +674,118 @@
         }
       }
     },
+    "oboe-1": {
+      "pitch": {
+        "range": {
+          "min": 58,
+          "max": 91
+        },
+        "measurementRange": {
+          "min": 67,
+          "max": 79
+        }
+      },
+      "loudness": {
+        "long": {
+          "working": -32.0,
+          "max": -27.0
+        },
+        "short": {
+          "working": -41.0,
+          "max": -34.5
+        }
+      },
+      "references": {
+        "berklee": {
+          "long": {
+            "working": -30.5,
+            "max": -26.5
+          },
+          "short": {
+            "working": -37.6,
+            "max": -32.0
+          }
+        },
+        "synchron": {
+          "long": {
+            "working": [
+              -32.6,
+              -33.5
+            ],
+            "max": [
+              -26.5,
+              -27.8
+            ]
+          },
+          "short": {
+            "working": [
+              -42.1,
+              -45.8
+            ],
+            "max": [
+              -34.1,
+              -40.2
+            ]
+          }
+        }
+      }
+    },
+    "oboe-2": {
+      "pitch": {
+        "range": {
+          "min": 58,
+          "max": 91
+        },
+        "measurementRange": {
+          "min": 67,
+          "max": 79
+        }
+      },
+      "loudness": {
+        "long": {
+          "working": -32.0,
+          "max": -27.0
+        },
+        "short": {
+          "working": -41.0,
+          "max": -34.5
+        }
+      },
+      "references": {
+        "berklee": {
+          "long": {
+            "working": -30.5,
+            "max": -26.5
+          },
+          "short": {
+            "working": -37.6,
+            "max": -32.0
+          }
+        },
+        "synchron": {
+          "long": {
+            "working": [
+              -32.6,
+              -33.5
+            ],
+            "max": [
+              -26.5,
+              -27.8
+            ]
+          },
+          "short": {
+            "working": [
+              -42.1,
+              -45.8
+            ],
+            "max": [
+              -34.1,
+              -40.2
+            ]
+          }
+        }
+      }
+    },
     "oboes-a2": {
       "pitch": {
         "range": {
@@ -570,6 +946,118 @@
         }
       }
     },
+    "clarinet-1": {
+      "pitch": {
+        "range": {
+          "min": 50,
+          "max": 94
+        },
+        "measurementRange": {
+          "min": 60,
+          "max": 72
+        }
+      },
+      "loudness": {
+        "long": {
+          "working": -34.0,
+          "max": -30.0
+        },
+        "short": {
+          "working": -43.5,
+          "max": -36.5
+        }
+      },
+      "references": {
+        "berklee": {
+          "long": {
+            "working": -32.5,
+            "max": -29.7
+          },
+          "short": {
+            "working": -44.4,
+            "max": -34.5
+          }
+        },
+        "synchron": {
+          "long": {
+            "working": [
+              -32.6,
+              -38.0
+            ],
+            "max": [
+              -29.7,
+              -31.5
+            ]
+          },
+          "short": {
+            "working": [
+              -43.4,
+              -41.8
+            ],
+            "max": [
+              -37.8,
+              -38.4
+            ]
+          }
+        }
+      }
+    },
+    "clarinet-2": {
+      "pitch": {
+        "range": {
+          "min": 50,
+          "max": 94
+        },
+        "measurementRange": {
+          "min": 60,
+          "max": 72
+        }
+      },
+      "loudness": {
+        "long": {
+          "working": -34.0,
+          "max": -30.0
+        },
+        "short": {
+          "working": -43.5,
+          "max": -36.5
+        }
+      },
+      "references": {
+        "berklee": {
+          "long": {
+            "working": -32.5,
+            "max": -29.7
+          },
+          "short": {
+            "working": -44.4,
+            "max": -34.5
+          }
+        },
+        "synchron": {
+          "long": {
+            "working": [
+              -32.6,
+              -38.0
+            ],
+            "max": [
+              -29.7,
+              -31.5
+            ]
+          },
+          "short": {
+            "working": [
+              -43.4,
+              -41.8
+            ],
+            "max": [
+              -37.8,
+              -38.4
+            ]
+          }
+        }
+      }
+    },
     "clarinets-a2": {
       "pitch": {
         "range": {
@@ -675,6 +1163,118 @@
       }
     },
     "bassoon": {
+      "pitch": {
+        "range": {
+          "min": 34,
+          "max": 75
+        },
+        "measurementRange": {
+          "min": 43,
+          "max": 55
+        }
+      },
+      "loudness": {
+        "long": {
+          "working": -35.0,
+          "max": -32.0
+        },
+        "short": {
+          "working": -46.5,
+          "max": -41.0
+        }
+      },
+      "references": {
+        "berklee": {
+          "long": {
+            "working": -31.7,
+            "max": -29.0
+          },
+          "short": {
+            "working": -42.9,
+            "max": -38.1
+          }
+        },
+        "synchron": {
+          "long": {
+            "working": [
+              -36.2,
+              -40.2
+            ],
+            "max": [
+              -33.2,
+              -36.5
+            ]
+          },
+          "short": {
+            "working": [
+              -48.5,
+              -52.4
+            ],
+            "max": [
+              -41.3,
+              -46.5
+            ]
+          }
+        }
+      }
+    },
+    "bassoon-1": {
+      "pitch": {
+        "range": {
+          "min": 34,
+          "max": 75
+        },
+        "measurementRange": {
+          "min": 43,
+          "max": 55
+        }
+      },
+      "loudness": {
+        "long": {
+          "working": -35.0,
+          "max": -32.0
+        },
+        "short": {
+          "working": -46.5,
+          "max": -41.0
+        }
+      },
+      "references": {
+        "berklee": {
+          "long": {
+            "working": -31.7,
+            "max": -29.0
+          },
+          "short": {
+            "working": -42.9,
+            "max": -38.1
+          }
+        },
+        "synchron": {
+          "long": {
+            "working": [
+              -36.2,
+              -40.2
+            ],
+            "max": [
+              -33.2,
+              -36.5
+            ]
+          },
+          "short": {
+            "working": [
+              -48.5,
+              -52.4
+            ],
+            "max": [
+              -41.3,
+              -46.5
+            ]
+          }
+        }
+      }
+    },
+    "bassoon-2": {
       "pitch": {
         "range": {
           "min": 34,
@@ -2205,6 +2805,230 @@
         }
       }
     },
+    "trumpet-1": {
+      "pitch": {
+        "range": {
+          "min": 52,
+          "max": 84
+        },
+        "measurementRange": {
+          "min": 60,
+          "max": 72
+        }
+      },
+      "loudness": {
+        "long": {
+          "working": -28.0,
+          "max": -22.5
+        },
+        "short": {
+          "working": -38.5,
+          "max": -30.0
+        }
+      },
+      "references": {
+        "berklee": {
+          "long": {
+            "working": -25.1,
+            "max": -21.0
+          },
+          "short": {
+            "working": -36.0,
+            "max": -26.8
+          }
+        },
+        "synchron": {
+          "long": {
+            "working": [
+              -35.1,
+              -33.8
+            ],
+            "max": [
+              -27.0,
+              -23.4
+            ]
+          },
+          "short": {
+            "working": [
+              -45.1,
+              -44.4
+            ],
+            "max": [
+              -40.5,
+              -34.8
+            ]
+          }
+        }
+      }
+    },
+    "trumpet-2": {
+      "pitch": {
+        "range": {
+          "min": 52,
+          "max": 84
+        },
+        "measurementRange": {
+          "min": 60,
+          "max": 72
+        }
+      },
+      "loudness": {
+        "long": {
+          "working": -28.0,
+          "max": -22.5
+        },
+        "short": {
+          "working": -38.5,
+          "max": -30.0
+        }
+      },
+      "references": {
+        "berklee": {
+          "long": {
+            "working": -25.1,
+            "max": -21.0
+          },
+          "short": {
+            "working": -36.0,
+            "max": -26.8
+          }
+        },
+        "synchron": {
+          "long": {
+            "working": [
+              -35.1,
+              -33.8
+            ],
+            "max": [
+              -27.0,
+              -23.4
+            ]
+          },
+          "short": {
+            "working": [
+              -45.1,
+              -44.4
+            ],
+            "max": [
+              -40.5,
+              -34.8
+            ]
+          }
+        }
+      }
+    },
+    "trumpet-3": {
+      "pitch": {
+        "range": {
+          "min": 52,
+          "max": 84
+        },
+        "measurementRange": {
+          "min": 60,
+          "max": 72
+        }
+      },
+      "loudness": {
+        "long": {
+          "working": -28.0,
+          "max": -22.5
+        },
+        "short": {
+          "working": -38.5,
+          "max": -30.0
+        }
+      },
+      "references": {
+        "berklee": {
+          "long": {
+            "working": -25.1,
+            "max": -21.0
+          },
+          "short": {
+            "working": -36.0,
+            "max": -26.8
+          }
+        },
+        "synchron": {
+          "long": {
+            "working": [
+              -35.1,
+              -33.8
+            ],
+            "max": [
+              -27.0,
+              -23.4
+            ]
+          },
+          "short": {
+            "working": [
+              -45.1,
+              -44.4
+            ],
+            "max": [
+              -40.5,
+              -34.8
+            ]
+          }
+        }
+      }
+    },
+    "trumpet-4": {
+      "pitch": {
+        "range": {
+          "min": 52,
+          "max": 84
+        },
+        "measurementRange": {
+          "min": 60,
+          "max": 72
+        }
+      },
+      "loudness": {
+        "long": {
+          "working": -28.0,
+          "max": -22.5
+        },
+        "short": {
+          "working": -38.5,
+          "max": -30.0
+        }
+      },
+      "references": {
+        "berklee": {
+          "long": {
+            "working": -25.1,
+            "max": -21.0
+          },
+          "short": {
+            "working": -36.0,
+            "max": -26.8
+          }
+        },
+        "synchron": {
+          "long": {
+            "working": [
+              -35.1,
+              -33.8
+            ],
+            "max": [
+              -27.0,
+              -23.4
+            ]
+          },
+          "short": {
+            "working": [
+              -45.1,
+              -44.4
+            ],
+            "max": [
+              -40.5,
+              -34.8
+            ]
+          }
+        }
+      }
+    },
     "trumpets-a2": {
       "pitch": {
         "range": {
@@ -2310,6 +3134,230 @@
       }
     },
     "horn": {
+      "pitch": {
+        "range": {
+          "min": 35,
+          "max": 77
+        },
+        "measurementRange": {
+          "min": 52,
+          "max": 64
+        }
+      },
+      "loudness": {
+        "long": {
+          "working": -27.5,
+          "max": -22.5
+        },
+        "short": {
+          "working": -39.5,
+          "max": -30.5
+        }
+      },
+      "references": {
+        "berklee": {
+          "long": {
+            "working": -25.0,
+            "max": -20.8
+          },
+          "short": {
+            "working": -39.5,
+            "max": -27.1
+          }
+        },
+        "synchron": {
+          "long": {
+            "working": [
+              -32.4,
+              -28.7
+            ],
+            "max": [
+              -29.5,
+              -25.1
+            ]
+          },
+          "short": {
+            "working": [
+              -39.3,
+              -38.8
+            ],
+            "max": [
+              -36.5,
+              -35.3
+            ]
+          }
+        }
+      }
+    },
+    "horn-1": {
+      "pitch": {
+        "range": {
+          "min": 35,
+          "max": 77
+        },
+        "measurementRange": {
+          "min": 52,
+          "max": 64
+        }
+      },
+      "loudness": {
+        "long": {
+          "working": -27.5,
+          "max": -22.5
+        },
+        "short": {
+          "working": -39.5,
+          "max": -30.5
+        }
+      },
+      "references": {
+        "berklee": {
+          "long": {
+            "working": -25.0,
+            "max": -20.8
+          },
+          "short": {
+            "working": -39.5,
+            "max": -27.1
+          }
+        },
+        "synchron": {
+          "long": {
+            "working": [
+              -32.4,
+              -28.7
+            ],
+            "max": [
+              -29.5,
+              -25.1
+            ]
+          },
+          "short": {
+            "working": [
+              -39.3,
+              -38.8
+            ],
+            "max": [
+              -36.5,
+              -35.3
+            ]
+          }
+        }
+      }
+    },
+    "horn-2": {
+      "pitch": {
+        "range": {
+          "min": 35,
+          "max": 77
+        },
+        "measurementRange": {
+          "min": 52,
+          "max": 64
+        }
+      },
+      "loudness": {
+        "long": {
+          "working": -27.5,
+          "max": -22.5
+        },
+        "short": {
+          "working": -39.5,
+          "max": -30.5
+        }
+      },
+      "references": {
+        "berklee": {
+          "long": {
+            "working": -25.0,
+            "max": -20.8
+          },
+          "short": {
+            "working": -39.5,
+            "max": -27.1
+          }
+        },
+        "synchron": {
+          "long": {
+            "working": [
+              -32.4,
+              -28.7
+            ],
+            "max": [
+              -29.5,
+              -25.1
+            ]
+          },
+          "short": {
+            "working": [
+              -39.3,
+              -38.8
+            ],
+            "max": [
+              -36.5,
+              -35.3
+            ]
+          }
+        }
+      }
+    },
+    "horn-3": {
+      "pitch": {
+        "range": {
+          "min": 35,
+          "max": 77
+        },
+        "measurementRange": {
+          "min": 52,
+          "max": 64
+        }
+      },
+      "loudness": {
+        "long": {
+          "working": -27.5,
+          "max": -22.5
+        },
+        "short": {
+          "working": -39.5,
+          "max": -30.5
+        }
+      },
+      "references": {
+        "berklee": {
+          "long": {
+            "working": -25.0,
+            "max": -20.8
+          },
+          "short": {
+            "working": -39.5,
+            "max": -27.1
+          }
+        },
+        "synchron": {
+          "long": {
+            "working": [
+              -32.4,
+              -28.7
+            ],
+            "max": [
+              -29.5,
+              -25.1
+            ]
+          },
+          "short": {
+            "working": [
+              -39.3,
+              -38.8
+            ],
+            "max": [
+              -36.5,
+              -35.3
+            ]
+          }
+        }
+      }
+    },
+    "horn-4": {
       "pitch": {
         "range": {
           "min": 35,
@@ -2640,6 +3688,168 @@
       "loudness": {}
     },
     "tenor-trombone": {
+      "pitch": {
+        "range": {
+          "min": 40,
+          "max": 77
+        },
+        "measurementRange": {
+          "min": 46,
+          "max": 58
+        }
+      },
+      "loudness": {
+        "long": {
+          "working": -29.0,
+          "max": -22.5
+        },
+        "short": {
+          "working": -36.5,
+          "max": -31.0
+        }
+      },
+      "references": {
+        "berklee": {
+          "long": {
+            "working": -27.1,
+            "max": -20.4
+          },
+          "short": {
+            "working": -37.8,
+            "max": -29.9
+          }
+        },
+        "synchron": {
+          "long": {
+            "working": [
+              -30.7,
+              -31.2
+            ],
+            "max": [
+              -24.6,
+              -25.6
+            ]
+          },
+          "short": {
+            "working": [
+              -35.4
+            ],
+            "max": [
+              -32.1
+            ]
+          }
+        }
+      }
+    },
+    "trombone-1": {
+      "pitch": {
+        "range": {
+          "min": 40,
+          "max": 77
+        },
+        "measurementRange": {
+          "min": 46,
+          "max": 58
+        }
+      },
+      "loudness": {
+        "long": {
+          "working": -29.0,
+          "max": -22.5
+        },
+        "short": {
+          "working": -36.5,
+          "max": -31.0
+        }
+      },
+      "references": {
+        "berklee": {
+          "long": {
+            "working": -27.1,
+            "max": -20.4
+          },
+          "short": {
+            "working": -37.8,
+            "max": -29.9
+          }
+        },
+        "synchron": {
+          "long": {
+            "working": [
+              -30.7,
+              -31.2
+            ],
+            "max": [
+              -24.6,
+              -25.6
+            ]
+          },
+          "short": {
+            "working": [
+              -35.4
+            ],
+            "max": [
+              -32.1
+            ]
+          }
+        }
+      }
+    },
+    "trombone-2": {
+      "pitch": {
+        "range": {
+          "min": 40,
+          "max": 77
+        },
+        "measurementRange": {
+          "min": 46,
+          "max": 58
+        }
+      },
+      "loudness": {
+        "long": {
+          "working": -29.0,
+          "max": -22.5
+        },
+        "short": {
+          "working": -36.5,
+          "max": -31.0
+        }
+      },
+      "references": {
+        "berklee": {
+          "long": {
+            "working": -27.1,
+            "max": -20.4
+          },
+          "short": {
+            "working": -37.8,
+            "max": -29.9
+          }
+        },
+        "synchron": {
+          "long": {
+            "working": [
+              -30.7,
+              -31.2
+            ],
+            "max": [
+              -24.6,
+              -25.6
+            ]
+          },
+          "short": {
+            "working": [
+              -35.4
+            ],
+            "max": [
+              -32.1
+            ]
+          }
+        }
+      }
+    },
+    "trombone-3": {
       "pitch": {
         "range": {
           "min": 40,

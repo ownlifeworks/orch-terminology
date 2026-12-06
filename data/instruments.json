@@ -93,6 +93,10 @@
       ],
       "iconKey": "tpt.png"
     },
+    {"id": "trumpet-1", "name": "Trumpet 1", "aliases": ["trumpet-1"], "iconKey": "tpt.png"},
+    {"id": "trumpet-2", "name": "Trumpet 2", "aliases": ["trumpet-2"], "iconKey": "tpt.png"},
+    {"id": "trumpet-3", "name": "Trumpet 3", "aliases": ["trumpet-3"], "iconKey": "tpt.png"},
+    {"id": "trumpet-4", "name": "Trumpet 4", "aliases": ["trumpet-4"], "iconKey": "tpt.png"},
     {
       "id": "bass-trumpet",
       "name": "Bass Trumpet",
@@ -210,6 +214,10 @@
       ],
       "iconKey": "hn.png"
     },
+    {"id": "horn-1", "name": "Horn 1", "aliases": ["horn-1"], "iconKey": "hn.png"},
+    {"id": "horn-2", "name": "Horn 2", "aliases": ["horn-2"], "iconKey": "hn.png"},
+    {"id": "horn-3", "name": "Horn 3", "aliases": ["horn-3"], "iconKey": "hn.png"},
+    {"id": "horn-4", "name": "Horn 4", "aliases": ["horn-4"], "iconKey": "hn.png"},
     {
       "id": "triple-horn",
       "name": "Triple Horn",
@@ -706,6 +714,8 @@
       ],
       "iconKey": "fl.png"
     },
+    {"id": "flute-1", "name": "Flute 1", "aliases": ["flute-1"], "iconKey": "fl.png"},
+    {"id": "flute-2", "name": "Flute 2", "aliases": ["flute-2"], "iconKey": "fl.png"},
     {
       "id": "strings-ensemble",
       "name": "Strings Ensemble",
@@ -867,6 +877,8 @@
       ],
       "iconKey": "ob.png"
     },
+    {"id": "oboe-1", "name": "Oboe 1", "aliases": ["oboe-1"], "iconKey": "ob.png"},
+    {"id": "oboe-2", "name": "Oboe 2", "aliases": ["oboe-2"], "iconKey": "ob.png"},
     {
       "id": "viennese-oboe",
       "name": "Viennese Oboe",
@@ -923,6 +935,8 @@
       ],
       "iconKey": "cl.png"
     },
+    {"id": "clarinet-1", "name": "Clarinet 1", "aliases": ["clarinet-1"], "iconKey": "cl.png"},
+    {"id": "clarinet-2", "name": "Clarinet 2", "aliases": ["clarinet-2"], "iconKey": "cl.png"},
     {
       "id": "clarinets-a3",
       "name": "Clarinets a3",
@@ -941,6 +955,8 @@
       ],
       "iconKey": "bsn.png"
     },
+    {"id": "bassoon-1", "name": "Bassoon 1", "aliases": ["bassoon-1"], "iconKey": "bsn.png"},
+    {"id": "bassoon-2", "name": "Bassoon 2", "aliases": ["bassoon-2"], "iconKey": "bsn.png"},
     {
       "id": "soprano-saxophone",
       "name": "Soprano Saxophone",
@@ -1015,6 +1031,9 @@
       ],
       "iconKey": "tenortbn.png"
     },
+    {"id": "trombone-1", "name": "Trombone 1", "aliases": ["trombone-1"], "iconKey": "tenortbn.png"},
+    {"id": "trombone-2", "name": "Trombone 2", "aliases": ["trombone-2"], "iconKey": "tenortbn.png"},
+    {"id": "trombone-3", "name": "Trombone 3", "aliases": ["trombone-3"], "iconKey": "tenortbn.png"},
     {
       "id": "tenor-trombones-a4",
       "name": "Tenor Trombones a4",
