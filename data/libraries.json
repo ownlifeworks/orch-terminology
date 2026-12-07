@@ -1,6 +1,13 @@
 {
   "schemaVersion": 1,
   "libraries": [
+    {
+      "id": "berlin-orchestra",
+      "name": "Berlin Orchestra: Created with Berklee",
+      "vendorId": "orchestral-tools",
+      "weblink": "https://www.orchestraltools.com/berlin-orchestra",
+      "aliases": ["berlinorchestra", "berlinorchestraberklee", "berlinorchestracreatedwithberklee"]
+    },
     { "id": "lineage-percussion-pro", "name": "Lineage Percussion Pro", "vendorId": "projectsam", "weblink": "https://projectsam.com/libraries/lineage-percussion-pro", "aliases": ["lineageperc", "lineagepercussionpro"] },
     { "id": "lineage-strings", "name": "Lineage Strings", "vendorId": "projectsam", "weblink": "https://projectsam.com/libraries/lineage-strings", "aliases": ["lineagestrings"] },
     { "id": "symphobia-4-pandora", "name": "Symphobia 4: Pandora", "vendorId": "projectsam", "weblink": "https://projectsam.com/libraries/symphobia-4-pandora", "aliases": ["sym4", "pandora", "symphobia4"] },
