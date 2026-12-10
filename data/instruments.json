@@ -1649,6 +1649,8 @@
       ],
       "iconKey": "tbns2.png"
     },
+    { "id": "trombones-a3", "name": "Trombones a3", "aliases": ["trombones-a3"], "iconKey": "tenortbns3.png" },
+    { "id": "trombones-a12", "name": "Trombones a12", "aliases": ["trombones-a12"], "iconKey": "8tbns.png" },
     {
       "id": "trombones-a4",
       "name": "Trombones a4",

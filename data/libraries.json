@@ -457,6 +457,13 @@
       "aliases": ["bsfc"]
     },
     {
+      "id": "tom-holkenborgs-brass",
+      "name": "Tom Holkenborg's Brass",
+      "vendorId": "orchestral-tools",
+      "weblink": "https://www.orchestraltools.com/tom-holkenborgs-brass",
+      "aliases": ["jxl-brass", "junkie-xl-brass"]
+    },
+    {
       "id": "berlin-brass",
       "name": "Berlin Brass",
       "vendorId": "orchestral-tools",
