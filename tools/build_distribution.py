@@ -20,7 +20,7 @@ DIST_MANIFEST_PATH = DIST_DIR / "orchdb-manifest.json"
 DIST_ICON_DIR = DIST_DIR / "instrument-icons"
 PUBLIC_DATABASE_URL = "https://ownlifeaudio.com/orchdb/orch.db"
 # Embedded plug-in icons only need to cover the on-screen size at 2x; masters stay full size.
-NTD_ENGINE_ICON_SIZE = 160
+NTD_ENGINE_ICON_SIZE = 240
 EMBEDDED_ICON_PALETTE_COLOURS = 256
 
 if str(ROOT) not in sys.path:
