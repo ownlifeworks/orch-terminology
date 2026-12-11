@@ -1,0 +1,88 @@
+[
+  {
+    "vendorId": "streamtech-music",
+    "libraryId": "legacy-horn",
+    "instrumentId": "horn",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "soft",
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": []
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": [
+          "major",
+          "minor"
+        ]
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "short",
+          "long"
+        ]
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": [
+          "short",
+          "long"
+        ]
+      },
+      {
+        "articulationId": "rips",
+        "variantIds": [
+          "short",
+          "long"
+        ]
+      },
+      {
+        "articulationId": "falls",
+        "variantIds": [
+          "short",
+          "long"
+        ]
+      },
+      {
+        "articulationId": "shake",
+        "variantIds": []
+      },
+      {
+        "articulationId": "multitongue",
+        "variantIds": [
+          "short",
+          "long"
+        ]
+      }
+    ]
+  }
+]

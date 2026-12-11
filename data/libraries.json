@@ -858,5 +858,7 @@
     {"id": "abbey-road-orchestra-low-percussion", "name": "Abbey Road Orchestra: Low Percussion", "vendorId": "spitfire-audio", "weblink": "https://www.spitfireaudio.com/products/abbey-road-orchestra-low-percussion", "aliases": ["arolowperc"]},
     {"id": "abbey-road-orchestra-metal-percussion", "name": "Abbey Road Orchestra: Metal Percussion", "vendorId": "spitfire-audio", "weblink": "https://www.spitfireaudio.com/products/abbey-road-orchestra-metal-percussion", "aliases": ["arometalperc"]},
     {"id": "abbey-road-orchestra-high-percussion", "name": "Abbey Road Orchestra: High Percussion", "vendorId": "spitfire-audio", "weblink": "https://www.spitfireaudio.com/products/abbey-road-orchestra-high-percussion", "aliases": ["arohighperc"]}
+    ,{"id": "legacy-horn", "name": "Legacy Horn", "vendorId": "streamtech-music", "weblink": "https://www.streamtechmusic.com/legacy-horn", "aliases": ["legacyhorn"]},
+    {"id": "beaufort", "name": "Beaufort", "vendorId": "orchestral-tools", "weblink": "https://www.orchestraltools.com/beaufort", "aliases": ["beaufort"]}
   ]
 }

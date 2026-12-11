@@ -575,6 +575,16 @@
     {"id": "sticks-snares-off", "name": "Sticks Snares Off", "aliases": []},
     {"id": "hard-mallets", "name": "Hard Mallets", "aliases": []},
     {"id": "soft-mallets", "name": "Soft Mallets", "aliases": []},
-    {"id": "timbale-sticks", "name": "Timbale Sticks", "aliases": []}
+    {"id": "timbale-sticks", "name": "Timbale Sticks", "aliases": []},
+    {"id": "accented-sharp", "name": "Accented Sharp", "aliases": []},
+    {"id": "accented-bold", "name": "Accented Bold", "aliases": []},
+    {"id": "maestoso", "name": "Maestoso", "aliases": []},
+    {"id": "adventure-long", "name": "Adventure Long", "aliases": []},
+    {"id": "adventure-short", "name": "Adventure Short", "aliases": []},
+    {"id": "maestoso-long", "name": "Maestoso Long", "aliases": []},
+    {"id": "maestoso-short", "name": "Maestoso Short", "aliases": []},
+    {"id": "in-a-row", "name": "In a Row", "aliases": []},
+    {"id": "playable-short", "name": "Playable Short", "aliases": []},
+    {"id": "short-synced", "name": "Short Synced", "aliases": []}
   ]
 }

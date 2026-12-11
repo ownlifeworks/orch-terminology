@@ -12449,6 +12449,374 @@
   },
   {
     "vendorId": "orchestral-tools",
+    "libraryId": "beaufort",
+    "instrumentId": "horn",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "long",
+          "medium",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "adventure-long",
+          "adventure-short",
+          "in-a-row",
+          "maestoso-long",
+          "maestoso-short"
+        ]
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": [
+          "playable-short",
+          "short-synced"
+        ]
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "accented-bold",
+          "accented-sharp",
+          "maestoso",
+          "melodic"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "beaufort",
+    "instrumentId": "horns-a4",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "long",
+          "medium",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "adventure-long",
+          "adventure-short",
+          "in-a-row",
+          "maestoso-long",
+          "maestoso-short"
+        ]
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": [
+          "playable-short",
+          "short-synced"
+        ]
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "accented-bold",
+          "accented-sharp",
+          "maestoso",
+          "melodic"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "beaufort",
+    "instrumentId": "tenor-trombones-a3",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "long",
+          "medium",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "adventure-long",
+          "adventure-short",
+          "in-a-row",
+          "maestoso-long",
+          "maestoso-short"
+        ]
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": [
+          "playable-short",
+          "short-synced"
+        ]
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "accented-bold",
+          "accented-sharp",
+          "maestoso"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "beaufort",
+    "instrumentId": "trumpet",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "long",
+          "medium",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "adventure-long",
+          "adventure-short",
+          "in-a-row",
+          "maestoso-long",
+          "maestoso-short"
+        ]
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": [
+          "playable-short",
+          "short-synced"
+        ]
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "accented-bold",
+          "accented-sharp",
+          "maestoso",
+          "melodic",
+          "vibrato"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "beaufort",
+    "instrumentId": "trumpets-a3",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "long",
+          "medium",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "adventure-long",
+          "adventure-short",
+          "in-a-row",
+          "maestoso-long",
+          "maestoso-short"
+        ]
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": [
+          "playable-short",
+          "short-synced"
+        ]
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "accented-bold",
+          "accented-sharp",
+          "maestoso",
+          "melodic"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "beaufort",
+    "instrumentId": "tuba-bass-trombone",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "long",
+          "medium",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "adventure-long",
+          "adventure-short",
+          "in-a-row",
+          "maestoso-long",
+          "maestoso-short"
+        ]
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": [
+          "playable-short",
+          "short-synced"
+        ]
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "accented-bold",
+          "accented-sharp",
+          "maestoso"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
     "libraryId": "berlin-brass",
     "instrumentId": "bass-trombone",
     "articulations": [
@@ -36082,6 +36450,92 @@
       {
         "articulationId": "tenuto",
         "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": [
+          "major",
+          "minor"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "streamtech-music",
+    "libraryId": "legacy-horn",
+    "instrumentId": "horn",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "falls",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "multitongue",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "rips",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "shake",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "muted",
+          "soft"
+        ]
       },
       {
         "articulationId": "trills",

@@ -100,6 +100,7 @@
       "aliases": ["is"]
     },
     { "id": "strezov-sampling", "name": "Strezov Sampling", "aliases": ["strezov"] },
-    { "id": "fracture-sounds", "name": "Fracture Sounds", "aliases": ["fs"] }
+    { "id": "fracture-sounds", "name": "Fracture Sounds", "aliases": ["fs"] },
+    { "id": "streamtech-music", "name": "Streamtech Music", "aliases": ["streamtech"] }
   ]
 }
