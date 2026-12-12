@@ -1,0 +1,21 @@
+[
+  {
+    "vendorId": "musical-sampling",
+    "libraryId": "orb-trumpets",
+    "instrumentId": "trumpets-a2",
+    "articulations": [
+      {
+        "articulationId": "universal",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      }
+    ]
+  }
+]

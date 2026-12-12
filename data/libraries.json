@@ -859,6 +859,10 @@
     {"id": "abbey-road-orchestra-metal-percussion", "name": "Abbey Road Orchestra: Metal Percussion", "vendorId": "spitfire-audio", "weblink": "https://www.spitfireaudio.com/products/abbey-road-orchestra-metal-percussion", "aliases": ["arometalperc"]},
     {"id": "abbey-road-orchestra-high-percussion", "name": "Abbey Road Orchestra: High Percussion", "vendorId": "spitfire-audio", "weblink": "https://www.spitfireaudio.com/products/abbey-road-orchestra-high-percussion", "aliases": ["arohighperc"]}
     ,{"id": "legacy-horn", "name": "Legacy Horn", "vendorId": "streamtech-music", "weblink": "https://www.streamtechmusic.com/legacy-horn", "aliases": ["legacyhorn"]},
-    {"id": "beaufort", "name": "Beaufort", "vendorId": "orchestral-tools", "weblink": "https://www.orchestraltools.com/beaufort", "aliases": ["beaufort"]}
+    {"id": "beaufort", "name": "Beaufort", "vendorId": "orchestral-tools", "weblink": "https://www.orchestraltools.com/beaufort", "aliases": ["beaufort"]},
+    {"id": "special-edition-vol-3", "name": "Special Edition Vol. 3 Extended Strings", "vendorId": "vienna-symphonic-library", "weblink": "https://www.vsl.co.at/products/studio/special-edition-vol-3", "aliases": ["se3"]},
+    {"id": "special-edition-vol-4", "name": "Special Edition Vol. 4 Special Winds and Voices", "vendorId": "vienna-symphonic-library", "weblink": "https://www.vsl.co.at/products/studio/special-edition-vol-4", "aliases": ["se4"]},
+    {"id": "orb-trumpets", "name": "Orb Trumpets", "vendorId": "musical-sampling", "weblink": "https://musicalsampling.com/orb-trumpets/", "aliases": ["orbtrumpets"]},
+    {"id": "orb-horns-and-bones", "name": "Orb Horns and Bones", "vendorId": "musical-sampling", "weblink": "https://musicalsampling.com/orb-horns-and-bones/", "aliases": ["orbhornsandbones"]}
   ]
 }

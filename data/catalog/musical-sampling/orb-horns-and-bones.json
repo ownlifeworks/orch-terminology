@@ -1,0 +1,24 @@
+[
+  {
+    "vendorId": "musical-sampling",
+    "libraryId": "orb-horns-and-bones",
+    "instrumentId": "horns-a4",
+    "articulations": [
+      {
+        "articulationId": "universal",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "musical-sampling",
+    "libraryId": "orb-horns-and-bones",
+    "instrumentId": "trombones-a2",
+    "articulations": [
+      {
+        "articulationId": "universal",
+        "variantIds": []
+      }
+    ]
+  }
+]

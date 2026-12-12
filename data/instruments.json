@@ -1956,6 +1956,20 @@
     {"id": "vibraslap", "name": "Vibraslap", "aliases": [], "iconKey": "percussion.png"},
     {"id": "whip", "name": "Whip", "aliases": [], "iconKey": "percussion.png"},
     {"id": "caxixi", "name": "Caxixi", "aliases": [], "iconKey": "shakers.png"},
-    {"id": "maracas", "name": "Maracas", "aliases": [], "iconKey": "shakers.png"}
+    {"id": "maracas", "name": "Maracas", "aliases": [], "iconKey": "shakers.png"},
+    {"id": "violins-a6", "name": "Violins a6", "aliases": [], "iconKey": "vlnI.png"},
+    {"id": "violas-a4", "name": "Violas a4", "aliases": [], "iconKey": "vlas.png"},
+    {"id": "celli-a3", "name": "Celli a3", "aliases": [], "iconKey": "vcs.png"},
+    {"id": "basses-a2", "name": "Basses a2", "aliases": [], "iconKey": "basses.png"},
+    {"id": "violins-a20", "name": "Violins a20", "aliases": [], "iconKey": "vlnI.png"},
+    {"id": "violas-a14", "name": "Violas a14", "aliases": [], "iconKey": "vlas.png"},
+    {"id": "celli-a12", "name": "Celli a12", "aliases": [], "iconKey": "vcs.png"},
+    {"id": "basses-a10", "name": "Basses a10", "aliases": [], "iconKey": "basses.png"},
+    {"id": "heckelphone", "name": "Heckelphone", "aliases": [], "iconKey": "ob.png"},
+    {"id": "bass-saxophone", "name": "Bass Saxophone", "aliases": [], "iconKey": "cl.png"},
+    {"id": "solo-soprano", "name": "Solo Soprano", "aliases": [], "iconKey": "sopranos.png"},
+    {"id": "solo-alto", "name": "Solo Alto", "aliases": [], "iconKey": "altos.png"},
+    {"id": "solo-tenor", "name": "Solo Tenor", "aliases": [], "iconKey": "tenors.png"},
+    {"id": "solo-bass-voice", "name": "Solo Bass Voice", "aliases": [], "iconKey": "bassesvoice.png"}
   ]
 }
