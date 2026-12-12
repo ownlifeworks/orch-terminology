@@ -1970,6 +1970,7 @@
     {"id": "solo-soprano", "name": "Solo Soprano", "aliases": [], "iconKey": "sopranos.png"},
     {"id": "solo-alto", "name": "Solo Alto", "aliases": [], "iconKey": "altos.png"},
     {"id": "solo-tenor", "name": "Solo Tenor", "aliases": [], "iconKey": "tenors.png"},
-    {"id": "solo-bass-voice", "name": "Solo Bass Voice", "aliases": [], "iconKey": "bassesvoice.png"}
+    {"id": "solo-bass-voice", "name": "Solo Bass Voice", "aliases": [], "iconKey": "bassesvoice.png"},
+    {"id": "wagner-tubas-a4", "name": "Wagner Tubas a4", "aliases": [], "iconKey": "wagner-tuba.png"}
   ]
 }

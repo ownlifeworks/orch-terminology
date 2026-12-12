@@ -863,6 +863,8 @@
     {"id": "special-edition-vol-3", "name": "Special Edition Vol. 3 Extended Strings", "vendorId": "vienna-symphonic-library", "weblink": "https://www.vsl.co.at/products/studio/special-edition-vol-3", "aliases": ["se3"]},
     {"id": "special-edition-vol-4", "name": "Special Edition Vol. 4 Special Winds and Voices", "vendorId": "vienna-symphonic-library", "weblink": "https://www.vsl.co.at/products/studio/special-edition-vol-4", "aliases": ["se4"]},
     {"id": "orb-trumpets", "name": "Orb Trumpets", "vendorId": "musical-sampling", "weblink": "https://musicalsampling.com/orb-trumpets/", "aliases": ["orbtrumpets"]},
-    {"id": "orb-horns-and-bones", "name": "Orb Horns and Bones", "vendorId": "musical-sampling", "weblink": "https://musicalsampling.com/orb-horns-and-bones/", "aliases": ["orbhornsandbones"]}
+    {"id": "orb-horns-and-bones", "name": "Orb Horns and Bones", "vendorId": "musical-sampling", "weblink": "https://musicalsampling.com/orb-horns-and-bones/", "aliases": ["orbhornsandbones"]},
+    {"id": "special-edition-vol-5", "name": "Special Edition Vol. 5 Dimension Strings", "vendorId": "vienna-symphonic-library", "weblink": "https://www.vsl.co.at/products/studio/special-edition-vol-5", "aliases": ["se5"]},
+    {"id": "special-edition-vol-6", "name": "Special Edition Vol. 6 Dimension Brass", "vendorId": "vienna-symphonic-library", "weblink": "https://www.vsl.co.at/products/studio/special-edition-vol-6", "aliases": ["se6"]}
   ]
 }

@@ -1,0 +1,272 @@
+[
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "special-edition-vol-5",
+    "instrumentId": "violins-i",
+    "articulations": [
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "con-sordino"
+        ]
+      },
+      {
+        "articulationId": "detache",
+        "variantIds": [
+          "con-sordino"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "con-sordino",
+          "marcato",
+          "tremolo"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "con-sordino",
+          "portamento"
+        ]
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": [
+          "con-sordino",
+          "tremolo"
+        ]
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": [
+          "con-sordino",
+          "marcato"
+        ]
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": [
+          "con-sordino"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "special-edition-vol-5",
+    "instrumentId": "violins-ii",
+    "articulations": [
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "con-sordino"
+        ]
+      },
+      {
+        "articulationId": "detache",
+        "variantIds": [
+          "con-sordino"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "con-sordino",
+          "marcato",
+          "tremolo"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "con-sordino",
+          "portamento"
+        ]
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": [
+          "con-sordino",
+          "tremolo"
+        ]
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": [
+          "con-sordino",
+          "marcato"
+        ]
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": [
+          "con-sordino"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "special-edition-vol-5",
+    "instrumentId": "violas",
+    "articulations": [
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "con-sordino"
+        ]
+      },
+      {
+        "articulationId": "detache",
+        "variantIds": [
+          "con-sordino"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "con-sordino",
+          "marcato",
+          "tremolo"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "con-sordino",
+          "portamento"
+        ]
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": [
+          "con-sordino",
+          "tremolo"
+        ]
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": [
+          "con-sordino",
+          "marcato"
+        ]
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": [
+          "con-sordino"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "special-edition-vol-5",
+    "instrumentId": "celli",
+    "articulations": [
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "con-sordino"
+        ]
+      },
+      {
+        "articulationId": "detache",
+        "variantIds": [
+          "con-sordino"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "con-sordino",
+          "marcato",
+          "tremolo"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "con-sordino",
+          "portamento"
+        ]
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": [
+          "con-sordino",
+          "tremolo"
+        ]
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": [
+          "con-sordino",
+          "marcato"
+        ]
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": [
+          "con-sordino"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "special-edition-vol-5",
+    "instrumentId": "basses",
+    "articulations": [
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "con-sordino"
+        ]
+      },
+      {
+        "articulationId": "detache",
+        "variantIds": [
+          "con-sordino"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "con-sordino",
+          "marcato",
+          "tremolo"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "con-sordino",
+          "portamento"
+        ]
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": [
+          "con-sordino",
+          "tremolo"
+        ]
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": [
+          "con-sordino",
+          "marcato"
+        ]
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": [
+          "con-sordino"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,148 @@
+[
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "special-edition-vol-6",
+    "instrumentId": "horns-a4",
+    "articulations": [
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "muted",
+          "marcato"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": [
+          "muted"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "special-edition-vol-6",
+    "instrumentId": "trumpets-a4",
+    "articulations": [
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "muted",
+          "marcato"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": [
+          "muted"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "special-edition-vol-6",
+    "instrumentId": "trombones-a4",
+    "articulations": [
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "muted",
+          "marcato"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": [
+          "muted"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "special-edition-vol-6",
+    "instrumentId": "wagner-tubas-a4",
+    "articulations": [
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "marcato"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "special-edition-vol-6",
+    "instrumentId": "low-brass-ensemble",
+    "articulations": [
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "marcato"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      }
+    ]
+  }
+]

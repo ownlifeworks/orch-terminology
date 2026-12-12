@@ -585,6 +585,7 @@
     {"id": "maestoso-short", "name": "Maestoso Short", "aliases": []},
     {"id": "in-a-row", "name": "In a Row", "aliases": []},
     {"id": "playable-short", "name": "Playable Short", "aliases": []},
-    {"id": "short-synced", "name": "Short Synced", "aliases": []}
+    {"id": "short-synced", "name": "Short Synced", "aliases": []},
+    {"id": "marcato", "name": "Marcato", "aliases": []}
   ]
 }
