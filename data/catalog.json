@@ -25686,6 +25686,105 @@
   },
   {
     "vendorId": "samplemodeling",
+    "libraryId": "solo-chamber-ensemble-strings",
+    "instrumentId": "basses",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "samplemodeling",
+    "libraryId": "solo-chamber-ensemble-strings",
+    "instrumentId": "celli",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "samplemodeling",
+    "libraryId": "solo-chamber-ensemble-strings",
+    "instrumentId": "cello",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "samplemodeling",
+    "libraryId": "solo-chamber-ensemble-strings",
+    "instrumentId": "doublebass",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "samplemodeling",
+    "libraryId": "solo-chamber-ensemble-strings",
+    "instrumentId": "viola",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "samplemodeling",
+    "libraryId": "solo-chamber-ensemble-strings",
+    "instrumentId": "violas",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "samplemodeling",
+    "libraryId": "solo-chamber-ensemble-strings",
+    "instrumentId": "violin",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "samplemodeling",
+    "libraryId": "solo-chamber-ensemble-strings",
+    "instrumentId": "violins-i",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "samplemodeling",
+    "libraryId": "solo-chamber-ensemble-strings",
+    "instrumentId": "violins-ii",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "samplemodeling",
     "libraryId": "the-trombone",
     "instrumentId": "alto-trombone",
     "articulations": [

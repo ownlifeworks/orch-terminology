@@ -157,6 +157,13 @@
       "aliases": ["smtpt"]
     },
     {
+      "id": "solo-chamber-ensemble-strings",
+      "name": "Solo, Chamber & Ensemble Strings",
+      "vendorId": "samplemodeling",
+      "weblink": "https://www.samplemodeling.com/product/solo-chamber-ensemble-strings/",
+      "aliases": ["smsces", "samplemodelingstrings"]
+    },
+    {
       "id": "the-trombone",
       "name": "The Trombone",
       "vendorId": "samplemodeling",
