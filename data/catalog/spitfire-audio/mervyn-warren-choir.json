@@ -33,7 +33,12 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": []
+        "variantIds": [
+          "aah",
+          "oh",
+          "ooh",
+          "mmm"
+        ]
       },
       {
         "articulationId": "hairpin",
@@ -56,7 +61,12 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": []
+        "variantIds": [
+          "aah",
+          "oh",
+          "ooh",
+          "mmm"
+        ]
       },
       {
         "articulationId": "hairpin",
@@ -79,7 +89,12 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": []
+        "variantIds": [
+          "aah",
+          "oh",
+          "ooh",
+          "mmm"
+        ]
       },
       {
         "articulationId": "hairpin",
@@ -102,7 +117,12 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": []
+        "variantIds": [
+          "aah",
+          "oh",
+          "ooh",
+          "mmm"
+        ]
       },
       {
         "articulationId": "hairpin",

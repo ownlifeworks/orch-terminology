@@ -1,6 +1,7 @@
 {
   "schemaVersion": 1,
   "variants": [
+    { "id": "mmm", "name": "Mmm", "aliases": [] },
     { "id": "handclaps", "name": "Handclaps", "aliases": [] },
     { "id": "stomps", "name": "Stomps", "aliases": [] },
     { "id": "fingersnaps", "name": "Fingersnaps", "aliases": [] },

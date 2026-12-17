@@ -48137,7 +48137,12 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": []
+        "variantIds": [
+          "aah",
+          "mmm",
+          "oh",
+          "ooh"
+        ]
       },
       {
         "articulationId": "long",
@@ -48160,7 +48165,12 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": []
+        "variantIds": [
+          "aah",
+          "mmm",
+          "oh",
+          "ooh"
+        ]
       },
       {
         "articulationId": "long",
@@ -48314,7 +48324,12 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": []
+        "variantIds": [
+          "aah",
+          "mmm",
+          "oh",
+          "ooh"
+        ]
       },
       {
         "articulationId": "long",
@@ -48337,7 +48352,12 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": []
+        "variantIds": [
+          "aah",
+          "mmm",
+          "oh",
+          "ooh"
+        ]
       },
       {
         "articulationId": "long",
