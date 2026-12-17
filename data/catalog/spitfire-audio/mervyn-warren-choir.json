@@ -1,0 +1,130 @@
+[
+  {
+    "vendorId": "spitfire-audio",
+    "libraryId": "mervyn-warren-choir",
+    "instrumentId": "mixed-choir",
+    "articulations": [
+      {
+        "articulationId": "long",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "hairpin",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "spitfire-audio",
+    "libraryId": "mervyn-warren-choir",
+    "instrumentId": "sopranos",
+    "articulations": [
+      {
+        "articulationId": "long",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "hairpin",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "spitfire-audio",
+    "libraryId": "mervyn-warren-choir",
+    "instrumentId": "altos",
+    "articulations": [
+      {
+        "articulationId": "long",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "hairpin",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "spitfire-audio",
+    "libraryId": "mervyn-warren-choir",
+    "instrumentId": "tenors",
+    "articulations": [
+      {
+        "articulationId": "long",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "hairpin",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "spitfire-audio",
+    "libraryId": "mervyn-warren-choir",
+    "instrumentId": "basses-voice",
+    "articulations": [
+      {
+        "articulationId": "long",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "hairpin",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "spitfire-audio",
+    "libraryId": "mervyn-warren-choir",
+    "instrumentId": "percussion",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": [
+          "handclaps",
+          "stomps",
+          "fingersnaps",
+          "thigh-slaps",
+          "chest-beats"
+        ]
+      }
+    ]
+  }
+]

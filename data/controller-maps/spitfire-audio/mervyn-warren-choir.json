@@ -1,0 +1,96 @@
+{
+  "vendorId": "spitfire-audio",
+  "libraryId": "mervyn-warren-choir",
+  "instrumentId": "mixed-choir",
+  "productVersion": "Manual v2",
+  "completeness": "partial",
+  "scope": "Documented default CC assignments; controls can be remapped and availability depends on the technique.",
+  "source": {
+    "title": "Mervyn Warren Choir User Manual v2",
+    "location": "https://www.spitfireaudio.com/cdn/shop/files/Mervyn_Warren_Choir_User_Manual_v2.pdf?v=3348369087532895424",
+    "access": "Public online manual",
+    "pages": "21"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics",
+      "sourcePage": 21
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 7
+      },
+      "parameter": "Global Volume",
+      "sourcePage": 21
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 10
+      },
+      "parameter": "Global Pan",
+      "sourcePage": 21
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 11
+      },
+      "parameter": "Expression",
+      "sourcePage": 21
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 16
+      },
+      "parameter": "Legato Offset",
+      "sourcePage": 21
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 17
+      },
+      "parameter": "Release",
+      "sourcePage": 21
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 18
+      },
+      "parameter": "Tightness",
+      "sourcePage": 21
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 19
+      },
+      "parameter": "Reverb",
+      "sourcePage": 21
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 21
+      },
+      "parameter": "Vibrato",
+      "sourcePage": 21
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 22
+      },
+      "parameter": "Morph",
+      "sourcePage": 21
+    }
+  ]
+}

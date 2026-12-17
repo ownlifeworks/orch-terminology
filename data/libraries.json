@@ -1,6 +1,7 @@
 {
   "schemaVersion": 1,
   "libraries": [
+    { "id": "mervyn-warren-choir", "name": "Mervyn Warren Choir", "vendorId": "spitfire-audio", "weblink": "https://www.spitfireaudio.com/products/mervyn-warren-choir", "aliases": [] },
     {
       "id": "berlin-orchestra",
       "name": "Berlin Orchestra: Created with Berklee",

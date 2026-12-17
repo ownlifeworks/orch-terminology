@@ -1,6 +1,11 @@
 {
   "schemaVersion": 1,
   "variants": [
+    { "id": "handclaps", "name": "Handclaps", "aliases": [] },
+    { "id": "stomps", "name": "Stomps", "aliases": [] },
+    { "id": "fingersnaps", "name": "Fingersnaps", "aliases": [] },
+    { "id": "thigh-slaps", "name": "Thigh Slaps", "aliases": [] },
+    { "id": "chest-beats", "name": "Chest Beats", "aliases": [] },
     { "id": "up", "name": "Up", "aliases": ["up", "upward"] },
     { "id": "down", "name": "Down", "aliases": ["down", "downward"] },
     { "id": "pad", "name": "Pad", "aliases": ["pad"] },
