@@ -1,0 +1,32 @@
+{
+  "vendorId": "aaron-venture",
+  "libraryId": "infinite-brass",
+  "instrumentId": "contrabass-tuba",
+  "productVersion": "1.6",
+  "completeness": "partial",
+  "scope": "Documented performance trigger for individual patches. The guide describes the instrument as playable without articulation keyswitching; this is a re-tongue trigger, not an articulation selector.",
+  "noteNaming": "The manual calls the rightmost key of an 88-key keyboard C8, corresponding to MIDI note 108.",
+  "generalNotes": [
+    "The manual describes this trigger while a note is playing; it does not specify whether other undocumented note triggers exist."
+  ],
+  "source": {
+    "title": "Aaron Venture Infinite Brass User Manual and v1.6 Patch Notes",
+    "location": "Documentation/Aaron Venture Infinite Brass - User Manual.pdf; Documentation/Infinite Brass - Patch Notes.pdf",
+    "access": "Installed product documentation",
+    "pages": "PDF pages 3, 5–8 of user manual; pages 1–5 of patch notes"
+  },
+  "mappings": [
+    {
+      "notes": [
+        {
+          "number": 108,
+          "name": "C8"
+        }
+      ],
+      "action": "Soft re-tongue",
+      "group": "performance",
+      "sourcePage": 5,
+      "description": "Press while a note is playing to trigger a soft re-tongue (user manual PDF page 5)."
+    }
+  ]
+}

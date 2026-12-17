@@ -25,6 +25,31 @@ class CatalogTests(unittest.TestCase):
                 sorted(entry["articulations"], key=lambda item: item["articulationId"]),
             )
 
+    def test_trumpet_maps_are_embedded_in_catalog(self):
+        catalog, report = build_catalog_document(self.data_dir)
+        self.assertFalse(report.validation_errors)
+        trumpet = next(e for e in catalog if (e["vendorId"], e["libraryId"], e["instrumentId"]) == ("samplemodeling", "the-trumpet", "trumpet"))
+        for field, directory in (("controllerMaps", "controller-maps"), ("keyswitchMaps", "keyswitch-maps")):
+            source = json.loads((self.data_dir / directory / "samplemodeling" / "the-trumpet-v4.json").read_text(encoding="utf-8"))
+            for identity in ("vendorId", "libraryId", "instrumentId"):
+                source.pop(identity)
+            self.assertEqual(trumpet[field], [source])
+        generated = json.loads((self.data_dir / "catalog.json").read_text(encoding="utf-8-sig"))
+        self.assertEqual(catalog, generated)
+
+    def test_maps_with_invalid_notes_or_unknown_catalog_entry_are_rejected(self):
+        from orch_terminology.catalog import _attach_maps, _validate_maps
+        errors = []
+        _validate_maps({"keyswitchMaps": [{"productVersion": "4", "completeness": "complete", "scope": "test", "source": {"title": "x", "location": "x", "access": "x", "pages": "x"}, "mappings": [{"notes": [{"number": 128, "name": "x"}], "action": "x", "group": "x", "sourcePage": 1}]}]}, "entry", errors)
+        self.assertTrue(any("invalid MIDI notes" in error for error in errors))
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "controller-maps" / "map.json"
+            path.parent.mkdir()
+            path.write_text(json.dumps({"vendorId": "missing", "libraryId": "missing", "instrumentId": "missing", "productVersion": "4"}), encoding="utf-8")
+            errors = []
+            _attach_maps(Path(tmp), {}, errors)
+            self.assertTrue(any("no matching catalog entry" in error for error in errors))
+
     def test_build_catalog_from_split_sources(self):
         with tempfile.TemporaryDirectory() as tmp:
             tmp_path = Path(tmp)

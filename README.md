@@ -85,6 +85,23 @@ Edit the canonical JSON files in `data/` and the canonical instrument PNGs in `a
 
 For catalog relationships, edit the per-library source files in `data/catalog/`. `python tools/build_distribution.py` regenerates the aggregate `data/catalog.json` before building the database. To regenerate only the catalog, run `pwsh -File tools/build_catalog.ps1`.
 
+Controller and keyswitch maps live in `data/controller-maps/` and `data/keyswitch-maps/`. The catalog builder attaches them to the matching vendor/library/instrument entry as optional `controllerMaps` and `keyswitchMaps` arrays. Their generated shapes are defined by `$defs.controllerMap` and `$defs.keyswitchMap` in `schema/catalog.schema.json`. Each array item describes one product version; select the appropriate `productVersion` before rendering. If a field is absent, its mappings are unknown, not necessarily empty.
+
+Each map has a `completeness` flag, a `scope`, a source citation, and `mappings`. Controller entries identify a `parameter` and an `input` (`cc` with a number, or `pitchBend`); `notes` describes conditions and remapping. Keyswitch entries have an `action`, a `group`, and a `notes` array: one MIDI note denotes a single switch, multiple notes denote a simultaneous combination. Display note names using the map's `noteNaming` convention; the numeric MIDI note is authoritative. Both mapping types provide `sourcePage`, and the map's source describes where to find the manual. The source `location` may refer to a locally installed product manual rather than a public URL. Conditions and descriptions should remain visible to users, since a CC or switch can behave differently depending on mode or velocity.
+
+These maps are also available in SQLite in `catalog_midi_maps`. Join `catalog_entry_id` to `catalog_entries.id`; `map_type` is `controller` or `keyswitch`, and `product_version` identifies the product version. `map_json` contains the complete map object in the same format as an item of the corresponding catalog JSON array. For example:
+
+```sql
+SELECT m.map_type, m.product_version, m.map_json
+FROM catalog_midi_maps AS m
+JOIN catalog_entries AS e ON e.id = m.catalog_entry_id
+WHERE e.vendor_id = 'samplemodeling'
+  AND e.library_id = 'the-trumpet'
+  AND e.instrument_id = 'trumpet';
+```
+
+No row means the map is unknown, not necessarily that the instrument has no mappings. The fields are optional for backward compatibility, so consumers should tolerate missing maps and unfamiliar future mapping types. The SQLite table is additive; existing tables and schema version remain unchanged.
+
 Keep entity IDs stable because libraries and `contexts.json` reference them directly. Aliases/abbreviations must never contain whitespace; use hyphens instead. Alias order matters: the first alias is used as the default abbreviation in the website's clipboard string. Avoid alias collisions within a category and preserve `schemaVersion: 1`. Each instrument `iconKey` identifies its preferred PNG in `assets/instrument-icons/`; consumers must fall back to `default.png` when that file is unavailable.
 
 The canonical vocabulary now includes `variants.json` for optional articulation qualifiers. Use `variant` as a separate normalized field rather than folding qualifiers back into `articulation`.

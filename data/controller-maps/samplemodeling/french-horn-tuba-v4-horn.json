@@ -1,0 +1,275 @@
+{
+  "vendorId": "samplemodeling",
+  "libraryId": "french-horn-tuba",
+  "instrumentId": "horn",
+  "productVersion": "4.0",
+  "completeness": "partial",
+  "scope": "Documented solo instrument defaults; controls can be remapped. Excludes keyswitches and optional Kontakt MIDI-learn assignments.",
+  "source": {
+    "title": "Samplemodeling Brass Bundle v4 User Manual",
+    "location": "Documentation/User Mannual/User Manual (SM Brass Bundle v.4).pdf",
+    "access": "Installed product documentation",
+    "pages": "20–32"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 11
+      },
+      "parameter": "Expression / dynamics",
+      "sourcePage": 21,
+      "notes": "Required for playing; CC2 is used in wind or breath controller mode."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Vibrato or shake intensity",
+      "sourcePage": 21,
+      "notes": "Values above 96 produce a shake."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 19
+      },
+      "parameter": "Vibrato rate",
+      "sourcePage": 21,
+      "notes": "Approximately 2.5–8 Hz."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 26
+      },
+      "parameter": "Attack duration",
+      "sourcePage": 21
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 27
+      },
+      "parameter": "Release duration",
+      "sourcePage": 21
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 21
+      },
+      "parameter": "Growl intensity",
+      "sourcePage": 22
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 23
+      },
+      "parameter": "Flutter tonguing intensity",
+      "sourcePage": 22
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 22
+      },
+      "parameter": "Transition flutter intensity",
+      "sourcePage": 22
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 24
+      },
+      "parameter": "Dynamics to pitch",
+      "sourcePage": 23
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 28
+      },
+      "parameter": "Random detune",
+      "sourcePage": 23
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 32
+      },
+      "parameter": "Pitch fluctuation",
+      "sourcePage": 23
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 20
+      },
+      "parameter": "Attack pitch modulation",
+      "sourcePage": 23
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 5
+      },
+      "parameter": "Portamento time",
+      "sourcePage": 24,
+      "notes": "Keyboard mode defaults to velocity control; CC5 must be enabled or blended. Wind controller mode assigns full control to CC5."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 18
+      },
+      "parameter": "Vibrato delay",
+      "sourcePage": 24,
+      "notes": "Overridden by changes to CC1; does not apply to shake."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 100
+      },
+      "parameter": "Mute selection",
+      "sourcePage": 25,
+      "notes": "Changes take effect on the next detached note."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 90
+      },
+      "parameter": "Harmonic frequency shift",
+      "sourcePage": 26,
+      "notes": "Neutral at 64; up to one octave in either direction."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 91
+      },
+      "parameter": "First active harmonic group gain",
+      "sourcePage": 26,
+      "notes": "Requires an active harmonic or group in Timbral Shaping; neutral at 64."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 92
+      },
+      "parameter": "Second active harmonic group gain",
+      "sourcePage": 26,
+      "notes": "Requires a second active harmonic or group; neutral at 64."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 93
+      },
+      "parameter": "Third active harmonic group gain",
+      "sourcePage": 26,
+      "notes": "Requires a third active harmonic or group; neutral at 64."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 29
+      },
+      "parameter": "Early reflections",
+      "sourcePage": 27
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 31
+      },
+      "parameter": "Early reflections pre-delay",
+      "sourcePage": 28
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 10
+      },
+      "parameter": "Soundstage pan",
+      "sourcePage": 28
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 14
+      },
+      "parameter": "Distance",
+      "sourcePage": 28
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 37
+      },
+      "parameter": "Dry level",
+      "sourcePage": 28
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 34
+      },
+      "parameter": "Reverb level",
+      "sourcePage": 28
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 35
+      },
+      "parameter": "Reverb size",
+      "sourcePage": 29
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 36
+      },
+      "parameter": "Reverb pre-delay",
+      "sourcePage": 29
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 38
+      },
+      "parameter": "Reverb impulse response",
+      "sourcePage": 29
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 2
+      },
+      "parameter": "Expression / dynamics",
+      "sourcePage": 31,
+      "notes": "Automatically mapped in wind or breath controller mode; breath controller mode also triggers note-on and note-off at a threshold (page 32)."
+    },
+    {
+      "input": {
+        "type": "pitchBend"
+      },
+      "parameter": "Pitch bend",
+      "sourcePage": 21,
+      "notes": "Default range ±3 semitones; adjustable using Pitch Bend Mapping."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 30
+      },
+      "parameter": "Buzz intensity",
+      "sourcePage": 22
+    }
+  ]
+}

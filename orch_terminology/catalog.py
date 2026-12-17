@@ -6,8 +6,6 @@ import os
 import json
 from pathlib import Path
 import re
-import shutil
-import subprocess
 import tempfile
 from typing import Any
 
@@ -53,21 +51,16 @@ def dump_json(path: Path, payload: Any) -> None:
         mode="w",
         encoding="utf-8",
         delete=False,
-        dir=Path(tempfile.gettempdir()),
+        dir=path.parent,
         prefix=f".{path.stem}.",
         suffix=".tmp",
     ) as handle:
         handle.write(json.dumps(payload, indent=2, ensure_ascii=False) + "\n")
         temp_path = Path(handle.name)
-    shell = shutil.which("pwsh") or shutil.which("powershell")
-    if shell is None:
-        raise RuntimeError("PowerShell is required to write catalog files in this environment")
-    command = (
-        f"$content = Get-Content -Raw -LiteralPath '{str(temp_path)}'; "
-        f"Set-Content -LiteralPath '{str(path)}' -Value $content -Encoding utf8; "
-        f"Remove-Item -LiteralPath '{str(temp_path)}'"
-    )
-    subprocess.run([shell, "-NoProfile", "-Command", command], check=True)
+    try:
+        os.replace(temp_path, path)
+    finally:
+        temp_path.unlink(missing_ok=True)
 
 
 def load_canonical_documents(data_dir: Path) -> dict[str, dict[str, Any]]:
@@ -122,12 +115,16 @@ def _normalize_entry(entry: dict[str, Any]) -> dict[str, Any]:
                 "variantIds": sorted(variant_ids),
             }
         )
-    return {
+    result = {
         "vendorId": entry["vendorId"],
         "libraryId": entry["libraryId"],
         "instrumentId": entry["instrumentId"],
         "articulations": articulations,
     }
+    for field in ("controllerMaps", "keyswitchMaps"):
+        if field in entry:
+            result[field] = entry[field]
+    return result
 
 
 def _catalog_index(catalog: list[dict[str, Any]]) -> dict[tuple[str, str, str], dict[str, Any]]:
@@ -145,7 +142,86 @@ def _catalog_index(catalog: list[dict[str, Any]]) -> dict[tuple[str, str, str], 
         )
         for articulation in entry.get("articulations", []):
             bucket["articulations"][articulation["articulationId"]].update(articulation.get("variantIds", []))
+        for field in ("controllerMaps", "keyswitchMaps"):
+            if field in entry:
+                bucket[field] = entry[field]
     return index
+
+
+def _attach_maps(data_dir: Path, index: dict, errors: list[str]) -> None:
+    for directory, field in (("controller-maps", "controllerMaps"), ("keyswitch-maps", "keyswitchMaps")):
+        seen: set[tuple] = set()
+        for path in sorted((data_dir / directory).rglob("*.json")):
+            try:
+                document = load_json(path)
+                key = tuple(document[k] for k in ("vendorId", "libraryId", "instrumentId"))
+                version = document["productVersion"]
+                if not all(isinstance(value, str) and value for value in (*key, version)):
+                    raise ValueError("IDs and productVersion must be nonempty strings")
+                if key not in index:
+                    raise ValueError(f"no matching catalog entry for {key}")
+                if (*key, version) in seen:
+                    raise ValueError(f"duplicate map for {key} version {version}")
+                seen.add((*key, version))
+                payload = {k: v for k, v in document.items() if k not in ("vendorId", "libraryId", "instrumentId")}
+                index[key].setdefault(field, []).append(payload)
+            except (OSError, ValueError, KeyError, TypeError) as exc:
+                errors.append(f"{path.relative_to(data_dir)}: {exc}")
+        for entry in index.values():
+            if field in entry:
+                entry[field].sort(key=lambda item: item["productVersion"])
+
+
+def _validate_maps(entry: dict[str, Any], prefix: str, errors: list[str]) -> None:
+    def fail(message: str) -> None:
+        errors.append(f"{prefix}: {message}")
+
+    for field in ("controllerMaps", "keyswitchMaps"):
+        if field not in entry:
+            continue
+        maps = entry[field]
+        if not isinstance(maps, list) or not maps:
+            fail(f"{field} must be a non-empty array")
+            continue
+        versions = set()
+        for item in maps:
+            if not isinstance(item, dict):
+                fail(f"{field} map must be an object")
+                continue
+            version = item.get("productVersion")
+            if not isinstance(version, str) or not version or version in versions:
+                fail(f"{field} productVersion must be a unique non-empty string")
+            elif isinstance(version, str):
+                versions.add(version)
+            if item.get("completeness") not in ("partial", "complete"):
+                fail(f"{field} completeness must be partial or complete")
+            if not isinstance(item.get("scope"), str) or not item["scope"]:
+                fail(f"{field} scope must be a non-empty string")
+            if field == "keyswitchMaps" and (not isinstance(item.get("noteNaming"), str) or not item["noteNaming"]):
+                fail(f"{field} requires noteNaming")
+            source = item.get("source")
+            if not isinstance(source, dict) or not all(isinstance(source.get(k), str) and source[k] for k in ("title", "location", "access", "pages")):
+                fail(f"{field} requires source title, location, access and pages")
+            mappings = item.get("mappings")
+            if not isinstance(mappings, list) or not mappings:
+                fail(f"{field} mappings must be a non-empty array")
+                continue
+            for mapping in mappings:
+                if not isinstance(mapping, dict) or type(mapping.get("sourcePage")) is not int or mapping["sourcePage"] < 1:
+                    fail(f"{field} mapping requires a positive sourcePage")
+                    continue
+                if field == "controllerMaps":
+                    inp = mapping.get("input")
+                    if not isinstance(mapping.get("parameter"), str) or not mapping["parameter"] or not isinstance(inp, dict):
+                        fail(f"{field} mapping requires parameter and input")
+                    elif inp.get("type") not in ("cc", "pitchBend") or (inp.get("type") == "cc" and (type(inp.get("number")) is not int or not 0 <= inp["number"] <= 127)):
+                        fail(f"{field} has invalid MIDI input")
+                else:
+                    notes = mapping.get("notes")
+                    if not isinstance(mapping.get("action"), str) or not mapping["action"] or not isinstance(mapping.get("group"), str) or not isinstance(notes, list) or not notes:
+                        fail(f"{field} mapping requires action, group and notes")
+                    elif any(not isinstance(n, dict) or type(n.get("number")) is not int or not 0 <= n["number"] <= 127 or not isinstance(n.get("name"), str) for n in notes):
+                        fail(f"{field} has invalid MIDI notes")
 
 
 def _catalog_index_to_list(index: dict[tuple[str, str, str], dict[str, Any]]) -> list[dict[str, Any]]:
@@ -172,6 +248,7 @@ def _validate_catalog_entry(
     library_id = entry.get("libraryId")
     instrument_id = entry.get("instrumentId")
     articulations_value = entry.get("articulations")
+    _validate_maps(entry, prefix, errors)
 
     if not isinstance(vendor_id, str) or not ID_RE.fullmatch(vendor_id):
         errors.append(f"{prefix}: invalid vendorId")
@@ -332,6 +409,8 @@ def build_catalog_document(data_dir: Path) -> tuple[list[dict[str, Any]], Catalo
     duplicates_removed = 0
 
     merged_index = _catalog_index(catalog_input)
+    if source_file_count:
+        _attach_maps(data_dir, merged_index, validation_errors)
     catalog = _catalog_index_to_list(merged_index)
     new_catalog_entries = len(catalog)
     for entry in catalog:

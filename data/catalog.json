@@ -2602,11 +2602,463 @@
   {
     "vendorId": "aaron-venture",
     "libraryId": "infinite-brass",
+    "instrumentId": "bass-trombone",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.6",
+        "completeness": "partial",
+        "scope": "Documented default controls for individual patches. Assignments are remappable; not a claim about a user's saved configuration. Source page numbers refer to the PDF file specified in each note, otherwise the user manual.",
+        "source": {
+          "title": "Aaron Venture Infinite Brass User Manual and v1.6 Patch Notes",
+          "location": "Documentation/Aaron Venture Infinite Brass - User Manual.pdf; Documentation/Infinite Brass - Patch Notes.pdf",
+          "access": "Installed product documentation",
+          "pages": "PDF pages 3, 5–8 of user manual; pages 1–5 of patch notes"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 3,
+            "notes": "Controls dynamic layers; the principal expression control."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Volume",
+            "sourcePage": 3,
+            "notes": "Pre-convolution volume, distinct from dynamics."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 16
+            },
+            "parameter": "Flutter",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 17
+            },
+            "parameter": "Growl",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Vibrato rate",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 21
+            },
+            "parameter": "Vibrato depth",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "Close mic level",
+            "sourcePage": 3,
+            "notes": "French horns also offer interchangeable instrument microphones (v1.6 patch notes, PDF page 1)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 23
+            },
+            "parameter": "Main mic level",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 24
+            },
+            "parameter": "Ambient mic level",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 25
+            },
+            "parameter": "Mixed mic preset",
+            "sourcePage": 3,
+            "notes": "Selects one of five mixed-mic presets; v1.5 patch notes (PDF page 2) correct the horn default to CC25."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 26
+            },
+            "parameter": "Mutes",
+            "sourcePage": 3,
+            "notes": "Mute selection takes effect at the next non-legato note; available mutes depend on instrument family (manual PDF page 8)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 27
+            },
+            "parameter": "Dynamic range",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 28
+            },
+            "parameter": "Attack range",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 29
+            },
+            "parameter": "Attack time",
+            "sourcePage": 3,
+            "notes": "Controls velocity-induced attack duration; the highest setting selects velocity mode (manual PDF page 6)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 30
+            },
+            "parameter": "Space slider",
+            "sourcePage": 3,
+            "notes": "Switches acoustic spaces; the manual cautions that reloading impulse responses can interrupt playback (PDF page 7)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 31
+            },
+            "parameter": "Glide",
+            "sourcePage": 3,
+            "notes": "Trombone glide depth control; patch notes PDF page 3 state the control was deprecated for other instruments."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 33
+            },
+            "parameter": "Pitch accuracy",
+            "sourcePage": 3,
+            "notes": "Renamed from Attack Accuracy in v1.6 and also affects sustained pitch drift (patch notes PDF page 1)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 63
+            },
+            "parameter": "Mixed mic switch",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 64
+            },
+            "parameter": "Legato bypass",
+            "sourcePage": 3,
+            "notes": "Bypasses smart legato and attack scripts for chord sketching (manual PDF page 5)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 65
+            },
+            "parameter": "Humanize switch",
+            "sourcePage": 3,
+            "notes": "Humanizes timing and velocity; disabled by default in v1.6 (patch notes PDF page 1)."
+          },
+          {
+            "input": {
+              "type": "pitchBend"
+            },
+            "parameter": "Pitch bend",
+            "sourcePage": 1,
+            "notes": "v1.6 patch notes PDF page 1: pitch-bend range can be set. Default range was not confirmed."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "1.6",
+        "completeness": "partial",
+        "scope": "Documented performance trigger for individual patches. The guide describes the instrument as playable without articulation keyswitching; this is a re-tongue trigger, not an articulation selector.",
+        "noteNaming": "The manual calls the rightmost key of an 88-key keyboard C8, corresponding to MIDI note 108.",
+        "generalNotes": [
+          "The manual describes this trigger while a note is playing; it does not specify whether other undocumented note triggers exist."
+        ],
+        "source": {
+          "title": "Aaron Venture Infinite Brass User Manual and v1.6 Patch Notes",
+          "location": "Documentation/Aaron Venture Infinite Brass - User Manual.pdf; Documentation/Infinite Brass - Patch Notes.pdf",
+          "access": "Installed product documentation",
+          "pages": "PDF pages 3, 5–8 of user manual; pages 1–5 of patch notes"
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 108,
+                "name": "C8"
+              }
+            ],
+            "action": "Soft re-tongue",
+            "group": "performance",
+            "sourcePage": 5,
+            "description": "Press while a note is playing to trigger a soft re-tongue (user manual PDF page 5)."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "aaron-venture",
+    "libraryId": "infinite-brass",
     "instrumentId": "bass-trumpet",
     "articulations": [
       {
         "articulationId": "performance",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.6",
+        "completeness": "partial",
+        "scope": "Documented default controls for individual patches. Assignments are remappable; not a claim about a user's saved configuration. Source page numbers refer to the PDF file specified in each note, otherwise the user manual.",
+        "source": {
+          "title": "Aaron Venture Infinite Brass User Manual and v1.6 Patch Notes",
+          "location": "Documentation/Aaron Venture Infinite Brass - User Manual.pdf; Documentation/Infinite Brass - Patch Notes.pdf",
+          "access": "Installed product documentation",
+          "pages": "PDF pages 3, 5–8 of user manual; pages 1–5 of patch notes"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 3,
+            "notes": "Controls dynamic layers; the principal expression control."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Volume",
+            "sourcePage": 3,
+            "notes": "Pre-convolution volume, distinct from dynamics."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 16
+            },
+            "parameter": "Flutter",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 17
+            },
+            "parameter": "Growl",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Vibrato rate",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 21
+            },
+            "parameter": "Vibrato depth",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "Close mic level",
+            "sourcePage": 3,
+            "notes": "French horns also offer interchangeable instrument microphones (v1.6 patch notes, PDF page 1)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 23
+            },
+            "parameter": "Main mic level",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 24
+            },
+            "parameter": "Ambient mic level",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 25
+            },
+            "parameter": "Mixed mic preset",
+            "sourcePage": 3,
+            "notes": "Selects one of five mixed-mic presets; v1.5 patch notes (PDF page 2) correct the horn default to CC25."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 26
+            },
+            "parameter": "Mutes",
+            "sourcePage": 3,
+            "notes": "Mute selection takes effect at the next non-legato note; available mutes depend on instrument family (manual PDF page 8)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 27
+            },
+            "parameter": "Dynamic range",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 28
+            },
+            "parameter": "Attack range",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 29
+            },
+            "parameter": "Attack time",
+            "sourcePage": 3,
+            "notes": "Controls velocity-induced attack duration; the highest setting selects velocity mode (manual PDF page 6)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 30
+            },
+            "parameter": "Space slider",
+            "sourcePage": 3,
+            "notes": "Switches acoustic spaces; the manual cautions that reloading impulse responses can interrupt playback (PDF page 7)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 33
+            },
+            "parameter": "Pitch accuracy",
+            "sourcePage": 3,
+            "notes": "Renamed from Attack Accuracy in v1.6 and also affects sustained pitch drift (patch notes PDF page 1)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 63
+            },
+            "parameter": "Mixed mic switch",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 64
+            },
+            "parameter": "Legato bypass",
+            "sourcePage": 3,
+            "notes": "Bypasses smart legato and attack scripts for chord sketching (manual PDF page 5)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 65
+            },
+            "parameter": "Humanize switch",
+            "sourcePage": 3,
+            "notes": "Humanizes timing and velocity; disabled by default in v1.6 (patch notes PDF page 1)."
+          },
+          {
+            "input": {
+              "type": "pitchBend"
+            },
+            "parameter": "Pitch bend",
+            "sourcePage": 1,
+            "notes": "v1.6 patch notes PDF page 1: pitch-bend range can be set. Default range was not confirmed."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "1.6",
+        "completeness": "partial",
+        "scope": "Documented performance trigger for individual patches. The guide describes the instrument as playable without articulation keyswitching; this is a re-tongue trigger, not an articulation selector.",
+        "noteNaming": "The manual calls the rightmost key of an 88-key keyboard C8, corresponding to MIDI note 108.",
+        "generalNotes": [
+          "The manual describes this trigger while a note is playing; it does not specify whether other undocumented note triggers exist."
+        ],
+        "source": {
+          "title": "Aaron Venture Infinite Brass User Manual and v1.6 Patch Notes",
+          "location": "Documentation/Aaron Venture Infinite Brass - User Manual.pdf; Documentation/Infinite Brass - Patch Notes.pdf",
+          "access": "Installed product documentation",
+          "pages": "PDF pages 3, 5–8 of user manual; pages 1–5 of patch notes"
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 108,
+                "name": "C8"
+              }
+            ],
+            "action": "Soft re-tongue",
+            "group": "performance",
+            "sourcePage": 5,
+            "description": "Press while a note is playing to trigger a soft re-tongue (user manual PDF page 5)."
+          }
+        ]
       }
     ]
   },
@@ -2619,6 +3071,458 @@
         "articulationId": "performance",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.6",
+        "completeness": "partial",
+        "scope": "Documented default controls for individual patches. Assignments are remappable; not a claim about a user's saved configuration. Source page numbers refer to the PDF file specified in each note, otherwise the user manual.",
+        "source": {
+          "title": "Aaron Venture Infinite Brass User Manual and v1.6 Patch Notes",
+          "location": "Documentation/Aaron Venture Infinite Brass - User Manual.pdf; Documentation/Infinite Brass - Patch Notes.pdf",
+          "access": "Installed product documentation",
+          "pages": "PDF pages 3, 5–8 of user manual; pages 1–5 of patch notes"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 3,
+            "notes": "Controls dynamic layers; the principal expression control."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Volume",
+            "sourcePage": 3,
+            "notes": "Pre-convolution volume, distinct from dynamics."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 16
+            },
+            "parameter": "Flutter",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 17
+            },
+            "parameter": "Growl",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Vibrato rate",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 21
+            },
+            "parameter": "Vibrato depth",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "Close mic level",
+            "sourcePage": 3,
+            "notes": "French horns also offer interchangeable instrument microphones (v1.6 patch notes, PDF page 1)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 23
+            },
+            "parameter": "Main mic level",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 24
+            },
+            "parameter": "Ambient mic level",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 25
+            },
+            "parameter": "Mixed mic preset",
+            "sourcePage": 3,
+            "notes": "Selects one of five mixed-mic presets; v1.5 patch notes (PDF page 2) correct the horn default to CC25."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 26
+            },
+            "parameter": "Mutes",
+            "sourcePage": 3,
+            "notes": "Mute selection takes effect at the next non-legato note; available mutes depend on instrument family (manual PDF page 8)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 27
+            },
+            "parameter": "Dynamic range",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 28
+            },
+            "parameter": "Attack range",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 29
+            },
+            "parameter": "Attack time",
+            "sourcePage": 3,
+            "notes": "Controls velocity-induced attack duration; the highest setting selects velocity mode (manual PDF page 6)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 30
+            },
+            "parameter": "Space slider",
+            "sourcePage": 3,
+            "notes": "Switches acoustic spaces; the manual cautions that reloading impulse responses can interrupt playback (PDF page 7)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 33
+            },
+            "parameter": "Pitch accuracy",
+            "sourcePage": 3,
+            "notes": "Renamed from Attack Accuracy in v1.6 and also affects sustained pitch drift (patch notes PDF page 1)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 63
+            },
+            "parameter": "Mixed mic switch",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 64
+            },
+            "parameter": "Legato bypass",
+            "sourcePage": 3,
+            "notes": "Bypasses smart legato and attack scripts for chord sketching (manual PDF page 5)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 65
+            },
+            "parameter": "Humanize switch",
+            "sourcePage": 3,
+            "notes": "Humanizes timing and velocity; disabled by default in v1.6 (patch notes PDF page 1)."
+          },
+          {
+            "input": {
+              "type": "pitchBend"
+            },
+            "parameter": "Pitch bend",
+            "sourcePage": 1,
+            "notes": "v1.6 patch notes PDF page 1: pitch-bend range can be set. Default range was not confirmed."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "1.6",
+        "completeness": "partial",
+        "scope": "Documented performance trigger for individual patches. The guide describes the instrument as playable without articulation keyswitching; this is a re-tongue trigger, not an articulation selector.",
+        "noteNaming": "The manual calls the rightmost key of an 88-key keyboard C8, corresponding to MIDI note 108.",
+        "generalNotes": [
+          "The manual describes this trigger while a note is playing; it does not specify whether other undocumented note triggers exist."
+        ],
+        "source": {
+          "title": "Aaron Venture Infinite Brass User Manual and v1.6 Patch Notes",
+          "location": "Documentation/Aaron Venture Infinite Brass - User Manual.pdf; Documentation/Infinite Brass - Patch Notes.pdf",
+          "access": "Installed product documentation",
+          "pages": "PDF pages 3, 5–8 of user manual; pages 1–5 of patch notes"
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 108,
+                "name": "C8"
+              }
+            ],
+            "action": "Soft re-tongue",
+            "group": "performance",
+            "sourcePage": 5,
+            "description": "Press while a note is playing to trigger a soft re-tongue (user manual PDF page 5)."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "aaron-venture",
+    "libraryId": "infinite-brass",
+    "instrumentId": "contrabass-trombone",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.6",
+        "completeness": "partial",
+        "scope": "Documented default controls for individual patches. Assignments are remappable; not a claim about a user's saved configuration. Source page numbers refer to the PDF file specified in each note, otherwise the user manual.",
+        "source": {
+          "title": "Aaron Venture Infinite Brass User Manual and v1.6 Patch Notes",
+          "location": "Documentation/Aaron Venture Infinite Brass - User Manual.pdf; Documentation/Infinite Brass - Patch Notes.pdf",
+          "access": "Installed product documentation",
+          "pages": "PDF pages 3, 5–8 of user manual; pages 1–5 of patch notes"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 3,
+            "notes": "Controls dynamic layers; the principal expression control."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Volume",
+            "sourcePage": 3,
+            "notes": "Pre-convolution volume, distinct from dynamics."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 16
+            },
+            "parameter": "Flutter",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 17
+            },
+            "parameter": "Growl",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Vibrato rate",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 21
+            },
+            "parameter": "Vibrato depth",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "Close mic level",
+            "sourcePage": 3,
+            "notes": "French horns also offer interchangeable instrument microphones (v1.6 patch notes, PDF page 1)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 23
+            },
+            "parameter": "Main mic level",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 24
+            },
+            "parameter": "Ambient mic level",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 25
+            },
+            "parameter": "Mixed mic preset",
+            "sourcePage": 3,
+            "notes": "Selects one of five mixed-mic presets; v1.5 patch notes (PDF page 2) correct the horn default to CC25."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 26
+            },
+            "parameter": "Mutes",
+            "sourcePage": 3,
+            "notes": "Mute selection takes effect at the next non-legato note; available mutes depend on instrument family (manual PDF page 8)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 27
+            },
+            "parameter": "Dynamic range",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 28
+            },
+            "parameter": "Attack range",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 29
+            },
+            "parameter": "Attack time",
+            "sourcePage": 3,
+            "notes": "Controls velocity-induced attack duration; the highest setting selects velocity mode (manual PDF page 6)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 30
+            },
+            "parameter": "Space slider",
+            "sourcePage": 3,
+            "notes": "Switches acoustic spaces; the manual cautions that reloading impulse responses can interrupt playback (PDF page 7)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 31
+            },
+            "parameter": "Glide",
+            "sourcePage": 3,
+            "notes": "Trombone glide depth control; patch notes PDF page 3 state the control was deprecated for other instruments."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 33
+            },
+            "parameter": "Pitch accuracy",
+            "sourcePage": 3,
+            "notes": "Renamed from Attack Accuracy in v1.6 and also affects sustained pitch drift (patch notes PDF page 1)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 63
+            },
+            "parameter": "Mixed mic switch",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 64
+            },
+            "parameter": "Legato bypass",
+            "sourcePage": 3,
+            "notes": "Bypasses smart legato and attack scripts for chord sketching (manual PDF page 5)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 65
+            },
+            "parameter": "Humanize switch",
+            "sourcePage": 3,
+            "notes": "Humanizes timing and velocity; disabled by default in v1.6 (patch notes PDF page 1)."
+          },
+          {
+            "input": {
+              "type": "pitchBend"
+            },
+            "parameter": "Pitch bend",
+            "sourcePage": 1,
+            "notes": "v1.6 patch notes PDF page 1: pitch-bend range can be set. Default range was not confirmed."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "1.6",
+        "completeness": "partial",
+        "scope": "Documented performance trigger for individual patches. The guide describes the instrument as playable without articulation keyswitching; this is a re-tongue trigger, not an articulation selector.",
+        "noteNaming": "The manual calls the rightmost key of an 88-key keyboard C8, corresponding to MIDI note 108.",
+        "generalNotes": [
+          "The manual describes this trigger while a note is playing; it does not specify whether other undocumented note triggers exist."
+        ],
+        "source": {
+          "title": "Aaron Venture Infinite Brass User Manual and v1.6 Patch Notes",
+          "location": "Documentation/Aaron Venture Infinite Brass - User Manual.pdf; Documentation/Infinite Brass - Patch Notes.pdf",
+          "access": "Installed product documentation",
+          "pages": "PDF pages 3, 5–8 of user manual; pages 1–5 of patch notes"
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 108,
+                "name": "C8"
+              }
+            ],
+            "action": "Soft re-tongue",
+            "group": "performance",
+            "sourcePage": 5,
+            "description": "Press while a note is playing to trigger a soft re-tongue (user manual PDF page 5)."
+          }
+        ]
+      }
     ]
   },
   {
@@ -2629,6 +3533,222 @@
       {
         "articulationId": "performance",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.6",
+        "completeness": "partial",
+        "scope": "Documented default controls for individual patches. Assignments are remappable; not a claim about a user's saved configuration. Source page numbers refer to the PDF file specified in each note, otherwise the user manual.",
+        "source": {
+          "title": "Aaron Venture Infinite Brass User Manual and v1.6 Patch Notes",
+          "location": "Documentation/Aaron Venture Infinite Brass - User Manual.pdf; Documentation/Infinite Brass - Patch Notes.pdf",
+          "access": "Installed product documentation",
+          "pages": "PDF pages 3, 5–8 of user manual; pages 1–5 of patch notes"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 3,
+            "notes": "Controls dynamic layers; the principal expression control."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Volume",
+            "sourcePage": 3,
+            "notes": "Pre-convolution volume, distinct from dynamics."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 16
+            },
+            "parameter": "Flutter",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 17
+            },
+            "parameter": "Growl",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Vibrato rate",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 21
+            },
+            "parameter": "Vibrato depth",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "Close mic level",
+            "sourcePage": 3,
+            "notes": "French horns also offer interchangeable instrument microphones (v1.6 patch notes, PDF page 1)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 23
+            },
+            "parameter": "Main mic level",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 24
+            },
+            "parameter": "Ambient mic level",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 25
+            },
+            "parameter": "Mixed mic preset",
+            "sourcePage": 3,
+            "notes": "Selects one of five mixed-mic presets; v1.5 patch notes (PDF page 2) correct the horn default to CC25."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 26
+            },
+            "parameter": "Mutes",
+            "sourcePage": 3,
+            "notes": "Mute selection takes effect at the next non-legato note; available mutes depend on instrument family (manual PDF page 8)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 27
+            },
+            "parameter": "Dynamic range",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 28
+            },
+            "parameter": "Attack range",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 29
+            },
+            "parameter": "Attack time",
+            "sourcePage": 3,
+            "notes": "Controls velocity-induced attack duration; the highest setting selects velocity mode (manual PDF page 6)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 30
+            },
+            "parameter": "Space slider",
+            "sourcePage": 3,
+            "notes": "Switches acoustic spaces; the manual cautions that reloading impulse responses can interrupt playback (PDF page 7)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 33
+            },
+            "parameter": "Pitch accuracy",
+            "sourcePage": 3,
+            "notes": "Renamed from Attack Accuracy in v1.6 and also affects sustained pitch drift (patch notes PDF page 1)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 63
+            },
+            "parameter": "Mixed mic switch",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 64
+            },
+            "parameter": "Legato bypass",
+            "sourcePage": 3,
+            "notes": "Bypasses smart legato and attack scripts for chord sketching (manual PDF page 5)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 65
+            },
+            "parameter": "Humanize switch",
+            "sourcePage": 3,
+            "notes": "Humanizes timing and velocity; disabled by default in v1.6 (patch notes PDF page 1)."
+          },
+          {
+            "input": {
+              "type": "pitchBend"
+            },
+            "parameter": "Pitch bend",
+            "sourcePage": 1,
+            "notes": "v1.6 patch notes PDF page 1: pitch-bend range can be set. Default range was not confirmed."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "1.6",
+        "completeness": "partial",
+        "scope": "Documented performance trigger for individual patches. The guide describes the instrument as playable without articulation keyswitching; this is a re-tongue trigger, not an articulation selector.",
+        "noteNaming": "The manual calls the rightmost key of an 88-key keyboard C8, corresponding to MIDI note 108.",
+        "generalNotes": [
+          "The manual describes this trigger while a note is playing; it does not specify whether other undocumented note triggers exist."
+        ],
+        "source": {
+          "title": "Aaron Venture Infinite Brass User Manual and v1.6 Patch Notes",
+          "location": "Documentation/Aaron Venture Infinite Brass - User Manual.pdf; Documentation/Infinite Brass - Patch Notes.pdf",
+          "access": "Installed product documentation",
+          "pages": "PDF pages 3, 5–8 of user manual; pages 1–5 of patch notes"
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 108,
+                "name": "C8"
+              }
+            ],
+            "action": "Soft re-tongue",
+            "group": "performance",
+            "sourcePage": 5,
+            "description": "Press while a note is playing to trigger a soft re-tongue (user manual PDF page 5)."
+          }
+        ]
       }
     ]
   },
@@ -2641,6 +3761,222 @@
         "articulationId": "performance",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.6",
+        "completeness": "partial",
+        "scope": "Documented default controls for individual patches. Assignments are remappable; not a claim about a user's saved configuration. Source page numbers refer to the PDF file specified in each note, otherwise the user manual.",
+        "source": {
+          "title": "Aaron Venture Infinite Brass User Manual and v1.6 Patch Notes",
+          "location": "Documentation/Aaron Venture Infinite Brass - User Manual.pdf; Documentation/Infinite Brass - Patch Notes.pdf",
+          "access": "Installed product documentation",
+          "pages": "PDF pages 3, 5–8 of user manual; pages 1–5 of patch notes"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 3,
+            "notes": "Controls dynamic layers; the principal expression control."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Volume",
+            "sourcePage": 3,
+            "notes": "Pre-convolution volume, distinct from dynamics."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 16
+            },
+            "parameter": "Flutter",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 17
+            },
+            "parameter": "Growl",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Vibrato rate",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 21
+            },
+            "parameter": "Vibrato depth",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "Close mic level",
+            "sourcePage": 3,
+            "notes": "French horns also offer interchangeable instrument microphones (v1.6 patch notes, PDF page 1)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 23
+            },
+            "parameter": "Main mic level",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 24
+            },
+            "parameter": "Ambient mic level",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 25
+            },
+            "parameter": "Mixed mic preset",
+            "sourcePage": 3,
+            "notes": "Selects one of five mixed-mic presets; v1.5 patch notes (PDF page 2) correct the horn default to CC25."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 26
+            },
+            "parameter": "Mutes",
+            "sourcePage": 3,
+            "notes": "Mute selection takes effect at the next non-legato note; available mutes depend on instrument family (manual PDF page 8)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 27
+            },
+            "parameter": "Dynamic range",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 28
+            },
+            "parameter": "Attack range",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 29
+            },
+            "parameter": "Attack time",
+            "sourcePage": 3,
+            "notes": "Controls velocity-induced attack duration; the highest setting selects velocity mode (manual PDF page 6)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 30
+            },
+            "parameter": "Space slider",
+            "sourcePage": 3,
+            "notes": "Switches acoustic spaces; the manual cautions that reloading impulse responses can interrupt playback (PDF page 7)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 33
+            },
+            "parameter": "Pitch accuracy",
+            "sourcePage": 3,
+            "notes": "Renamed from Attack Accuracy in v1.6 and also affects sustained pitch drift (patch notes PDF page 1)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 63
+            },
+            "parameter": "Mixed mic switch",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 64
+            },
+            "parameter": "Legato bypass",
+            "sourcePage": 3,
+            "notes": "Bypasses smart legato and attack scripts for chord sketching (manual PDF page 5)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 65
+            },
+            "parameter": "Humanize switch",
+            "sourcePage": 3,
+            "notes": "Humanizes timing and velocity; disabled by default in v1.6 (patch notes PDF page 1)."
+          },
+          {
+            "input": {
+              "type": "pitchBend"
+            },
+            "parameter": "Pitch bend",
+            "sourcePage": 1,
+            "notes": "v1.6 patch notes PDF page 1: pitch-bend range can be set. Default range was not confirmed."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "1.6",
+        "completeness": "partial",
+        "scope": "Documented performance trigger for individual patches. The guide describes the instrument as playable without articulation keyswitching; this is a re-tongue trigger, not an articulation selector.",
+        "noteNaming": "The manual calls the rightmost key of an 88-key keyboard C8, corresponding to MIDI note 108.",
+        "generalNotes": [
+          "The manual describes this trigger while a note is playing; it does not specify whether other undocumented note triggers exist."
+        ],
+        "source": {
+          "title": "Aaron Venture Infinite Brass User Manual and v1.6 Patch Notes",
+          "location": "Documentation/Aaron Venture Infinite Brass - User Manual.pdf; Documentation/Infinite Brass - Patch Notes.pdf",
+          "access": "Installed product documentation",
+          "pages": "PDF pages 3, 5–8 of user manual; pages 1–5 of patch notes"
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 108,
+                "name": "C8"
+              }
+            ],
+            "action": "Soft re-tongue",
+            "group": "performance",
+            "sourcePage": 5,
+            "description": "Press while a note is playing to trigger a soft re-tongue (user manual PDF page 5)."
+          }
+        ]
+      }
     ]
   },
   {
@@ -2651,6 +3987,222 @@
       {
         "articulationId": "performance",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.6",
+        "completeness": "partial",
+        "scope": "Documented default controls for individual patches. Assignments are remappable; not a claim about a user's saved configuration. Source page numbers refer to the PDF file specified in each note, otherwise the user manual.",
+        "source": {
+          "title": "Aaron Venture Infinite Brass User Manual and v1.6 Patch Notes",
+          "location": "Documentation/Aaron Venture Infinite Brass - User Manual.pdf; Documentation/Infinite Brass - Patch Notes.pdf",
+          "access": "Installed product documentation",
+          "pages": "PDF pages 3, 5–8 of user manual; pages 1–5 of patch notes"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 3,
+            "notes": "Controls dynamic layers; the principal expression control."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Volume",
+            "sourcePage": 3,
+            "notes": "Pre-convolution volume, distinct from dynamics."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 16
+            },
+            "parameter": "Flutter",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 17
+            },
+            "parameter": "Growl",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Vibrato rate",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 21
+            },
+            "parameter": "Vibrato depth",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "Close mic level",
+            "sourcePage": 3,
+            "notes": "French horns also offer interchangeable instrument microphones (v1.6 patch notes, PDF page 1)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 23
+            },
+            "parameter": "Main mic level",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 24
+            },
+            "parameter": "Ambient mic level",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 25
+            },
+            "parameter": "Mixed mic preset",
+            "sourcePage": 3,
+            "notes": "Selects one of five mixed-mic presets; v1.5 patch notes (PDF page 2) correct the horn default to CC25."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 26
+            },
+            "parameter": "Mutes",
+            "sourcePage": 3,
+            "notes": "Mute selection takes effect at the next non-legato note; available mutes depend on instrument family (manual PDF page 8)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 27
+            },
+            "parameter": "Dynamic range",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 28
+            },
+            "parameter": "Attack range",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 29
+            },
+            "parameter": "Attack time",
+            "sourcePage": 3,
+            "notes": "Controls velocity-induced attack duration; the highest setting selects velocity mode (manual PDF page 6)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 30
+            },
+            "parameter": "Space slider",
+            "sourcePage": 3,
+            "notes": "Switches acoustic spaces; the manual cautions that reloading impulse responses can interrupt playback (PDF page 7)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 33
+            },
+            "parameter": "Pitch accuracy",
+            "sourcePage": 3,
+            "notes": "Renamed from Attack Accuracy in v1.6 and also affects sustained pitch drift (patch notes PDF page 1)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 63
+            },
+            "parameter": "Mixed mic switch",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 64
+            },
+            "parameter": "Legato bypass",
+            "sourcePage": 3,
+            "notes": "Bypasses smart legato and attack scripts for chord sketching (manual PDF page 5)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 65
+            },
+            "parameter": "Humanize switch",
+            "sourcePage": 3,
+            "notes": "Humanizes timing and velocity; disabled by default in v1.6 (patch notes PDF page 1)."
+          },
+          {
+            "input": {
+              "type": "pitchBend"
+            },
+            "parameter": "Pitch bend",
+            "sourcePage": 1,
+            "notes": "v1.6 patch notes PDF page 1: pitch-bend range can be set. Default range was not confirmed."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "1.6",
+        "completeness": "partial",
+        "scope": "Documented performance trigger for individual patches. The guide describes the instrument as playable without articulation keyswitching; this is a re-tongue trigger, not an articulation selector.",
+        "noteNaming": "The manual calls the rightmost key of an 88-key keyboard C8, corresponding to MIDI note 108.",
+        "generalNotes": [
+          "The manual describes this trigger while a note is playing; it does not specify whether other undocumented note triggers exist."
+        ],
+        "source": {
+          "title": "Aaron Venture Infinite Brass User Manual and v1.6 Patch Notes",
+          "location": "Documentation/Aaron Venture Infinite Brass - User Manual.pdf; Documentation/Infinite Brass - Patch Notes.pdf",
+          "access": "Installed product documentation",
+          "pages": "PDF pages 3, 5–8 of user manual; pages 1–5 of patch notes"
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 108,
+                "name": "C8"
+              }
+            ],
+            "action": "Soft re-tongue",
+            "group": "performance",
+            "sourcePage": 5,
+            "description": "Press while a note is playing to trigger a soft re-tongue (user manual PDF page 5)."
+          }
+        ]
       }
     ]
   },
@@ -2663,6 +4215,222 @@
         "articulationId": "performance",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.6",
+        "completeness": "partial",
+        "scope": "Documented default controls for individual patches. Assignments are remappable; not a claim about a user's saved configuration. Source page numbers refer to the PDF file specified in each note, otherwise the user manual.",
+        "source": {
+          "title": "Aaron Venture Infinite Brass User Manual and v1.6 Patch Notes",
+          "location": "Documentation/Aaron Venture Infinite Brass - User Manual.pdf; Documentation/Infinite Brass - Patch Notes.pdf",
+          "access": "Installed product documentation",
+          "pages": "PDF pages 3, 5–8 of user manual; pages 1–5 of patch notes"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 3,
+            "notes": "Controls dynamic layers; the principal expression control."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Volume",
+            "sourcePage": 3,
+            "notes": "Pre-convolution volume, distinct from dynamics."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 16
+            },
+            "parameter": "Flutter",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 17
+            },
+            "parameter": "Growl",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Vibrato rate",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 21
+            },
+            "parameter": "Vibrato depth",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "Close mic level",
+            "sourcePage": 3,
+            "notes": "French horns also offer interchangeable instrument microphones (v1.6 patch notes, PDF page 1)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 23
+            },
+            "parameter": "Main mic level",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 24
+            },
+            "parameter": "Ambient mic level",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 25
+            },
+            "parameter": "Mixed mic preset",
+            "sourcePage": 3,
+            "notes": "Selects one of five mixed-mic presets; v1.5 patch notes (PDF page 2) correct the horn default to CC25."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 26
+            },
+            "parameter": "Mutes",
+            "sourcePage": 3,
+            "notes": "Mute selection takes effect at the next non-legato note; available mutes depend on instrument family (manual PDF page 8)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 27
+            },
+            "parameter": "Dynamic range",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 28
+            },
+            "parameter": "Attack range",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 29
+            },
+            "parameter": "Attack time",
+            "sourcePage": 3,
+            "notes": "Controls velocity-induced attack duration; the highest setting selects velocity mode (manual PDF page 6)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 30
+            },
+            "parameter": "Space slider",
+            "sourcePage": 3,
+            "notes": "Switches acoustic spaces; the manual cautions that reloading impulse responses can interrupt playback (PDF page 7)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 33
+            },
+            "parameter": "Pitch accuracy",
+            "sourcePage": 3,
+            "notes": "Renamed from Attack Accuracy in v1.6 and also affects sustained pitch drift (patch notes PDF page 1)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 63
+            },
+            "parameter": "Mixed mic switch",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 64
+            },
+            "parameter": "Legato bypass",
+            "sourcePage": 3,
+            "notes": "Bypasses smart legato and attack scripts for chord sketching (manual PDF page 5)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 65
+            },
+            "parameter": "Humanize switch",
+            "sourcePage": 3,
+            "notes": "Humanizes timing and velocity; disabled by default in v1.6 (patch notes PDF page 1)."
+          },
+          {
+            "input": {
+              "type": "pitchBend"
+            },
+            "parameter": "Pitch bend",
+            "sourcePage": 1,
+            "notes": "v1.6 patch notes PDF page 1: pitch-bend range can be set. Default range was not confirmed."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "1.6",
+        "completeness": "partial",
+        "scope": "Documented performance trigger for individual patches. The guide describes the instrument as playable without articulation keyswitching; this is a re-tongue trigger, not an articulation selector.",
+        "noteNaming": "The manual calls the rightmost key of an 88-key keyboard C8, corresponding to MIDI note 108.",
+        "generalNotes": [
+          "The manual describes this trigger while a note is playing; it does not specify whether other undocumented note triggers exist."
+        ],
+        "source": {
+          "title": "Aaron Venture Infinite Brass User Manual and v1.6 Patch Notes",
+          "location": "Documentation/Aaron Venture Infinite Brass - User Manual.pdf; Documentation/Infinite Brass - Patch Notes.pdf",
+          "access": "Installed product documentation",
+          "pages": "PDF pages 3, 5–8 of user manual; pages 1–5 of patch notes"
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 108,
+                "name": "C8"
+              }
+            ],
+            "action": "Soft re-tongue",
+            "group": "performance",
+            "sourcePage": 5,
+            "description": "Press while a note is playing to trigger a soft re-tongue (user manual PDF page 5)."
+          }
+        ]
+      }
     ]
   },
   {
@@ -2673,6 +4441,231 @@
       {
         "articulationId": "performance",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.6",
+        "completeness": "partial",
+        "scope": "Documented default controls for individual patches. Assignments are remappable; not a claim about a user's saved configuration. Source page numbers refer to the PDF file specified in each note, otherwise the user manual.",
+        "source": {
+          "title": "Aaron Venture Infinite Brass User Manual and v1.6 Patch Notes",
+          "location": "Documentation/Aaron Venture Infinite Brass - User Manual.pdf; Documentation/Infinite Brass - Patch Notes.pdf",
+          "access": "Installed product documentation",
+          "pages": "PDF pages 3, 5–8 of user manual; pages 1–5 of patch notes"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 3,
+            "notes": "Controls dynamic layers; the principal expression control."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Volume",
+            "sourcePage": 3,
+            "notes": "Pre-convolution volume, distinct from dynamics."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 16
+            },
+            "parameter": "Flutter",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 17
+            },
+            "parameter": "Growl",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Vibrato rate",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 21
+            },
+            "parameter": "Vibrato depth",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "Close mic level",
+            "sourcePage": 3,
+            "notes": "French horns also offer interchangeable instrument microphones (v1.6 patch notes, PDF page 1)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 23
+            },
+            "parameter": "Main mic level",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 24
+            },
+            "parameter": "Ambient mic level",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 25
+            },
+            "parameter": "Mixed mic preset",
+            "sourcePage": 3,
+            "notes": "Selects one of five mixed-mic presets; v1.5 patch notes (PDF page 2) correct the horn default to CC25."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 26
+            },
+            "parameter": "Mutes",
+            "sourcePage": 3,
+            "notes": "Mute selection takes effect at the next non-legato note; available mutes depend on instrument family (manual PDF page 8)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 27
+            },
+            "parameter": "Dynamic range",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 28
+            },
+            "parameter": "Attack range",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 29
+            },
+            "parameter": "Attack time",
+            "sourcePage": 3,
+            "notes": "Controls velocity-induced attack duration; the highest setting selects velocity mode (manual PDF page 6)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 30
+            },
+            "parameter": "Space slider",
+            "sourcePage": 3,
+            "notes": "Switches acoustic spaces; the manual cautions that reloading impulse responses can interrupt playback (PDF page 7)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 31
+            },
+            "parameter": "Glide",
+            "sourcePage": 3,
+            "notes": "Trombone glide depth control; patch notes PDF page 3 state the control was deprecated for other instruments."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 33
+            },
+            "parameter": "Pitch accuracy",
+            "sourcePage": 3,
+            "notes": "Renamed from Attack Accuracy in v1.6 and also affects sustained pitch drift (patch notes PDF page 1)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 63
+            },
+            "parameter": "Mixed mic switch",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 64
+            },
+            "parameter": "Legato bypass",
+            "sourcePage": 3,
+            "notes": "Bypasses smart legato and attack scripts for chord sketching (manual PDF page 5)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 65
+            },
+            "parameter": "Humanize switch",
+            "sourcePage": 3,
+            "notes": "Humanizes timing and velocity; disabled by default in v1.6 (patch notes PDF page 1)."
+          },
+          {
+            "input": {
+              "type": "pitchBend"
+            },
+            "parameter": "Pitch bend",
+            "sourcePage": 1,
+            "notes": "v1.6 patch notes PDF page 1: pitch-bend range can be set. Default range was not confirmed."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "1.6",
+        "completeness": "partial",
+        "scope": "Documented performance trigger for individual patches. The guide describes the instrument as playable without articulation keyswitching; this is a re-tongue trigger, not an articulation selector.",
+        "noteNaming": "The manual calls the rightmost key of an 88-key keyboard C8, corresponding to MIDI note 108.",
+        "generalNotes": [
+          "The manual describes this trigger while a note is playing; it does not specify whether other undocumented note triggers exist."
+        ],
+        "source": {
+          "title": "Aaron Venture Infinite Brass User Manual and v1.6 Patch Notes",
+          "location": "Documentation/Aaron Venture Infinite Brass - User Manual.pdf; Documentation/Infinite Brass - Patch Notes.pdf",
+          "access": "Installed product documentation",
+          "pages": "PDF pages 3, 5–8 of user manual; pages 1–5 of patch notes"
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 108,
+                "name": "C8"
+              }
+            ],
+            "action": "Soft re-tongue",
+            "group": "performance",
+            "sourcePage": 5,
+            "description": "Press while a note is playing to trigger a soft re-tongue (user manual PDF page 5)."
+          }
+        ]
       }
     ]
   },
@@ -2685,6 +4678,222 @@
         "articulationId": "performance",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.6",
+        "completeness": "partial",
+        "scope": "Documented default controls for individual patches. Assignments are remappable; not a claim about a user's saved configuration. Source page numbers refer to the PDF file specified in each note, otherwise the user manual.",
+        "source": {
+          "title": "Aaron Venture Infinite Brass User Manual and v1.6 Patch Notes",
+          "location": "Documentation/Aaron Venture Infinite Brass - User Manual.pdf; Documentation/Infinite Brass - Patch Notes.pdf",
+          "access": "Installed product documentation",
+          "pages": "PDF pages 3, 5–8 of user manual; pages 1–5 of patch notes"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 3,
+            "notes": "Controls dynamic layers; the principal expression control."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Volume",
+            "sourcePage": 3,
+            "notes": "Pre-convolution volume, distinct from dynamics."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 16
+            },
+            "parameter": "Flutter",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 17
+            },
+            "parameter": "Growl",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Vibrato rate",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 21
+            },
+            "parameter": "Vibrato depth",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "Close mic level",
+            "sourcePage": 3,
+            "notes": "French horns also offer interchangeable instrument microphones (v1.6 patch notes, PDF page 1)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 23
+            },
+            "parameter": "Main mic level",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 24
+            },
+            "parameter": "Ambient mic level",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 25
+            },
+            "parameter": "Mixed mic preset",
+            "sourcePage": 3,
+            "notes": "Selects one of five mixed-mic presets; v1.5 patch notes (PDF page 2) correct the horn default to CC25."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 26
+            },
+            "parameter": "Mutes",
+            "sourcePage": 3,
+            "notes": "Mute selection takes effect at the next non-legato note; available mutes depend on instrument family (manual PDF page 8)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 27
+            },
+            "parameter": "Dynamic range",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 28
+            },
+            "parameter": "Attack range",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 29
+            },
+            "parameter": "Attack time",
+            "sourcePage": 3,
+            "notes": "Controls velocity-induced attack duration; the highest setting selects velocity mode (manual PDF page 6)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 30
+            },
+            "parameter": "Space slider",
+            "sourcePage": 3,
+            "notes": "Switches acoustic spaces; the manual cautions that reloading impulse responses can interrupt playback (PDF page 7)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 33
+            },
+            "parameter": "Pitch accuracy",
+            "sourcePage": 3,
+            "notes": "Renamed from Attack Accuracy in v1.6 and also affects sustained pitch drift (patch notes PDF page 1)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 63
+            },
+            "parameter": "Mixed mic switch",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 64
+            },
+            "parameter": "Legato bypass",
+            "sourcePage": 3,
+            "notes": "Bypasses smart legato and attack scripts for chord sketching (manual PDF page 5)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 65
+            },
+            "parameter": "Humanize switch",
+            "sourcePage": 3,
+            "notes": "Humanizes timing and velocity; disabled by default in v1.6 (patch notes PDF page 1)."
+          },
+          {
+            "input": {
+              "type": "pitchBend"
+            },
+            "parameter": "Pitch bend",
+            "sourcePage": 1,
+            "notes": "v1.6 patch notes PDF page 1: pitch-bend range can be set. Default range was not confirmed."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "1.6",
+        "completeness": "partial",
+        "scope": "Documented performance trigger for individual patches. The guide describes the instrument as playable without articulation keyswitching; this is a re-tongue trigger, not an articulation selector.",
+        "noteNaming": "The manual calls the rightmost key of an 88-key keyboard C8, corresponding to MIDI note 108.",
+        "generalNotes": [
+          "The manual describes this trigger while a note is playing; it does not specify whether other undocumented note triggers exist."
+        ],
+        "source": {
+          "title": "Aaron Venture Infinite Brass User Manual and v1.6 Patch Notes",
+          "location": "Documentation/Aaron Venture Infinite Brass - User Manual.pdf; Documentation/Infinite Brass - Patch Notes.pdf",
+          "access": "Installed product documentation",
+          "pages": "PDF pages 3, 5–8 of user manual; pages 1–5 of patch notes"
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 108,
+                "name": "C8"
+              }
+            ],
+            "action": "Soft re-tongue",
+            "group": "performance",
+            "sourcePage": 5,
+            "description": "Press while a note is playing to trigger a soft re-tongue (user manual PDF page 5)."
+          }
+        ]
+      }
     ]
   },
   {
@@ -2695,6 +4904,222 @@
       {
         "articulationId": "performance",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.6",
+        "completeness": "partial",
+        "scope": "Documented default controls for individual patches. Assignments are remappable; not a claim about a user's saved configuration. Source page numbers refer to the PDF file specified in each note, otherwise the user manual.",
+        "source": {
+          "title": "Aaron Venture Infinite Brass User Manual and v1.6 Patch Notes",
+          "location": "Documentation/Aaron Venture Infinite Brass - User Manual.pdf; Documentation/Infinite Brass - Patch Notes.pdf",
+          "access": "Installed product documentation",
+          "pages": "PDF pages 3, 5–8 of user manual; pages 1–5 of patch notes"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 3,
+            "notes": "Controls dynamic layers; the principal expression control."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Volume",
+            "sourcePage": 3,
+            "notes": "Pre-convolution volume, distinct from dynamics."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 16
+            },
+            "parameter": "Flutter",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 17
+            },
+            "parameter": "Growl",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Vibrato rate",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 21
+            },
+            "parameter": "Vibrato depth",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "Close mic level",
+            "sourcePage": 3,
+            "notes": "French horns also offer interchangeable instrument microphones (v1.6 patch notes, PDF page 1)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 23
+            },
+            "parameter": "Main mic level",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 24
+            },
+            "parameter": "Ambient mic level",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 25
+            },
+            "parameter": "Mixed mic preset",
+            "sourcePage": 3,
+            "notes": "Selects one of five mixed-mic presets; v1.5 patch notes (PDF page 2) correct the horn default to CC25."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 26
+            },
+            "parameter": "Mutes",
+            "sourcePage": 3,
+            "notes": "Mute selection takes effect at the next non-legato note; available mutes depend on instrument family (manual PDF page 8)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 27
+            },
+            "parameter": "Dynamic range",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 28
+            },
+            "parameter": "Attack range",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 29
+            },
+            "parameter": "Attack time",
+            "sourcePage": 3,
+            "notes": "Controls velocity-induced attack duration; the highest setting selects velocity mode (manual PDF page 6)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 30
+            },
+            "parameter": "Space slider",
+            "sourcePage": 3,
+            "notes": "Switches acoustic spaces; the manual cautions that reloading impulse responses can interrupt playback (PDF page 7)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 33
+            },
+            "parameter": "Pitch accuracy",
+            "sourcePage": 3,
+            "notes": "Renamed from Attack Accuracy in v1.6 and also affects sustained pitch drift (patch notes PDF page 1)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 63
+            },
+            "parameter": "Mixed mic switch",
+            "sourcePage": 3
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 64
+            },
+            "parameter": "Legato bypass",
+            "sourcePage": 3,
+            "notes": "Bypasses smart legato and attack scripts for chord sketching (manual PDF page 5)."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 65
+            },
+            "parameter": "Humanize switch",
+            "sourcePage": 3,
+            "notes": "Humanizes timing and velocity; disabled by default in v1.6 (patch notes PDF page 1)."
+          },
+          {
+            "input": {
+              "type": "pitchBend"
+            },
+            "parameter": "Pitch bend",
+            "sourcePage": 1,
+            "notes": "v1.6 patch notes PDF page 1: pitch-bend range can be set. Default range was not confirmed."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "1.6",
+        "completeness": "partial",
+        "scope": "Documented performance trigger for individual patches. The guide describes the instrument as playable without articulation keyswitching; this is a re-tongue trigger, not an articulation selector.",
+        "noteNaming": "The manual calls the rightmost key of an 88-key keyboard C8, corresponding to MIDI note 108.",
+        "generalNotes": [
+          "The manual describes this trigger while a note is playing; it does not specify whether other undocumented note triggers exist."
+        ],
+        "source": {
+          "title": "Aaron Venture Infinite Brass User Manual and v1.6 Patch Notes",
+          "location": "Documentation/Aaron Venture Infinite Brass - User Manual.pdf; Documentation/Infinite Brass - Patch Notes.pdf",
+          "access": "Installed product documentation",
+          "pages": "PDF pages 3, 5–8 of user manual; pages 1–5 of patch notes"
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 108,
+                "name": "C8"
+              }
+            ],
+            "action": "Soft re-tongue",
+            "group": "performance",
+            "sourcePage": 5,
+            "description": "Press while a note is playing to trigger a soft re-tongue (user manual PDF page 5)."
+          }
+        ]
       }
     ]
   },
@@ -25891,6 +28316,657 @@
         "articulationId": "performance",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "4.0",
+        "completeness": "partial",
+        "scope": "Solo trumpet default controller assignments; excludes keyswitches and optional Kontakt MIDI-learn assignments. All CC parameters can be remapped.",
+        "source": {
+          "title": "Samplemodeling Brass Bundle v4 User Manual",
+          "location": "Documentation/User Mannual/User Manual (SM Brass Bundle v.4).pdf",
+          "access": "Installed product documentation",
+          "pages": "20–32"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Expression / dynamics",
+            "sourcePage": 21,
+            "notes": "Required for playing; CC2 is used in wind or breath controller mode. In plunger mode CC11 also controls wah-wah."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Vibrato or shake intensity",
+            "sourcePage": 21,
+            "notes": "Values above 96 produce a shake."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 19
+            },
+            "parameter": "Vibrato rate",
+            "sourcePage": 21,
+            "notes": "Approximately 2.5–8 Hz."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 26
+            },
+            "parameter": "Attack duration",
+            "sourcePage": 21
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 27
+            },
+            "parameter": "Release duration",
+            "sourcePage": 21
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 21
+            },
+            "parameter": "Growl intensity",
+            "sourcePage": 22
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 23
+            },
+            "parameter": "Flutter tonguing intensity",
+            "sourcePage": 22
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "Transition flutter intensity",
+            "sourcePage": 22
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 24
+            },
+            "parameter": "Dynamics to pitch",
+            "sourcePage": 23
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 28
+            },
+            "parameter": "Random detune",
+            "sourcePage": 23
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 32
+            },
+            "parameter": "Pitch fluctuation",
+            "sourcePage": 23
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Attack pitch modulation",
+            "sourcePage": 23
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 5
+            },
+            "parameter": "Portamento time",
+            "sourcePage": 24,
+            "notes": "Keyboard mode defaults to velocity control; CC5 must be enabled or blended. Wind controller mode assigns full control to CC5."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 18
+            },
+            "parameter": "Vibrato delay",
+            "sourcePage": 24,
+            "notes": "Overridden by changes to CC1; does not apply to shake."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 25
+            },
+            "parameter": "Velocity to dynamics",
+            "sourcePage": 25
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 100
+            },
+            "parameter": "Mute selection",
+            "sourcePage": 25,
+            "notes": "Changes take effect on the next detached note."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 90
+            },
+            "parameter": "Harmonic frequency shift",
+            "sourcePage": 26,
+            "notes": "Neutral at 64; up to one octave in either direction."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 91
+            },
+            "parameter": "First active harmonic group gain",
+            "sourcePage": 26,
+            "notes": "Requires an active harmonic or group in Timbral Shaping; neutral at 64."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 92
+            },
+            "parameter": "Second active harmonic group gain",
+            "sourcePage": 26,
+            "notes": "Requires a second active harmonic or group; neutral at 64."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 93
+            },
+            "parameter": "Third active harmonic group gain",
+            "sourcePage": 26,
+            "notes": "Requires a third active harmonic or group; neutral at 64."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 29
+            },
+            "parameter": "Early reflections",
+            "sourcePage": 27
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 31
+            },
+            "parameter": "Early reflections pre-delay",
+            "sourcePage": 28
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 10
+            },
+            "parameter": "Soundstage pan",
+            "sourcePage": 28
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 14
+            },
+            "parameter": "Distance",
+            "sourcePage": 28
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 37
+            },
+            "parameter": "Dry level",
+            "sourcePage": 28
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 34
+            },
+            "parameter": "Reverb level",
+            "sourcePage": 28
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 35
+            },
+            "parameter": "Reverb size",
+            "sourcePage": 29
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 36
+            },
+            "parameter": "Reverb pre-delay",
+            "sourcePage": 29
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 38
+            },
+            "parameter": "Reverb impulse response",
+            "sourcePage": 29
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 2
+            },
+            "parameter": "Expression / dynamics",
+            "sourcePage": 31,
+            "notes": "Automatically mapped in wind or breath controller mode; breath controller mode also triggers note-on and note-off at a threshold (page 32)."
+          },
+          {
+            "input": {
+              "type": "pitchBend"
+            },
+            "parameter": "Pitch bend",
+            "sourcePage": 21,
+            "notes": "Default range ±3 semitones; adjustable using Pitch Bend Mapping."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "4.0",
+        "completeness": "complete",
+        "scope": "Trumpet performance keyswitch assignments described on pages 47–50 of the manual; default mapping before transposition.",
+        "noteNaming": "Yamaha convention: middle C is C3, MIDI note 60 (manual page 8).",
+        "generalNotes": [
+          "The intensity of modulating keyswitches depends on their note-on velocity.",
+          "The duration of note-on and on-the-fly effects can be adjusted with CC26 while holding the keyswitch; release effects use CC27 (page 49).",
+          "The instrument transpose control also shifts keyswitches (page 33)."
+        ],
+        "source": {
+          "title": "Samplemodeling Brass Bundle v4 User Manual",
+          "location": "Documentation/User Mannual/User Manual (SM Brass Bundle v.4).pdf",
+          "access": "Installed product documentation",
+          "pages": "8, 25, 33, 47–50"
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 36,
+                "name": "C1"
+              }
+            ],
+            "action": "Accent",
+            "group": "note-on",
+            "sourcePage": 48,
+            "description": "Held switch affects subsequent detached notes."
+          },
+          {
+            "notes": [
+              {
+                "number": 37,
+                "name": "C#1"
+              }
+            ],
+            "action": "Fast crescendo",
+            "group": "note-on",
+            "sourcePage": 48,
+            "description": "Affects the next detached or legato note."
+          },
+          {
+            "notes": [
+              {
+                "number": 38,
+                "name": "D1"
+              }
+            ],
+            "action": "Upward pitch bend",
+            "group": "note-on",
+            "sourcePage": 48,
+            "description": "Held switch affects subsequent detached notes."
+          },
+          {
+            "notes": [
+              {
+                "number": 39,
+                "name": "D#1"
+              }
+            ],
+            "action": "Decrescendo",
+            "group": "on-the-fly",
+            "sourcePage": 48,
+            "description": "Affects the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 40,
+                "name": "E1"
+              }
+            ],
+            "action": "Pitch bend down",
+            "group": "on-the-fly",
+            "sourcePage": 48,
+            "description": "Brief downward bend on the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 41,
+                "name": "F1"
+              }
+            ],
+            "action": "Vibrato ending 1",
+            "group": "on-the-fly",
+            "sourcePage": 48,
+            "description": "Transient vibrato on the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 42,
+                "name": "F#1"
+              }
+            ],
+            "action": "Vibrato ending 2",
+            "group": "on-the-fly",
+            "sourcePage": 48,
+            "description": "Shorter vibrato-like pattern on the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 43,
+                "name": "G1"
+              }
+            ],
+            "action": "Downward pitch bend on release",
+            "group": "note-off",
+            "sourcePage": 49,
+            "description": "Brief downward pitch bend at the next note-off."
+          },
+          {
+            "notes": [
+              {
+                "number": 44,
+                "name": "G#1"
+              }
+            ],
+            "action": "Short release",
+            "group": "note-off",
+            "sourcePage": 49,
+            "description": "Sets release time to 64."
+          },
+          {
+            "notes": [
+              {
+                "number": 45,
+                "name": "A1"
+              }
+            ],
+            "action": "Vibrato ending on release",
+            "group": "note-off",
+            "sourcePage": 49,
+            "description": "Vibrato-like release at the next note-off."
+          },
+          {
+            "notes": [
+              {
+                "number": 46,
+                "name": "A#1"
+              }
+            ],
+            "action": "Wah-wah",
+            "group": "performance",
+            "sourcePage": 49,
+            "description": "CC11 controls plunger closure. Below velocity 64 is momentary; page 25 says 64 and above toggles, while page 49 says above 64. Activation and deactivation are deferred until the end of the current note or phrase."
+          },
+          {
+            "notes": [
+              {
+                "number": 47,
+                "name": "B1"
+              }
+            ],
+            "action": "Short fall",
+            "group": "performance",
+            "sourcePage": 49,
+            "description": "Starts immediately; velocity determines duration. Release the switch or play a new note to interrupt."
+          },
+          {
+            "notes": [
+              {
+                "number": 48,
+                "name": "C2"
+              }
+            ],
+            "action": "Automated split portamento",
+            "group": "performance",
+            "sourcePage": 49,
+            "description": "Overlapping notes produces a harmonic arpeggio transition. Also acts as modifier for second-level keyswitches."
+          },
+          {
+            "notes": [
+              {
+                "number": 49,
+                "name": "C#2"
+              }
+            ],
+            "action": "Legato to detached",
+            "group": "performance",
+            "sourcePage": 49,
+            "description": "Adds a slight separation to legato notes."
+          },
+          {
+            "notes": [
+              {
+                "number": 50,
+                "name": "D2"
+              }
+            ],
+            "action": "Semi-legato",
+            "group": "performance",
+            "sourcePage": 49,
+            "description": "Connected notes with steeper attack and more pronounced transition flutter."
+          },
+          {
+            "notes": [
+              {
+                "number": 48,
+                "name": "C2"
+              },
+              {
+                "number": 36,
+                "name": "C1"
+              }
+            ],
+            "action": "Chromatic split portamento",
+            "group": "second-level",
+            "sourcePage": 50,
+            "description": "Press C2 together with the other keyswitch."
+          },
+          {
+            "notes": [
+              {
+                "number": 48,
+                "name": "C2"
+              },
+              {
+                "number": 37,
+                "name": "C#1"
+              }
+            ],
+            "action": "Mixed split portamento (half and whole steps)",
+            "group": "second-level",
+            "sourcePage": 50,
+            "description": "Press C2 together with the other keyswitch."
+          },
+          {
+            "notes": [
+              {
+                "number": 48,
+                "name": "C2"
+              },
+              {
+                "number": 38,
+                "name": "D1"
+              }
+            ],
+            "action": "Gliss (half-valve portamento)",
+            "group": "second-level",
+            "sourcePage": 50,
+            "description": "Press C2 together with the other keyswitch."
+          },
+          {
+            "notes": [
+              {
+                "number": 48,
+                "name": "C2"
+              },
+              {
+                "number": 39,
+                "name": "D#1"
+              }
+            ],
+            "action": "Arabic scale split portamento",
+            "group": "second-level",
+            "sourcePage": 50,
+            "description": "Press C2 together with the other keyswitch."
+          },
+          {
+            "notes": [
+              {
+                "number": 48,
+                "name": "C2"
+              },
+              {
+                "number": 40,
+                "name": "E1"
+              }
+            ],
+            "action": "Pentatonic scale split portamento",
+            "group": "second-level",
+            "sourcePage": 50,
+            "description": "Press C2 together with the other keyswitch."
+          },
+          {
+            "notes": [
+              {
+                "number": 48,
+                "name": "C2"
+              },
+              {
+                "number": 41,
+                "name": "F1"
+              }
+            ],
+            "action": "Gliss 2 (mixed-mode half-valve portamento)",
+            "group": "second-level",
+            "sourcePage": 50,
+            "description": "Press C2 together with the other keyswitch."
+          },
+          {
+            "notes": [
+              {
+                "number": 48,
+                "name": "C2"
+              },
+              {
+                "number": 42,
+                "name": "F#1"
+              }
+            ],
+            "action": "Doit (upward gliss)",
+            "group": "second-level",
+            "sourcePage": 50,
+            "description": "Press C2 together with the other keyswitch."
+          },
+          {
+            "notes": [
+              {
+                "number": 48,
+                "name": "C2"
+              },
+              {
+                "number": 43,
+                "name": "G1"
+              }
+            ],
+            "action": "Half-valve doit",
+            "group": "second-level",
+            "sourcePage": 50,
+            "description": "Press C2 together with the other keyswitch."
+          },
+          {
+            "notes": [
+              {
+                "number": 48,
+                "name": "C2"
+              },
+              {
+                "number": 44,
+                "name": "G#1"
+              }
+            ],
+            "action": "Chromatic long fall",
+            "group": "second-level",
+            "sourcePage": 50,
+            "description": "Press C2 together with the other keyswitch."
+          },
+          {
+            "notes": [
+              {
+                "number": 48,
+                "name": "C2"
+              },
+              {
+                "number": 45,
+                "name": "A1"
+              }
+            ],
+            "action": "Mixed fall (half and whole steps)",
+            "group": "second-level",
+            "sourcePage": 50,
+            "description": "Press C2 together with the other keyswitch."
+          },
+          {
+            "notes": [
+              {
+                "number": 48,
+                "name": "C2"
+              },
+              {
+                "number": 46,
+                "name": "A#1"
+              }
+            ],
+            "action": "Half-valve fall",
+            "group": "second-level",
+            "sourcePage": 50,
+            "description": "Press C2 together with the other keyswitch."
+          }
+        ]
+      }
     ]
   },
   {
@@ -46053,4 +49129,3 @@
     ]
   }
 ]
-

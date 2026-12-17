@@ -1,0 +1,186 @@
+{
+  "vendorId": "aaron-venture",
+  "libraryId": "infinite-brass",
+  "instrumentId": "trumpet",
+  "productVersion": "1.6",
+  "completeness": "partial",
+  "scope": "Documented default controls for individual patches. Assignments are remappable; not a claim about a user's saved configuration. Source page numbers refer to the PDF file specified in each note, otherwise the user manual.",
+  "source": {
+    "title": "Aaron Venture Infinite Brass User Manual and v1.6 Patch Notes",
+    "location": "Documentation/Aaron Venture Infinite Brass - User Manual.pdf; Documentation/Infinite Brass - Patch Notes.pdf",
+    "access": "Installed product documentation",
+    "pages": "PDF pages 3, 5–8 of user manual; pages 1–5 of patch notes"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics",
+      "sourcePage": 3,
+      "notes": "Controls dynamic layers; the principal expression control."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 11
+      },
+      "parameter": "Volume",
+      "sourcePage": 3,
+      "notes": "Pre-convolution volume, distinct from dynamics."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 16
+      },
+      "parameter": "Flutter",
+      "sourcePage": 3
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 17
+      },
+      "parameter": "Growl",
+      "sourcePage": 3
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 20
+      },
+      "parameter": "Vibrato rate",
+      "sourcePage": 3
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 21
+      },
+      "parameter": "Vibrato depth",
+      "sourcePage": 3
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 22
+      },
+      "parameter": "Close mic level",
+      "sourcePage": 3,
+      "notes": "French horns also offer interchangeable instrument microphones (v1.6 patch notes, PDF page 1)."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 23
+      },
+      "parameter": "Main mic level",
+      "sourcePage": 3
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 24
+      },
+      "parameter": "Ambient mic level",
+      "sourcePage": 3
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 25
+      },
+      "parameter": "Mixed mic preset",
+      "sourcePage": 3,
+      "notes": "Selects one of five mixed-mic presets; v1.5 patch notes (PDF page 2) correct the horn default to CC25."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 26
+      },
+      "parameter": "Mutes",
+      "sourcePage": 3,
+      "notes": "Mute selection takes effect at the next non-legato note; available mutes depend on instrument family (manual PDF page 8)."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 27
+      },
+      "parameter": "Dynamic range",
+      "sourcePage": 3
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 28
+      },
+      "parameter": "Attack range",
+      "sourcePage": 3
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 29
+      },
+      "parameter": "Attack time",
+      "sourcePage": 3,
+      "notes": "Controls velocity-induced attack duration; the highest setting selects velocity mode (manual PDF page 6)."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 30
+      },
+      "parameter": "Space slider",
+      "sourcePage": 3,
+      "notes": "Switches acoustic spaces; the manual cautions that reloading impulse responses can interrupt playback (PDF page 7)."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 33
+      },
+      "parameter": "Pitch accuracy",
+      "sourcePage": 3,
+      "notes": "Renamed from Attack Accuracy in v1.6 and also affects sustained pitch drift (patch notes PDF page 1)."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 63
+      },
+      "parameter": "Mixed mic switch",
+      "sourcePage": 3
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 64
+      },
+      "parameter": "Legato bypass",
+      "sourcePage": 3,
+      "notes": "Bypasses smart legato and attack scripts for chord sketching (manual PDF page 5)."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 65
+      },
+      "parameter": "Humanize switch",
+      "sourcePage": 3,
+      "notes": "Humanizes timing and velocity; disabled by default in v1.6 (patch notes PDF page 1)."
+    },
+    {
+      "input": {
+        "type": "pitchBend"
+      },
+      "parameter": "Pitch bend",
+      "sourcePage": 1,
+      "notes": "v1.6 patch notes PDF page 1: pitch-bend range can be set. Default range was not confirmed."
+    }
+  ]
+}

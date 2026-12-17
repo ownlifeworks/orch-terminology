@@ -14,6 +14,18 @@
   {
     "vendorId": "aaron-venture",
     "libraryId": "infinite-brass",
+    "instrumentId": "bass-trombone",
+    "articulations": [{ "articulationId": "performance", "variantIds": [] }]
+  },
+  {
+    "vendorId": "aaron-venture",
+    "libraryId": "infinite-brass",
+    "instrumentId": "contrabass-trombone",
+    "articulations": [{ "articulationId": "performance", "variantIds": [] }]
+  },
+  {
+    "vendorId": "aaron-venture",
+    "libraryId": "infinite-brass",
     "instrumentId": "contrabass-tuba",
     "articulations": [{ "articulationId": "performance", "variantIds": [] }]
   },

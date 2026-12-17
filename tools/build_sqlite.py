@@ -51,6 +51,7 @@ class BuildReport:
     catalog_entries: int
     catalog_articulations: int
     catalog_variants: int
+    catalog_midi_maps: int
 
 
 def load_json(path: Path) -> Any:
@@ -128,6 +129,8 @@ def normalize_catalog(catalog: list[dict[str, Any]]) -> list[dict[str, Any]]:
                 "libraryId": entry["libraryId"],
                 "instrumentId": entry["instrumentId"],
                 "articulations": sorted(art_rows, key=lambda item: item["articulationId"]),
+                "controllerMaps": entry.get("controllerMaps", []),
+                "keyswitchMaps": entry.get("keyswitchMaps", []),
             }
         )
     return sorted(normalized, key=lambda item: (item["vendorId"], item["libraryId"], item["instrumentId"]))
@@ -380,6 +383,15 @@ def build_database(data_dir: Path, output_path: Path) -> BuildReport:
                 FOREIGN KEY (variant_id) REFERENCES variants(id)
             );
 
+            CREATE TABLE catalog_midi_maps (
+                catalog_entry_id INTEGER NOT NULL,
+                map_type TEXT NOT NULL CHECK (map_type IN ('controller', 'keyswitch')),
+                product_version TEXT NOT NULL,
+                map_json TEXT NOT NULL,
+                PRIMARY KEY (catalog_entry_id, map_type, product_version),
+                FOREIGN KEY (catalog_entry_id) REFERENCES catalog_entries(id)
+            );
+
             CREATE INDEX idx_libraries_vendor ON libraries(vendor_id);
             CREATE INDEX idx_catalog_vendor ON catalog_entries(vendor_id);
             CREATE INDEX idx_catalog_library ON catalog_entries(library_id);
@@ -517,6 +529,17 @@ def build_database(data_dir: Path, output_path: Path) -> BuildReport:
                 (entry["vendorId"], entry["libraryId"], entry["instrumentId"]),
             )
             catalog_entry_id = cursor.lastrowid
+            for field, map_type in (("controllerMaps", "controller"), ("keyswitchMaps", "keyswitch")):
+                maps = entry[field]
+                if not isinstance(maps, list):
+                    raise ValueError(f"catalog entry {field} must be an array")
+                for midi_map in maps:
+                    if not isinstance(midi_map, dict) or not isinstance(midi_map.get("productVersion"), str) or not midi_map["productVersion"]:
+                        raise ValueError(f"catalog entry {field} requires a productVersion")
+                    connection.execute(
+                        "INSERT INTO catalog_midi_maps (catalog_entry_id, map_type, product_version, map_json) VALUES (?, ?, ?, ?)",
+                        (catalog_entry_id, map_type, midi_map["productVersion"], json.dumps(midi_map, ensure_ascii=False, sort_keys=True)),
+                    )
             for articulation in entry["articulations"]:
                 cursor = connection.execute(
                     "INSERT INTO catalog_articulations (catalog_entry_id, articulation_id) VALUES (?, ?)",
@@ -562,6 +585,7 @@ def build_database(data_dir: Path, output_path: Path) -> BuildReport:
             catalog_entries=connection.execute("SELECT COUNT(*) FROM catalog_entries").fetchone()[0],
             catalog_articulations=connection.execute("SELECT COUNT(*) FROM catalog_articulations").fetchone()[0],
             catalog_variants=connection.execute("SELECT COUNT(*) FROM catalog_variants").fetchone()[0],
+            catalog_midi_maps=connection.execute("SELECT COUNT(*) FROM catalog_midi_maps").fetchone()[0],
         )
     finally:
         connection.close()
@@ -603,6 +627,7 @@ def main(argv: list[str]) -> int:
     print(f"Catalog entries: {report.catalog_entries}")
     print(f"Catalog articulations: {report.catalog_articulations}")
     print(f"Catalog variants: {report.catalog_variants}")
+    print(f"Catalog MIDI maps: {report.catalog_midi_maps}")
     print("Foreign key check: OK")
     print("Integrity check: OK")
     print(f"Output: {args.output}")

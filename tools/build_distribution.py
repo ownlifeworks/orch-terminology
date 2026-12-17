@@ -266,6 +266,7 @@ def main(argv: list[str]) -> int:
     print(f"Catalog entries: {report.catalog_entries}")
     print(f"Catalog articulations: {report.catalog_articulations}")
     print(f"Catalog variants: {report.catalog_variants}")
+    print(f"Catalog MIDI maps: {report.catalog_midi_maps}")
 
     if args.skip_sync:
         print("Consumer sync: skipped")

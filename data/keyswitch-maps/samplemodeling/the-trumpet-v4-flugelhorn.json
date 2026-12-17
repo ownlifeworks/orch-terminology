@@ -1,0 +1,378 @@
+{
+  "vendorId": "samplemodeling",
+  "libraryId": "the-trumpet",
+  "instrumentId": "flugelhorn",
+  "productVersion": "4.0",
+  "completeness": "partial",
+  "scope": "Trumpet performance keyswitch assignments described on pages 47–50 of the manual; default mapping before transposition.",
+  "noteNaming": "Yamaha convention: middle C is C3, MIDI note 60 (manual page 8).",
+  "generalNotes": [
+    "The intensity of modulating keyswitches depends on their note-on velocity.",
+    "The duration of note-on and on-the-fly effects can be adjusted with CC26 while holding the keyswitch; release effects use CC27 (page 49).",
+    "The instrument transpose control also shifts keyswitches (page 33)."
+  ],
+  "source": {
+    "title": "Samplemodeling Brass Bundle v4 User Manual",
+    "location": "Documentation/User Mannual/User Manual (SM Brass Bundle v.4).pdf",
+    "access": "Installed product documentation",
+    "pages": "8, 25, 33, 47–50"
+  },
+  "mappings": [
+    {
+      "notes": [
+        {
+          "number": 36,
+          "name": "C1"
+        }
+      ],
+      "action": "Accent",
+      "group": "note-on",
+      "sourcePage": 48,
+      "description": "Held switch affects subsequent detached notes."
+    },
+    {
+      "notes": [
+        {
+          "number": 37,
+          "name": "C#1"
+        }
+      ],
+      "action": "Fast crescendo",
+      "group": "note-on",
+      "sourcePage": 48,
+      "description": "Affects the next detached or legato note."
+    },
+    {
+      "notes": [
+        {
+          "number": 38,
+          "name": "D1"
+        }
+      ],
+      "action": "Upward pitch bend",
+      "group": "note-on",
+      "sourcePage": 48,
+      "description": "Held switch affects subsequent detached notes."
+    },
+    {
+      "notes": [
+        {
+          "number": 39,
+          "name": "D#1"
+        }
+      ],
+      "action": "Decrescendo",
+      "group": "on-the-fly",
+      "sourcePage": 48,
+      "description": "Affects the current note."
+    },
+    {
+      "notes": [
+        {
+          "number": 40,
+          "name": "E1"
+        }
+      ],
+      "action": "Pitch bend down",
+      "group": "on-the-fly",
+      "sourcePage": 48,
+      "description": "Brief downward bend on the current note."
+    },
+    {
+      "notes": [
+        {
+          "number": 41,
+          "name": "F1"
+        }
+      ],
+      "action": "Vibrato ending 1",
+      "group": "on-the-fly",
+      "sourcePage": 48,
+      "description": "Transient vibrato on the current note."
+    },
+    {
+      "notes": [
+        {
+          "number": 42,
+          "name": "F#1"
+        }
+      ],
+      "action": "Vibrato ending 2",
+      "group": "on-the-fly",
+      "sourcePage": 48,
+      "description": "Shorter vibrato-like pattern on the current note."
+    },
+    {
+      "notes": [
+        {
+          "number": 43,
+          "name": "G1"
+        }
+      ],
+      "action": "Downward pitch bend on release",
+      "group": "note-off",
+      "sourcePage": 49,
+      "description": "Brief downward pitch bend at the next note-off."
+    },
+    {
+      "notes": [
+        {
+          "number": 44,
+          "name": "G#1"
+        }
+      ],
+      "action": "Short release",
+      "group": "note-off",
+      "sourcePage": 49,
+      "description": "Sets release time to 64."
+    },
+    {
+      "notes": [
+        {
+          "number": 45,
+          "name": "A1"
+        }
+      ],
+      "action": "Vibrato ending on release",
+      "group": "note-off",
+      "sourcePage": 49,
+      "description": "Vibrato-like release at the next note-off."
+    },
+    {
+      "notes": [
+        {
+          "number": 46,
+          "name": "A#1"
+        }
+      ],
+      "action": "Wah-wah",
+      "group": "performance",
+      "sourcePage": 49,
+      "description": "CC11 controls plunger closure. Below velocity 64 is momentary; page 25 says 64 and above toggles, while page 49 says above 64. Activation and deactivation are deferred until the end of the current note or phrase."
+    },
+    {
+      "notes": [
+        {
+          "number": 47,
+          "name": "B1"
+        }
+      ],
+      "action": "Short fall",
+      "group": "performance",
+      "sourcePage": 49,
+      "description": "Starts immediately; velocity determines duration. Release the switch or play a new note to interrupt."
+    },
+    {
+      "notes": [
+        {
+          "number": 48,
+          "name": "C2"
+        }
+      ],
+      "action": "Automated split portamento",
+      "group": "performance",
+      "sourcePage": 49,
+      "description": "Overlapping notes produces a harmonic arpeggio transition. Also acts as modifier for second-level keyswitches."
+    },
+    {
+      "notes": [
+        {
+          "number": 49,
+          "name": "C#2"
+        }
+      ],
+      "action": "Legato to detached",
+      "group": "performance",
+      "sourcePage": 49,
+      "description": "Adds a slight separation to legato notes."
+    },
+    {
+      "notes": [
+        {
+          "number": 50,
+          "name": "D2"
+        }
+      ],
+      "action": "Semi-legato",
+      "group": "performance",
+      "sourcePage": 49,
+      "description": "Connected notes with steeper attack and more pronounced transition flutter."
+    },
+    {
+      "notes": [
+        {
+          "number": 48,
+          "name": "C2"
+        },
+        {
+          "number": 36,
+          "name": "C1"
+        }
+      ],
+      "action": "Chromatic split portamento",
+      "group": "second-level",
+      "sourcePage": 50,
+      "description": "Press C2 together with the other keyswitch."
+    },
+    {
+      "notes": [
+        {
+          "number": 48,
+          "name": "C2"
+        },
+        {
+          "number": 37,
+          "name": "C#1"
+        }
+      ],
+      "action": "Mixed split portamento (half and whole steps)",
+      "group": "second-level",
+      "sourcePage": 50,
+      "description": "Press C2 together with the other keyswitch."
+    },
+    {
+      "notes": [
+        {
+          "number": 48,
+          "name": "C2"
+        },
+        {
+          "number": 38,
+          "name": "D1"
+        }
+      ],
+      "action": "Gliss (half-valve portamento)",
+      "group": "second-level",
+      "sourcePage": 50,
+      "description": "Press C2 together with the other keyswitch."
+    },
+    {
+      "notes": [
+        {
+          "number": 48,
+          "name": "C2"
+        },
+        {
+          "number": 39,
+          "name": "D#1"
+        }
+      ],
+      "action": "Arabic scale split portamento",
+      "group": "second-level",
+      "sourcePage": 50,
+      "description": "Press C2 together with the other keyswitch."
+    },
+    {
+      "notes": [
+        {
+          "number": 48,
+          "name": "C2"
+        },
+        {
+          "number": 40,
+          "name": "E1"
+        }
+      ],
+      "action": "Pentatonic scale split portamento",
+      "group": "second-level",
+      "sourcePage": 50,
+      "description": "Press C2 together with the other keyswitch."
+    },
+    {
+      "notes": [
+        {
+          "number": 48,
+          "name": "C2"
+        },
+        {
+          "number": 41,
+          "name": "F1"
+        }
+      ],
+      "action": "Gliss 2 (mixed-mode half-valve portamento)",
+      "group": "second-level",
+      "sourcePage": 50,
+      "description": "Press C2 together with the other keyswitch."
+    },
+    {
+      "notes": [
+        {
+          "number": 48,
+          "name": "C2"
+        },
+        {
+          "number": 42,
+          "name": "F#1"
+        }
+      ],
+      "action": "Doit (upward gliss)",
+      "group": "second-level",
+      "sourcePage": 50,
+      "description": "Press C2 together with the other keyswitch."
+    },
+    {
+      "notes": [
+        {
+          "number": 48,
+          "name": "C2"
+        },
+        {
+          "number": 43,
+          "name": "G1"
+        }
+      ],
+      "action": "Half-valve doit",
+      "group": "second-level",
+      "sourcePage": 50,
+      "description": "Press C2 together with the other keyswitch."
+    },
+    {
+      "notes": [
+        {
+          "number": 48,
+          "name": "C2"
+        },
+        {
+          "number": 44,
+          "name": "G#1"
+        }
+      ],
+      "action": "Chromatic long fall",
+      "group": "second-level",
+      "sourcePage": 50,
+      "description": "Press C2 together with the other keyswitch."
+    },
+    {
+      "notes": [
+        {
+          "number": 48,
+          "name": "C2"
+        },
+        {
+          "number": 45,
+          "name": "A1"
+        }
+      ],
+      "action": "Mixed fall (half and whole steps)",
+      "group": "second-level",
+      "sourcePage": 50,
+      "description": "Press C2 together with the other keyswitch."
+    },
+    {
+      "notes": [
+        {
+          "number": 48,
+          "name": "C2"
+        },
+        {
+          "number": 46,
+          "name": "A#1"
+        }
+      ],
+      "action": "Half-valve fall",
+      "group": "second-level",
+      "sourcePage": 50,
+      "description": "Press C2 together with the other keyswitch."
+    }
+  ]
+}

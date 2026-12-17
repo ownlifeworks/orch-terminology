@@ -1,0 +1,7 @@
+# Infinite Brass 1.6 MIDI research
+
+Sources: installed `Documentation/Aaron Venture Infinite Brass - User Manual.pdf` (PDF pages 3–8) and `Documentation/Infinite Brass - Patch Notes.pdf` (PDF pages 1–3); [publisher guide](https://aaronventure.squarespace.com/infinite-brass/guide) and [changelog](https://aaronventure.squarespace.com/infinite-brass/changelog). Page references in the maps are PDF page numbers, not printed manual page numbers.
+
+The 29 numbered patches correspond to 11 instrument identities in the catalog; numbered performers share a map per identity because the documentation describes a library-wide controller list. The mappings are marked partial: they describe documented defaults, not user remappings or every Kontakt automation option. CC31 appears only on tenor, bass and contrabass trombones: the 1.4 patch notes say the glide control was deprecated elsewhere. The former CC32 character control was deprecated in 1.4. The v1.5 notes correct horn mixed-mic control to CC25; v1.6 renames CC33 to Pitch Accuracy and makes pitch-bend range configurable.
+
+The manual describes C8, the rightmost key of an 88-key keyboard (MIDI note 108), as a soft re-tongue trigger while playing a note. This is recorded as a partial keyswitch map despite the product's key-switch-free articulation workflow. Neither the C8 trigger nor each CC was independently tested in Kontakt, and the documentation does not establish that there are no other note triggers.

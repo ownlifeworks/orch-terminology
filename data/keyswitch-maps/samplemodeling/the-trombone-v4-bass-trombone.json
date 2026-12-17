@@ -1,0 +1,342 @@
+{
+  "vendorId": "samplemodeling",
+  "libraryId": "the-trombone",
+  "instrumentId": "bass-trombone",
+  "productVersion": "4.0",
+  "completeness": "partial",
+  "scope": "Documented family keyswitch assignments; default mapping before transposition. Specific patches have not been independently tested.",
+  "noteNaming": "Yamaha convention: middle C is C3, MIDI note 60 (manual page 8).",
+  "generalNotes": [
+    "Modulating keyswitch intensity depends on note-on velocity.",
+    "CC26 and CC27 can adjust the duration of held note-on and release keyswitches.",
+    "The instrument transpose control also shifts keyswitches (page 33).",
+    "The manual presents the C0 trombone family layout but also gives a low bass trombone range that overlaps it; patch-specific behavior needs verification."
+  ],
+  "source": {
+    "title": "Samplemodeling Brass Bundle v4 User Manual",
+    "location": "Documentation/User Mannual/User Manual (SM Brass Bundle v.4).pdf",
+    "access": "Installed product documentation",
+    "pages": "8, 20–33, 51–56"
+  },
+  "mappings": [
+    {
+      "notes": [
+        {
+          "number": 24,
+          "name": "C0"
+        }
+      ],
+      "action": "Accent",
+      "group": "note-on",
+      "sourcePage": 52
+    },
+    {
+      "notes": [
+        {
+          "number": 25,
+          "name": "C#0"
+        }
+      ],
+      "action": "Fast crescendo",
+      "group": "note-on",
+      "sourcePage": 52
+    },
+    {
+      "notes": [
+        {
+          "number": 26,
+          "name": "D0"
+        }
+      ],
+      "action": "Upward pitch bend",
+      "group": "note-on",
+      "sourcePage": 52
+    },
+    {
+      "notes": [
+        {
+          "number": 27,
+          "name": "D#0"
+        }
+      ],
+      "action": "Transient vibrato",
+      "group": "on-the-fly",
+      "sourcePage": 52
+    },
+    {
+      "notes": [
+        {
+          "number": 28,
+          "name": "E0"
+        }
+      ],
+      "action": "Fading vibrato",
+      "group": "on-the-fly",
+      "sourcePage": 52
+    },
+    {
+      "notes": [
+        {
+          "number": 29,
+          "name": "F0"
+        }
+      ],
+      "action": "Vibrato-like ending 1",
+      "group": "on-the-fly",
+      "sourcePage": 52
+    },
+    {
+      "notes": [
+        {
+          "number": 30,
+          "name": "F#0"
+        }
+      ],
+      "action": "Vibrato-like ending 2",
+      "group": "on-the-fly",
+      "sourcePage": 52
+    },
+    {
+      "notes": [
+        {
+          "number": 31,
+          "name": "G0"
+        }
+      ],
+      "action": "Release pattern 1",
+      "group": "note-off",
+      "sourcePage": 52
+    },
+    {
+      "notes": [
+        {
+          "number": 32,
+          "name": "G#0"
+        }
+      ],
+      "action": "Release pattern 2",
+      "group": "note-off",
+      "sourcePage": 52
+    },
+    {
+      "notes": [
+        {
+          "number": 33,
+          "name": "A0"
+        }
+      ],
+      "action": "Release pattern 3",
+      "group": "note-off",
+      "sourcePage": 52
+    },
+    {
+      "notes": [
+        {
+          "number": 34,
+          "name": "A#0"
+        }
+      ],
+      "action": "Wah-wah",
+      "group": "performance",
+      "sourcePage": 53
+    },
+    {
+      "notes": [
+        {
+          "number": 35,
+          "name": "B0"
+        }
+      ],
+      "action": "Short fall",
+      "group": "performance",
+      "sourcePage": 53
+    },
+    {
+      "notes": [
+        {
+          "number": 36,
+          "name": "C1"
+        }
+      ],
+      "action": "Automated split portamento",
+      "group": "performance",
+      "sourcePage": 53
+    },
+    {
+      "notes": [
+        {
+          "number": 36,
+          "name": "C1"
+        },
+        {
+          "number": 24,
+          "name": "C0"
+        }
+      ],
+      "action": "Chromatic split portamento",
+      "group": "second-level",
+      "sourcePage": 53,
+      "description": "Press the two keyswitches together."
+    },
+    {
+      "notes": [
+        {
+          "number": 36,
+          "name": "C1"
+        },
+        {
+          "number": 25,
+          "name": "C#0"
+        }
+      ],
+      "action": "Semi-chromatic split portamento",
+      "group": "second-level",
+      "sourcePage": 53,
+      "description": "Press the two keyswitches together."
+    },
+    {
+      "notes": [
+        {
+          "number": 36,
+          "name": "C1"
+        },
+        {
+          "number": 26,
+          "name": "D0"
+        }
+      ],
+      "action": "Half-valve split portamento",
+      "group": "second-level",
+      "sourcePage": 53,
+      "description": "Press the two keyswitches together."
+    },
+    {
+      "notes": [
+        {
+          "number": 36,
+          "name": "C1"
+        },
+        {
+          "number": 27,
+          "name": "D#0"
+        }
+      ],
+      "action": "Arabic scale split portamento",
+      "group": "second-level",
+      "sourcePage": 53,
+      "description": "Press the two keyswitches together."
+    },
+    {
+      "notes": [
+        {
+          "number": 36,
+          "name": "C1"
+        },
+        {
+          "number": 28,
+          "name": "E0"
+        }
+      ],
+      "action": "Pentatonic split portamento",
+      "group": "second-level",
+      "sourcePage": 53,
+      "description": "Press the two keyswitches together."
+    },
+    {
+      "notes": [
+        {
+          "number": 36,
+          "name": "C1"
+        },
+        {
+          "number": 29,
+          "name": "F0"
+        }
+      ],
+      "action": "Mixed half-valve split portamento",
+      "group": "second-level",
+      "sourcePage": 53,
+      "description": "Press the two keyswitches together."
+    },
+    {
+      "notes": [
+        {
+          "number": 36,
+          "name": "C1"
+        },
+        {
+          "number": 30,
+          "name": "F#0"
+        }
+      ],
+      "action": "Doit",
+      "group": "second-level",
+      "sourcePage": 53,
+      "description": "Press the two keyswitches together."
+    },
+    {
+      "notes": [
+        {
+          "number": 36,
+          "name": "C1"
+        },
+        {
+          "number": 31,
+          "name": "G0"
+        }
+      ],
+      "action": "Half-valve doit",
+      "group": "second-level",
+      "sourcePage": 53,
+      "description": "Press the two keyswitches together."
+    },
+    {
+      "notes": [
+        {
+          "number": 36,
+          "name": "C1"
+        },
+        {
+          "number": 32,
+          "name": "G#0"
+        }
+      ],
+      "action": "Chromatic long fall",
+      "group": "second-level",
+      "sourcePage": 53,
+      "description": "Press the two keyswitches together."
+    },
+    {
+      "notes": [
+        {
+          "number": 36,
+          "name": "C1"
+        },
+        {
+          "number": 33,
+          "name": "A0"
+        }
+      ],
+      "action": "Chromatic fall",
+      "group": "second-level",
+      "sourcePage": 53,
+      "description": "Press the two keyswitches together."
+    },
+    {
+      "notes": [
+        {
+          "number": 36,
+          "name": "C1"
+        },
+        {
+          "number": 34,
+          "name": "A#0"
+        }
+      ],
+      "action": "Half-valve fall",
+      "group": "second-level",
+      "sourcePage": 53,
+      "description": "Press the two keyswitches together."
+    }
+  ]
+}
