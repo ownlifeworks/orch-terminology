@@ -1,0 +1,276 @@
+{
+  "vendorId": "samplemodeling",
+  "libraryId": "solo-chamber-ensemble-strings",
+  "instrumentId": "violin",
+  "productVersion": "2.0.4",
+  "completeness": "partial",
+  "scope": "Documented controller assignments; CCs can be remapped. CC2 and CC64 references are to the user manual, others to the controller list.",
+  "source": {
+    "title": "Samplemodeling Solo, Chamber & Ensemble Strings Controller (CC) list and User Manual v2.0.4",
+    "location": "Documentation/Controller (CC) list.pdf; Documentation/USER MANUAL Solo, Chamber and Ensemble Strings v. 2.0.4.pdf",
+    "access": "Installed product documentation",
+    "pages": "Controller list 1–3; manual 41–43"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Vibrato intensity",
+      "sourcePage": 1
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 5
+      },
+      "parameter": "Portamento time",
+      "sourcePage": 1,
+      "notes": "By default portamento time is controlled by overlapped note velocity; CC5 can be enabled or blended."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 7
+      },
+      "parameter": "Volume",
+      "sourcePage": 1
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 10
+      },
+      "parameter": "Pan",
+      "sourcePage": 1
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 11
+      },
+      "parameter": "Expression and dynamics",
+      "sourcePage": 1,
+      "notes": "Expression is required; wind or breath controller mode may map dynamics to CC2."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 14
+      },
+      "parameter": "Distance",
+      "sourcePage": 1
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 19
+      },
+      "parameter": "Vibrato and tremolo rate",
+      "sourcePage": 1
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 21
+      },
+      "parameter": "Bow noise",
+      "sourcePage": 2
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 22
+      },
+      "parameter": "Overtones",
+      "sourcePage": 2
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 23
+      },
+      "parameter": "Vibrato delay",
+      "sourcePage": 2,
+      "notes": "Fast changes to CC1 override vibrato delay."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 24
+      },
+      "parameter": "Dynamics to pitch",
+      "sourcePage": 2
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 25
+      },
+      "parameter": "Velocity to initial dynamics",
+      "sourcePage": 2,
+      "notes": "Blends note-on velocity with CC11 to shape initial dynamics."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 26
+      },
+      "parameter": "Attack duration",
+      "sourcePage": 2
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 27
+      },
+      "parameter": "Release type and duration",
+      "sourcePage": 2,
+      "notes": "Values above 64 select off-string release; values below 64 select on-string release."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 28
+      },
+      "parameter": "Attack detuning",
+      "sourcePage": 2
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 29
+      },
+      "parameter": "Early reflections",
+      "sourcePage": 2
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 31
+      },
+      "parameter": "Early reflections pre-delay",
+      "sourcePage": 3
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 33
+      },
+      "parameter": "Dynamics modulation",
+      "sourcePage": 3
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 34
+      },
+      "parameter": "Reverb level",
+      "sourcePage": 3
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 35
+      },
+      "parameter": "Reverb duration",
+      "sourcePage": 3
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 36
+      },
+      "parameter": "Reverb pre-delay",
+      "sourcePage": 3
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 38
+      },
+      "parameter": "Attack type and intensity",
+      "sourcePage": 3,
+      "notes": "Values 54–74 select original sustain; 0–53 introduce marcato and 75–127 spiccato when velocity exceeds 40."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 90
+      },
+      "parameter": "Harmonic frequency shift",
+      "sourcePage": 3,
+      "notes": "Neutral at 64; shifts harmonic settings in frequency."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 91
+      },
+      "parameter": "First active harmonic group gain",
+      "sourcePage": 3,
+      "notes": "Requires an active harmonic group; neutral at 64."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 92
+      },
+      "parameter": "Second active harmonic group gain",
+      "sourcePage": 3,
+      "notes": "Requires a second active harmonic group; neutral at 64."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 93
+      },
+      "parameter": "Third active harmonic group gain",
+      "sourcePage": 3,
+      "notes": "Requires a third active harmonic group; neutral at 64."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 98
+      },
+      "parameter": "Reverb impulse response",
+      "sourcePage": 3
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 100
+      },
+      "parameter": "Instrument body impulse response",
+      "sourcePage": 3
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 2
+      },
+      "parameter": "Expression and dynamics",
+      "sourcePage": 41,
+      "notes": "The version 2.0.4 manual page 41 identifies CC2 as an expression input; mode-dependent routing should be verified."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 64
+      },
+      "parameter": "Bow change / detaché",
+      "sourcePage": 43,
+      "notes": "Version 2.0.4 manual page 43 describes sustain-pedal activation; Kontakt sustain controller must be set to CC only."
+    },
+    {
+      "input": {
+        "type": "pitchBend"
+      },
+      "parameter": "Pitch bend",
+      "sourcePage": 1,
+      "notes": "Default ±1 semitone; adjustable in pitch bend remapping."
+    }
+  ]
+}

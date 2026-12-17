@@ -50,6 +50,25 @@ class CatalogTests(unittest.TestCase):
             _attach_maps(Path(tmp), {}, errors)
             self.assertTrue(any("no matching catalog entry" in error for error in errors))
 
+    def test_samplemodeling_brass_and_strings_map_coverage(self):
+        catalog, report = build_catalog_document(self.data_dir)
+        self.assertFalse(report.validation_errors)
+        libraries = {"the-trumpet", "the-trombone", "french-horn-tuba", "solo-chamber-ensemble-strings"}
+        entries = [e for e in catalog if e["vendorId"] == "samplemodeling" and e["libraryId"] in libraries]
+        self.assertEqual(len(entries), 22)
+        for entry in entries:
+            self.assertIn("controllerMaps", entry)
+            self.assertIn("keyswitchMaps", entry)
+            if entry["libraryId"] == "french-horn-tuba":
+                cc_numbers = {m["input"].get("number") for m in entry["controllerMaps"][0]["mappings"]}
+                self.assertNotIn(25, cc_numbers)
+                self.assertEqual(30 in cc_numbers, entry["instrumentId"] in {"horn", "wagner-tuba"})
+        for entry in entries:
+            if entry["libraryId"] == "solo-chamber-ensemble-strings":
+                notes = entry["keyswitchMaps"][0]["mappings"]
+                solo = next(m for m in notes if m["action"] == "Solo mode / reset")
+                self.assertEqual(solo["notes"][0]["number"], 24 if entry["instrumentId"] in {"cello", "celli", "doublebass", "basses"} else 36)
+
     def test_build_catalog_from_split_sources(self):
         with tempfile.TemporaryDirectory() as tmp:
             tmp_path = Path(tmp)

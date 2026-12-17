@@ -1,0 +1,155 @@
+{
+  "vendorId": "samplemodeling",
+  "libraryId": "solo-chamber-ensemble-strings",
+  "instrumentId": "celli",
+  "productVersion": "2.0.4",
+  "completeness": "partial",
+  "scope": "Documented performance switches; excludes individual microtuning preset combinations. Keyswitch octave follows manual page 45.",
+  "noteNaming": "Yamaha convention: C3 is MIDI 60 (manual page 42).",
+  "generalNotes": [
+    "Most switches support momentary and latch modes based on velocity. The manual page 45 has a conflicting threshold notation, so the boundary is unverified.",
+    "Three or more keyswitches trigger panic reset; simultaneous articulation switches C through G are otherwise not intended.",
+    "For cello, the manual gives conflicting ranges on pages 42 and 45; page 45 is used here and should be verified in the patch."
+  ],
+  "source": {
+    "title": "Samplemodeling Solo, Chamber & Ensemble Strings User Manual v2.0.4",
+    "location": "Documentation/USER MANUAL Solo, Chamber and Ensemble Strings v. 2.0.4.pdf",
+    "access": "Installed product documentation",
+    "pages": "31–32, 42–46"
+  },
+  "mappings": [
+    {
+      "notes": [
+        {
+          "number": 23,
+          "name": "B-1"
+        }
+      ],
+      "action": "Microtuning modifier",
+      "group": "performance",
+      "sourcePage": 46,
+      "description": "Hold lower B and select C through upper B to recall a microtuning preset; see manual pages 31–32."
+    },
+    {
+      "notes": [
+        {
+          "number": 24,
+          "name": "C0"
+        }
+      ],
+      "action": "Solo mode / reset",
+      "group": "performance",
+      "sourcePage": 46
+    },
+    {
+      "notes": [
+        {
+          "number": 25,
+          "name": "C#0"
+        }
+      ],
+      "action": "Poly / arpeggio mode",
+      "group": "performance",
+      "sourcePage": 46
+    },
+    {
+      "notes": [
+        {
+          "number": 26,
+          "name": "D0"
+        }
+      ],
+      "action": "Bow change / detaché",
+      "group": "performance",
+      "sourcePage": 46
+    },
+    {
+      "notes": [
+        {
+          "number": 27,
+          "name": "D#0"
+        }
+      ],
+      "action": "Legato crescendo",
+      "group": "performance",
+      "sourcePage": 46
+    },
+    {
+      "notes": [
+        {
+          "number": 28,
+          "name": "E0"
+        }
+      ],
+      "action": "Tremolo",
+      "group": "performance",
+      "sourcePage": 46
+    },
+    {
+      "notes": [
+        {
+          "number": 29,
+          "name": "F0"
+        }
+      ],
+      "action": "Pizzicato",
+      "group": "performance",
+      "sourcePage": 46
+    },
+    {
+      "notes": [
+        {
+          "number": 30,
+          "name": "F#0"
+        }
+      ],
+      "action": "Col legno",
+      "group": "performance",
+      "sourcePage": 46
+    },
+    {
+      "notes": [
+        {
+          "number": 31,
+          "name": "G0"
+        }
+      ],
+      "action": "Harmonics",
+      "group": "performance",
+      "sourcePage": 46
+    },
+    {
+      "notes": [
+        {
+          "number": 32,
+          "name": "G#0"
+        }
+      ],
+      "action": "Allow open strings",
+      "group": "performance",
+      "sourcePage": 46
+    },
+    {
+      "notes": [
+        {
+          "number": 33,
+          "name": "A0"
+        }
+      ],
+      "action": "Low positions",
+      "group": "performance",
+      "sourcePage": 46
+    },
+    {
+      "notes": [
+        {
+          "number": 34,
+          "name": "A#0"
+        }
+      ],
+      "action": "Higher positions",
+      "group": "performance",
+      "sourcePage": 46
+    }
+  ]
+}
