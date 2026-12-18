@@ -15655,7 +15655,9 @@
       },
       {
         "articulationId": "runs",
-        "variantIds": []
+        "variantIds": [
+          "legato"
+        ]
       },
       {
         "articulationId": "staccato",
@@ -16281,6 +16283,10 @@
         "variantIds": []
       },
       {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
         "articulationId": "staccato",
         "variantIds": [
           "short"
@@ -16321,6 +16327,10 @@
         "variantIds": [
           "short"
         ]
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
       },
       {
         "articulationId": "staccato",
@@ -16372,6 +16382,41 @@
   {
     "vendorId": "orchestral-tools",
     "libraryId": "berlin-orchestra",
+    "instrumentId": "basses-leader",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "spiccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "berlin-orchestra",
     "instrumentId": "bassoon-1",
     "articulations": [
       {
@@ -16380,6 +16425,10 @@
       },
       {
         "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
         "variantIds": []
       },
       {
@@ -16409,6 +16458,10 @@
       },
       {
         "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
         "variantIds": []
       },
       {
@@ -16464,6 +16517,41 @@
     "vendorId": "orchestral-tools",
     "libraryId": "berlin-orchestra",
     "instrumentId": "celli",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "spiccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "berlin-orchestra",
+    "instrumentId": "celli-leader",
     "articulations": [
       {
         "articulationId": "legato",
@@ -16558,6 +16646,10 @@
         "variantIds": []
       },
       {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
         "articulationId": "staccato",
         "variantIds": [
           "short"
@@ -16584,6 +16676,10 @@
       },
       {
         "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
         "variantIds": []
       },
       {
@@ -16646,6 +16742,10 @@
       },
       {
         "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
         "variantIds": []
       },
       {
@@ -16729,6 +16829,10 @@
       {
         "articulationId": "rolls",
         "variantIds": []
+      },
+      {
+        "articulationId": "various",
+        "variantIds": []
       }
     ]
   },
@@ -16743,6 +16847,10 @@
       },
       {
         "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
         "variantIds": []
       },
       {
@@ -16797,6 +16905,10 @@
         "variantIds": []
       },
       {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
         "articulationId": "staccato",
         "variantIds": [
           "short"
@@ -16823,6 +16935,10 @@
       },
       {
         "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
         "variantIds": []
       },
       {
@@ -16890,6 +17006,10 @@
         ]
       },
       {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
         "articulationId": "staccato",
         "variantIds": [
           "muted",
@@ -16920,6 +17040,10 @@
         ]
       },
       {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
         "articulationId": "staccato",
         "variantIds": [
           "short"
@@ -16947,6 +17071,10 @@
         ]
       },
       {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
         "articulationId": "staccato",
         "variantIds": [
           "short"
@@ -16972,6 +17100,10 @@
         "variantIds": [
           "short"
         ]
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
       },
       {
         "articulationId": "staccato",
@@ -17018,6 +17150,43 @@
   {
     "vendorId": "orchestral-tools",
     "libraryId": "berlin-orchestra",
+    "instrumentId": "horns-a4",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "short"
+        ]
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "muted"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "berlin-orchestra",
     "instrumentId": "marimba",
     "articulations": [
       {
@@ -17037,6 +17206,10 @@
       },
       {
         "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
         "variantIds": []
       },
       {
@@ -17066,6 +17239,10 @@
       },
       {
         "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
         "variantIds": []
       },
       {
@@ -17117,6 +17294,10 @@
       },
       {
         "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
         "variantIds": []
       },
       {
@@ -17233,7 +17414,9 @@
         "variantIds": [
           "long",
           "medium",
-          "short"
+          "short",
+          "very-long",
+          "very-short"
         ]
       },
       {
@@ -17283,6 +17466,10 @@
         ]
       },
       {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
         "articulationId": "staccato",
         "variantIds": [
           "short"
@@ -17308,6 +17495,10 @@
         "variantIds": [
           "short"
         ]
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
       },
       {
         "articulationId": "staccato",
@@ -17338,8 +17529,13 @@
         ]
       },
       {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
         "articulationId": "staccato",
         "variantIds": [
+          "muted",
           "short",
           "straight-mute"
         ]
@@ -17347,6 +17543,7 @@
       {
         "articulationId": "sustains",
         "variantIds": [
+          "muted",
           "straight-mute"
         ]
       }
@@ -17367,6 +17564,10 @@
           "long",
           "short"
         ]
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
       },
       {
         "articulationId": "staccato",
@@ -17395,6 +17596,10 @@
           "long",
           "short"
         ]
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
       },
       {
         "articulationId": "staccato",
@@ -17433,6 +17638,7 @@
       {
         "articulationId": "staccato",
         "variantIds": [
+          "muted",
           "short",
           "straight-mute"
         ]
@@ -17440,6 +17646,7 @@
       {
         "articulationId": "sustains",
         "variantIds": [
+          "muted",
           "straight-mute"
         ]
       }
@@ -17459,6 +17666,10 @@
         "variantIds": [
           "short"
         ]
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
       },
       {
         "articulationId": "staccato",
@@ -17497,6 +17708,10 @@
       },
       {
         "articulationId": "rolls",
+        "variantIds": []
+      },
+      {
+        "articulationId": "various",
         "variantIds": []
       }
     ]
@@ -17562,6 +17777,41 @@
     "vendorId": "orchestral-tools",
     "libraryId": "berlin-orchestra",
     "instrumentId": "violas",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "spiccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "berlin-orchestra",
+    "instrumentId": "violas-leader",
     "articulations": [
       {
         "articulationId": "legato",
@@ -17666,7 +17916,77 @@
   {
     "vendorId": "orchestral-tools",
     "libraryId": "berlin-orchestra",
+    "instrumentId": "violins-i-leader",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "spiccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "berlin-orchestra",
     "instrumentId": "violins-ii",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "spiccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "orchestral-tools",
+    "libraryId": "berlin-orchestra",
+    "instrumentId": "violins-ii-leader",
     "articulations": [
       {
         "articulationId": "legato",
@@ -43152,6 +43472,22 @@
         "variantIds": [
           "soaring"
         ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "long",
+          "medium",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": []
       }
     ]
   },
@@ -43162,11 +43498,15 @@
     "articulations": [
       {
         "articulationId": "legato",
-        "variantIds": []
+        "variantIds": [
+          "soaring"
+        ]
       },
       {
         "articulationId": "long",
-        "variantIds": []
+        "variantIds": [
+          "soaring"
+        ]
       },
       {
         "articulationId": "staccato",
@@ -43306,7 +43646,11 @@
       },
       {
         "articulationId": "swells",
-        "variantIds": []
+        "variantIds": [
+          "long",
+          "medium",
+          "short"
+        ]
       }
     ]
   },
@@ -43329,6 +43673,7 @@
       {
         "articulationId": "long",
         "variantIds": [
+          "con-sordino",
           "muted"
         ]
       },
@@ -43365,7 +43710,42 @@
       },
       {
         "articulationId": "swells",
+        "variantIds": [
+          "long",
+          "medium",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "tenuto",
         "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "spitfire-audio",
+    "libraryId": "abbey-road-one-orchestral-foundations",
+    "instrumentId": "horns-a4",
+    "articulations": [
+      {
+        "articulationId": "long",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "long",
+          "medium",
+          "short"
+        ]
       },
       {
         "articulationId": "tenuto",
@@ -43392,7 +43772,11 @@
       },
       {
         "articulationId": "swells",
-        "variantIds": []
+        "variantIds": [
+          "long",
+          "medium",
+          "short"
+        ]
       },
       {
         "articulationId": "tenuto",
@@ -43408,6 +43792,7 @@
       {
         "articulationId": "long",
         "variantIds": [
+          "con-sordino",
           "muted"
         ]
       },
@@ -43561,6 +43946,37 @@
   {
     "vendorId": "spitfire-audio",
     "libraryId": "abbey-road-one-orchestral-foundations",
+    "instrumentId": "trumpets-a4",
+    "articulations": [
+      {
+        "articulationId": "long",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "long",
+          "medium",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "tenuto",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "spitfire-audio",
+    "libraryId": "abbey-road-one-orchestral-foundations",
     "instrumentId": "verdi-drum",
     "articulations": [
       {
@@ -43591,6 +44007,10 @@
       },
       {
         "articulationId": "long",
+        "variantIds": []
+      },
+      {
+        "articulationId": "spiccato",
         "variantIds": []
       },
       {
@@ -47081,6 +47501,10 @@
       {
         "articulationId": "hits",
         "variantIds": []
+      },
+      {
+        "articulationId": "rolls",
+        "variantIds": []
       }
     ]
   },
@@ -47472,6 +47896,14 @@
         ]
       },
       {
+        "articulationId": "hits-hotrods",
+        "variantIds": []
+      },
+      {
+        "articulationId": "hotrods-hits-damped",
+        "variantIds": []
+      },
+      {
         "articulationId": "rolls",
         "variantIds": [
           "hotrods",
@@ -47492,6 +47924,10 @@
       },
       {
         "articulationId": "cowbell",
+        "variantIds": []
+      },
+      {
+        "articulationId": "hits",
         "variantIds": []
       },
       {

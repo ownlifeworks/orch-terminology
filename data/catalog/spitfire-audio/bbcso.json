@@ -6,7 +6,9 @@
     "articulations": [
       {
         "articulationId": "hits",
-        "variantIds": ["choked"]
+        "variantIds": [
+          "choked"
+        ]
       }
     ]
   },
@@ -21,7 +23,9 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": ["extended"]
+        "variantIds": [
+          "extended"
+        ]
       },
       {
         "articulationId": "long",
@@ -55,11 +59,18 @@
     "articulations": [
       {
         "articulationId": "hits",
-        "variantIds": ["hand-muted", "hard-sticks", "damped"]
+        "variantIds": [
+          "hand-muted",
+          "hard-sticks",
+          "damped"
+        ]
       },
       {
         "articulationId": "rolls",
-        "variantIds": ["hard", "soft"]
+        "variantIds": [
+          "hard",
+          "soft"
+        ]
       },
       {
         "articulationId": "super-ball",
@@ -112,7 +123,9 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": ["extended"]
+        "variantIds": [
+          "extended"
+        ]
       },
       {
         "articulationId": "long",
@@ -167,7 +180,9 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": ["extended"]
+        "variantIds": [
+          "extended"
+        ]
       },
       {
         "articulationId": "long",
@@ -236,7 +251,9 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": ["extended"]
+        "variantIds": [
+          "extended"
+        ]
       },
       {
         "articulationId": "long",
@@ -286,7 +303,9 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": ["extended"]
+        "variantIds": [
+          "extended"
+        ]
       },
       {
         "articulationId": "long",
@@ -324,7 +343,9 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": ["extended"]
+        "variantIds": [
+          "extended"
+        ]
       },
       {
         "articulationId": "long",
@@ -358,7 +379,10 @@
     "articulations": [
       {
         "articulationId": "natural",
-        "variantIds": ["damped", "damped-medium"]
+        "variantIds": [
+          "damped",
+          "damped-medium"
+        ]
       }
     ]
   },
@@ -384,7 +408,9 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": ["extended"]
+        "variantIds": [
+          "extended"
+        ]
       },
       {
         "articulationId": "long",
@@ -453,7 +479,9 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": ["extended"]
+        "variantIds": [
+          "extended"
+        ]
       },
       {
         "articulationId": "long",
@@ -530,7 +558,9 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": ["extended"]
+        "variantIds": [
+          "extended"
+        ]
       },
       {
         "articulationId": "long",
@@ -572,7 +602,9 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": ["extended"]
+        "variantIds": [
+          "extended"
+        ]
       },
       {
         "articulationId": "long",
@@ -614,7 +646,9 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": ["extended"]
+        "variantIds": [
+          "extended"
+        ]
       },
       {
         "articulationId": "long",
@@ -653,7 +687,9 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": ["extended"]
+        "variantIds": [
+          "extended"
+        ]
       },
       {
         "articulationId": "long",
@@ -707,11 +743,16 @@
       },
       {
         "articulationId": "crash",
-        "variantIds": ["hard-sticks", "muted"]
+        "variantIds": [
+          "hard-sticks",
+          "muted"
+        ]
       },
       {
         "articulationId": "crescendo",
-        "variantIds": ["long"]
+        "variantIds": [
+          "long"
+        ]
       },
       {
         "articulationId": "rolls",
@@ -726,7 +767,9 @@
     "articulations": [
       {
         "articulationId": "legato",
-        "variantIds": ["extended"]
+        "variantIds": [
+          "extended"
+        ]
       },
       {
         "articulationId": "long",
@@ -764,7 +807,9 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": ["extended"]
+        "variantIds": [
+          "extended"
+        ]
       },
       {
         "articulationId": "long",
@@ -806,7 +851,9 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": ["extended"]
+        "variantIds": [
+          "extended"
+        ]
       },
       {
         "articulationId": "long",
@@ -863,7 +910,10 @@
       },
       {
         "articulationId": "natural",
-        "variantIds": ["damped", "damped-medium"]
+        "variantIds": [
+          "damped",
+          "damped-medium"
+        ]
       },
       {
         "articulationId": "gliss-fx",
@@ -882,7 +932,9 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": ["extended"]
+        "variantIds": [
+          "extended"
+        ]
       },
       {
         "articulationId": "long",
@@ -933,7 +985,9 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": ["extended"]
+        "variantIds": [
+          "extended"
+        ]
       },
       {
         "articulationId": "long",
@@ -981,6 +1035,10 @@
       {
         "articulationId": "hits",
         "variantIds": []
+      },
+      {
+        "articulationId": "rolls",
+        "variantIds": []
       }
     ]
   },
@@ -991,7 +1049,9 @@
     "articulations": [
       {
         "articulationId": "hits",
-        "variantIds": ["side-stick"]
+        "variantIds": [
+          "side-stick"
+        ]
       },
       {
         "articulationId": "rimshot",
@@ -1018,7 +1078,9 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": ["extended"]
+        "variantIds": [
+          "extended"
+        ]
       },
       {
         "articulationId": "long",
@@ -1060,7 +1122,9 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": ["extended"]
+        "variantIds": [
+          "extended"
+        ]
       },
       {
         "articulationId": "long",
@@ -1098,11 +1162,15 @@
     "articulations": [
       {
         "articulationId": "hits",
-        "variantIds": ["choked"]
+        "variantIds": [
+          "choked"
+        ]
       },
       {
         "articulationId": "rolls",
-        "variantIds": ["short"]
+        "variantIds": [
+          "short"
+        ]
       }
     ]
   },
@@ -1121,7 +1189,9 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": ["extended"]
+        "variantIds": [
+          "extended"
+        ]
       },
       {
         "articulationId": "long",
@@ -1163,7 +1233,9 @@
     "articulations": [
       {
         "articulationId": "hits",
-        "variantIds": ["side-stick"]
+        "variantIds": [
+          "side-stick"
+        ]
       },
       {
         "articulationId": "rimshot",
@@ -1190,11 +1262,15 @@
       },
       {
         "articulationId": "crescendo",
-        "variantIds": ["long"]
+        "variantIds": [
+          "long"
+        ]
       },
       {
         "articulationId": "hits",
-        "variantIds": ["damped"]
+        "variantIds": [
+          "damped"
+        ]
       },
       {
         "articulationId": "rolls",
@@ -1228,7 +1304,9 @@
     "articulations": [
       {
         "articulationId": "hits",
-        "variantIds": ["side-stick"]
+        "variantIds": [
+          "side-stick"
+        ]
       },
       {
         "articulationId": "rimshot",
@@ -1255,7 +1333,9 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": ["extended"]
+        "variantIds": [
+          "extended"
+        ]
       },
       {
         "articulationId": "long",
@@ -1299,7 +1379,9 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": ["extended"]
+        "variantIds": [
+          "extended"
+        ]
       },
       {
         "articulationId": "long",
@@ -1339,11 +1421,29 @@
     "articulations": [
       {
         "articulationId": "hits",
-        "variantIds": ["damped", "hotrods", "soft", "damped-soft", "super-damped"]
+        "variantIds": [
+          "damped",
+          "hotrods",
+          "soft",
+          "damped-soft",
+          "super-damped"
+        ]
       },
       {
         "articulationId": "rolls",
-        "variantIds": ["long", "hotrods", "soft"]
+        "variantIds": [
+          "long",
+          "hotrods",
+          "soft"
+        ]
+      },
+      {
+        "articulationId": "hits-hotrods",
+        "variantIds": []
+      },
+      {
+        "articulationId": "hotrods-hits-damped",
+        "variantIds": []
       }
     ]
   },
@@ -1379,6 +1479,10 @@
       {
         "articulationId": "woodblock",
         "variantIds": []
+      },
+      {
+        "articulationId": "hits",
+        "variantIds": []
       }
     ]
   },
@@ -1389,7 +1493,10 @@
     "articulations": [
       {
         "articulationId": "hits",
-        "variantIds": ["muted", "open"]
+        "variantIds": [
+          "muted",
+          "open"
+        ]
       },
       {
         "articulationId": "rolls",
@@ -1408,7 +1515,9 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": ["extended"]
+        "variantIds": [
+          "extended"
+        ]
       },
       {
         "articulationId": "long",
@@ -1459,7 +1568,9 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": ["extended"]
+        "variantIds": [
+          "extended"
+        ]
       },
       {
         "articulationId": "long",
@@ -1510,7 +1621,9 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": ["extended"]
+        "variantIds": [
+          "extended"
+        ]
       },
       {
         "articulationId": "long",
@@ -1545,7 +1658,9 @@
     "articulations": [
       {
         "articulationId": "hits",
-        "variantIds": ["damped"]
+        "variantIds": [
+          "damped"
+        ]
       },
       {
         "articulationId": "rolls",
@@ -1586,7 +1701,9 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": ["extended"]
+        "variantIds": [
+          "extended"
+        ]
       },
       {
         "articulationId": "long",
@@ -1655,7 +1772,9 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": ["extended"]
+        "variantIds": [
+          "extended"
+        ]
       },
       {
         "articulationId": "long",
@@ -1716,7 +1835,9 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": ["extended"]
+        "variantIds": [
+          "extended"
+        ]
       },
       {
         "articulationId": "long",
@@ -1785,7 +1906,9 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": ["extended"]
+        "variantIds": [
+          "extended"
+        ]
       },
       {
         "articulationId": "long",
@@ -1846,7 +1969,9 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": ["extended"]
+        "variantIds": [
+          "extended"
+        ]
       },
       {
         "articulationId": "long",
@@ -1915,7 +2040,9 @@
       },
       {
         "articulationId": "legato",
-        "variantIds": ["extended"]
+        "variantIds": [
+          "extended"
+        ]
       },
       {
         "articulationId": "long",

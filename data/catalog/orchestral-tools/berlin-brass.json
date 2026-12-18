@@ -4,9 +4,30 @@
     "libraryId": "berlin-brass",
     "instrumentId": "trumpet",
     "articulations": [
-      { "articulationId": "sustains", "variantIds": ["soft", "acc", "bold", "zampano"] },
-      { "articulationId": "marcato", "variantIds": ["long", "short", "zampano"] },
-      { "articulationId": "staccato", "variantIds": ["short", "zampano"] },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "soft",
+          "acc",
+          "bold",
+          "zampano"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "long",
+          "short",
+          "zampano"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "short",
+          "zampano"
+        ]
+      },
       {
         "articulationId": "repetitions",
         "variantIds": [
@@ -16,12 +37,40 @@
           "triplets-continuous"
         ]
       },
-      { "articulationId": "fortepiano", "variantIds": [] },
-      { "articulationId": "crescendo", "variantIds": ["long", "short"] },
-      { "articulationId": "swells", "variantIds": ["long", "short"] },
-      { "articulationId": "trills", "variantIds": [] },
-      { "articulationId": "runs", "variantIds": [] },
-      { "articulationId": "legato", "variantIds": ["zampano"] }
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": [
+          "legato"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "zampano"
+        ]
+      }
     ]
   },
   {
@@ -29,9 +78,27 @@
     "libraryId": "berlin-brass",
     "instrumentId": "trumpet-ensemble",
     "articulations": [
-      { "articulationId": "sustains", "variantIds": ["soft", "acc", "bold"] },
-      { "articulationId": "marcato", "variantIds": ["long", "short"] },
-      { "articulationId": "staccato", "variantIds": ["short"] },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "soft",
+          "acc",
+          "bold"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "short"
+        ]
+      },
       {
         "articulationId": "repetitions",
         "variantIds": [
@@ -41,12 +108,36 @@
           "triplets-continuous"
         ]
       },
-      { "articulationId": "fortepiano", "variantIds": [] },
-      { "articulationId": "crescendo", "variantIds": ["long", "short"] },
-      { "articulationId": "swells", "variantIds": ["long", "short"] },
-      { "articulationId": "trills", "variantIds": [] },
-      { "articulationId": "runs", "variantIds": [] },
-      { "articulationId": "legato", "variantIds": [] }
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      }
     ]
   },
   {
@@ -54,9 +145,27 @@
     "libraryId": "berlin-brass",
     "instrumentId": "horn",
     "articulations": [
-      { "articulationId": "sustains", "variantIds": ["soft", "acc", "bold"] },
-      { "articulationId": "marcato", "variantIds": ["long", "short"] },
-      { "articulationId": "staccato", "variantIds": ["short"] },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "soft",
+          "acc",
+          "bold"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "short"
+        ]
+      },
       {
         "articulationId": "repetitions",
         "variantIds": [
@@ -66,12 +175,36 @@
           "triplets-continuous"
         ]
       },
-      { "articulationId": "fortepiano", "variantIds": [] },
-      { "articulationId": "crescendo", "variantIds": ["long", "short"] },
-      { "articulationId": "swells", "variantIds": ["long", "short"] },
-      { "articulationId": "trills", "variantIds": [] },
-      { "articulationId": "runs", "variantIds": [] },
-      { "articulationId": "legato", "variantIds": [] }
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      }
     ]
   },
   {
@@ -79,9 +212,30 @@
     "libraryId": "berlin-brass",
     "instrumentId": "horn-ensemble",
     "articulations": [
-      { "articulationId": "sustains", "variantIds": ["soft", "acc", "bold", "bells-up"] },
-      { "articulationId": "marcato", "variantIds": ["long", "short", "bells-up"] },
-      { "articulationId": "staccato", "variantIds": ["short", "bells-up"] },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "soft",
+          "acc",
+          "bold",
+          "bells-up"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "long",
+          "short",
+          "bells-up"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "short",
+          "bells-up"
+        ]
+      },
       {
         "articulationId": "repetitions",
         "variantIds": [
@@ -91,12 +245,36 @@
           "triplets-continuous"
         ]
       },
-      { "articulationId": "fortepiano", "variantIds": [] },
-      { "articulationId": "crescendo", "variantIds": ["long", "short"] },
-      { "articulationId": "swells", "variantIds": ["long", "short"] },
-      { "articulationId": "trills", "variantIds": [] },
-      { "articulationId": "runs", "variantIds": [] },
-      { "articulationId": "legato", "variantIds": [] }
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      }
     ]
   },
   {
@@ -104,9 +282,27 @@
     "libraryId": "berlin-brass",
     "instrumentId": "tenor-trombone",
     "articulations": [
-      { "articulationId": "sustains", "variantIds": ["soft", "acc", "bold"] },
-      { "articulationId": "marcato", "variantIds": ["long", "short"] },
-      { "articulationId": "staccato", "variantIds": ["short"] },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "soft",
+          "acc",
+          "bold"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "short"
+        ]
+      },
       {
         "articulationId": "repetitions",
         "variantIds": [
@@ -116,13 +312,40 @@
           "triplets-continuous"
         ]
       },
-      { "articulationId": "fortepiano", "variantIds": [] },
-      { "articulationId": "crescendo", "variantIds": ["long", "short"] },
-      { "articulationId": "swells", "variantIds": ["long", "short"] },
-      { "articulationId": "trills", "variantIds": [] },
-      { "articulationId": "runs", "variantIds": [] },
-      { "articulationId": "legato", "variantIds": [] },
-      { "articulationId": "glissando", "variantIds": [] }
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "glissando",
+        "variantIds": []
+      }
     ]
   },
   {
@@ -130,9 +353,26 @@
     "libraryId": "berlin-brass",
     "instrumentId": "trombone-ensemble",
     "articulations": [
-      { "articulationId": "sustains", "variantIds": ["soft", "acc"] },
-      { "articulationId": "marcato", "variantIds": ["long", "short"] },
-      { "articulationId": "staccato", "variantIds": ["short"] },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "soft",
+          "acc"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "short"
+        ]
+      },
       {
         "articulationId": "repetitions",
         "variantIds": [
@@ -142,11 +382,32 @@
           "triplets-continuous"
         ]
       },
-      { "articulationId": "fortepiano", "variantIds": [] },
-      { "articulationId": "crescendo", "variantIds": ["long", "short"] },
-      { "articulationId": "swells", "variantIds": ["long", "short"] },
-      { "articulationId": "legato", "variantIds": [] },
-      { "articulationId": "glissando", "variantIds": [] }
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "glissando",
+        "variantIds": []
+      }
     ]
   },
   {
@@ -154,9 +415,27 @@
     "libraryId": "berlin-brass",
     "instrumentId": "bass-trombone",
     "articulations": [
-      { "articulationId": "sustains", "variantIds": ["soft", "acc", "bold"] },
-      { "articulationId": "marcato", "variantIds": ["long", "short"] },
-      { "articulationId": "staccato", "variantIds": ["short"] },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "soft",
+          "acc",
+          "bold"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "short"
+        ]
+      },
       {
         "articulationId": "repetitions",
         "variantIds": [
@@ -166,11 +445,32 @@
           "triplets-continuous"
         ]
       },
-      { "articulationId": "fortepiano", "variantIds": [] },
-      { "articulationId": "crescendo", "variantIds": ["long", "short"] },
-      { "articulationId": "swells", "variantIds": ["long", "short"] },
-      { "articulationId": "legato", "variantIds": [] },
-      { "articulationId": "glissando", "variantIds": [] }
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "glissando",
+        "variantIds": []
+      }
     ]
   },
   {
@@ -178,9 +478,26 @@
     "libraryId": "berlin-brass",
     "instrumentId": "tuba",
     "articulations": [
-      { "articulationId": "sustains", "variantIds": ["soft", "acc"] },
-      { "articulationId": "marcato", "variantIds": ["long", "short"] },
-      { "articulationId": "staccato", "variantIds": ["short"] },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "soft",
+          "acc"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "short"
+        ]
+      },
       {
         "articulationId": "repetitions",
         "variantIds": [
@@ -190,12 +507,36 @@
           "triplets-continuous"
         ]
       },
-      { "articulationId": "fortepiano", "variantIds": [] },
-      { "articulationId": "crescendo", "variantIds": ["long", "short"] },
-      { "articulationId": "swells", "variantIds": ["long", "short"] },
-      { "articulationId": "trills", "variantIds": [] },
-      { "articulationId": "runs", "variantIds": [] },
-      { "articulationId": "legato", "variantIds": [] }
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "swells",
+        "variantIds": [
+          "long",
+          "short"
+        ]
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      }
     ]
   }
 ]
