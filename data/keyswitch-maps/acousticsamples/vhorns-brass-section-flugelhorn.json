@@ -1,0 +1,104 @@
+{
+  "vendorId": "acousticsamples",
+  "libraryId": "vhorns-brass-section",
+  "instrumentId": "flugelhorn",
+  "productVersion": "current",
+  "completeness": "partial",
+  "scope": "Documented family performance keys. Positions are adjustable; applicability of half-valve effects to individual instruments has not been tested. MIDI note numbers inferred from UVI naming and require verification.",
+  "noteNaming": "Manual names C#1–G1. MIDI numbers assume UVI numbering, where C-2 is MIDI 0; verify octave in the instrument.",
+  "generalNotes": [
+    "These are performance triggers; ordinary articulations are played without articulation switching."
+  ],
+  "source": {
+    "title": "Acousticsamples vhorns-brass-section user guide",
+    "location": "https://www.acousticsamples.net/product/100/manual",
+    "access": "Official online manual",
+    "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+  },
+  "mappings": [
+    {
+      "notes": [
+        {
+          "number": 37,
+          "name": "C#1"
+        }
+      ],
+      "action": "Fall",
+      "group": "performance",
+      "sourcePage": 1,
+      "description": "Trigger a fall from the current note."
+    },
+    {
+      "notes": [
+        {
+          "number": 38,
+          "name": "D1"
+        }
+      ],
+      "action": "Drop",
+      "group": "performance",
+      "sourcePage": 1,
+      "description": "Trigger a pitch fall from the current note."
+    },
+    {
+      "notes": [
+        {
+          "number": 39,
+          "name": "D#1"
+        }
+      ],
+      "action": "Doit",
+      "group": "performance",
+      "sourcePage": 1,
+      "description": "Trigger a pitch rise from the current note."
+    },
+    {
+      "notes": [
+        {
+          "number": 40,
+          "name": "E1"
+        }
+      ],
+      "action": "Static tonguing",
+      "group": "performance",
+      "sourcePage": 1,
+      "description": "Repeat the currently playing note."
+    },
+    {
+      "notes": [
+        {
+          "number": 41,
+          "name": "F1"
+        }
+      ],
+      "action": "Half-valve bend down",
+      "group": "performance",
+      "sourcePage": 1,
+      "description": "Bend down half a semitone."
+    },
+    {
+      "notes": [
+        {
+          "number": 42,
+          "name": "F#1"
+        }
+      ],
+      "action": "Half-valve bend up",
+      "group": "performance",
+      "sourcePage": 1,
+      "description": "Bend up half a semitone."
+    },
+    {
+      "notes": [
+        {
+          "number": 43,
+          "name": "G1"
+        }
+      ],
+      "action": "Half-valve effect",
+      "group": "performance",
+      "sourcePage": 1,
+      "description": "No pitch change; velocity controls intensity."
+    }
+  ]
+}

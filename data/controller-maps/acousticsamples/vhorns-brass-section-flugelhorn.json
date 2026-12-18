@@ -1,0 +1,48 @@
+{
+  "vendorId": "acousticsamples",
+  "libraryId": "vhorns-brass-section",
+  "instrumentId": "flugelhorn",
+  "productVersion": "current",
+  "completeness": "partial",
+  "scope": "Documented defaults and selectable inputs; controller assignments can be changed. Individual patches not independently tested.",
+  "generalNotes": [
+    "Airflow can alternatively be assigned to note velocity or pitch bend. Overlapping notes trigger legato.",
+    "Vibrato, glide and other controls are assignable; default CCs are not specified in the guide.",
+    "Wind controllers are supported; select controller type in MIDI preferences.",
+    "Mute selection is assignable to a CC; no default number is stated in the guide."
+  ],
+  "source": {
+    "title": "Acousticsamples vhorns-brass-section user guide",
+    "location": "https://www.acousticsamples.net/product/100/manual",
+    "access": "Official online manual",
+    "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Airflow / dynamics",
+      "sourcePage": 1,
+      "notes": "Default modulation-wheel assignment; zero airflow produces no sound. Reassignable."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 2
+      },
+      "parameter": "Airflow / dynamics",
+      "sourcePage": 1,
+      "notes": "Optional breath-controller assignment, not the default."
+    },
+    {
+      "input": {
+        "type": "pitchBend"
+      },
+      "parameter": "Pitch bend",
+      "sourcePage": 1,
+      "notes": "Standard or advanced bend; can alternatively be assigned to airflow or vibrato."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "vendorId": "acousticsamples",
+  "libraryId": "vwinds-clarinets",
+  "instrumentId": "basset-horn",
+  "productVersion": "2.0",
+  "completeness": "partial",
+  "scope": "Documented defaults and selectable inputs; controller assignments can be changed. Individual patches not independently tested.",
+  "generalNotes": [
+    "Note velocity can shape sustain and legato attacks and can optionally control airflow. Overlapping notes trigger legato.",
+    "Vibrato, glide duration and flutter can be controlled with assignable inputs; the guide does not state their default CC numbers.",
+    "MPE and wind controllers are supported; select the controller type in MIDI preferences."
+  ],
+  "source": {
+    "title": "Acousticsamples vwinds-clarinets user guide",
+    "location": "https://www.acousticsamples.net/product/112/manual",
+    "access": "Official online manual",
+    "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Airflow / dynamics",
+      "sourcePage": 1,
+      "notes": "Default modulation-wheel assignment; zero airflow produces no sound. Reassignable."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 2
+      },
+      "parameter": "Airflow / dynamics",
+      "sourcePage": 1,
+      "notes": "Optional assignment for breath controllers, not the default."
+    },
+    {
+      "input": {
+        "type": "pitchBend"
+      },
+      "parameter": "Pitch bend",
+      "sourcePage": 1,
+      "notes": "Normal or advanced bend, adjustable range 1–3 semitones. Can alternatively be assigned to airflow or vibrato."
+    }
+  ]
+}

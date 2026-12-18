@@ -5319,6 +5319,62 @@
         "articulationId": "performance",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "current",
+        "completeness": "partial",
+        "scope": "Documented defaults and selectable inputs; controller assignments can be changed. Individual patches not independently tested.",
+        "generalNotes": [
+          "Airflow can alternatively be assigned to note velocity or pitch bend. Overlapping notes trigger legato.",
+          "Vibrato, glide and other controls are assignable; default CCs are not specified in the guide.",
+          "Wind controllers are supported; select controller type in MIDI preferences.",
+          "The manual says keyswitch information will be updated; no key assignments are documented."
+        ],
+        "source": {
+          "title": "Acousticsamples vbrass-french-horns user guide",
+          "location": "https://www.acousticsamples.net/product/133/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Default modulation-wheel assignment; zero airflow produces no sound. Reassignable."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 2
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Optional breath-controller assignment, not the default."
+          },
+          {
+            "input": {
+              "type": "pitchBend"
+            },
+            "parameter": "Pitch bend",
+            "sourcePage": 1,
+            "notes": "Standard or advanced bend; can alternatively be assigned to airflow or vibrato."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 93
+            },
+            "parameter": "Wah mute opening",
+            "sourcePage": 1,
+            "notes": "Default continuous wah control; reassignable."
+          }
+        ]
+      }
     ]
   },
   {
@@ -5329,6 +5385,62 @@
       {
         "articulationId": "performance",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "current",
+        "completeness": "partial",
+        "scope": "Documented defaults and selectable inputs; controller assignments can be changed. Individual patches not independently tested.",
+        "generalNotes": [
+          "Airflow can alternatively be assigned to note velocity or pitch bend. Overlapping notes trigger legato.",
+          "Vibrato, glide and other controls are assignable; default CCs are not specified in the guide.",
+          "Wind controllers are supported; select controller type in MIDI preferences.",
+          "The manual says keyswitch information will be updated; no key assignments are documented."
+        ],
+        "source": {
+          "title": "Acousticsamples vbrass-french-horns user guide",
+          "location": "https://www.acousticsamples.net/product/133/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Default modulation-wheel assignment; zero airflow produces no sound. Reassignable."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 2
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Optional breath-controller assignment, not the default."
+          },
+          {
+            "input": {
+              "type": "pitchBend"
+            },
+            "parameter": "Pitch bend",
+            "sourcePage": 1,
+            "notes": "Standard or advanced bend; can alternatively be assigned to airflow or vibrato."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 93
+            },
+            "parameter": "Wah mute opening",
+            "sourcePage": 1,
+            "notes": "Default continuous wah control; reassignable."
+          }
+        ]
       }
     ]
   },
@@ -5341,6 +5453,62 @@
         "articulationId": "performance",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "current",
+        "completeness": "partial",
+        "scope": "Documented defaults and selectable inputs; controller assignments can be changed. Individual patches not independently tested.",
+        "generalNotes": [
+          "Airflow can alternatively be assigned to note velocity or pitch bend. Overlapping notes trigger legato.",
+          "Vibrato, glide and other controls are assignable; default CCs are not specified in the guide.",
+          "Wind controllers are supported; select controller type in MIDI preferences.",
+          "The manual says keyswitch information will be updated; no key assignments are documented."
+        ],
+        "source": {
+          "title": "Acousticsamples vbrass-french-horns user guide",
+          "location": "https://www.acousticsamples.net/product/133/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Default modulation-wheel assignment; zero airflow produces no sound. Reassignable."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 2
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Optional breath-controller assignment, not the default."
+          },
+          {
+            "input": {
+              "type": "pitchBend"
+            },
+            "parameter": "Pitch bend",
+            "sourcePage": 1,
+            "notes": "Standard or advanced bend; can alternatively be assigned to airflow or vibrato."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 93
+            },
+            "parameter": "Wah mute opening",
+            "sourcePage": 1,
+            "notes": "Default continuous wah control; reassignable."
+          }
+        ]
+      }
     ]
   },
   {
@@ -5351,6 +5519,156 @@
       {
         "articulationId": "performance",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "current",
+        "completeness": "partial",
+        "scope": "Documented defaults and selectable inputs; controller assignments can be changed. Individual patches not independently tested.",
+        "generalNotes": [
+          "Airflow can alternatively be assigned to note velocity or pitch bend. Overlapping notes trigger legato.",
+          "Vibrato, glide and other controls are assignable; default CCs are not specified in the guide.",
+          "Wind controllers are supported; select controller type in MIDI preferences.",
+          "Mute selection is assignable to a CC; no default number is stated in the guide."
+        ],
+        "source": {
+          "title": "Acousticsamples vhorns-brass-section user guide",
+          "location": "https://www.acousticsamples.net/product/100/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Default modulation-wheel assignment; zero airflow produces no sound. Reassignable."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 2
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Optional breath-controller assignment, not the default."
+          },
+          {
+            "input": {
+              "type": "pitchBend"
+            },
+            "parameter": "Pitch bend",
+            "sourcePage": 1,
+            "notes": "Standard or advanced bend; can alternatively be assigned to airflow or vibrato."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "current",
+        "completeness": "partial",
+        "scope": "Documented family performance keys. Positions are adjustable; applicability of half-valve effects to individual instruments has not been tested. MIDI note numbers inferred from UVI naming and require verification.",
+        "noteNaming": "Manual names C#1–G1. MIDI numbers assume UVI numbering, where C-2 is MIDI 0; verify octave in the instrument.",
+        "generalNotes": [
+          "These are performance triggers; ordinary articulations are played without articulation switching."
+        ],
+        "source": {
+          "title": "Acousticsamples vhorns-brass-section user guide",
+          "location": "https://www.acousticsamples.net/product/100/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 37,
+                "name": "C#1"
+              }
+            ],
+            "action": "Fall",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a fall from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 38,
+                "name": "D1"
+              }
+            ],
+            "action": "Drop",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a pitch fall from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 39,
+                "name": "D#1"
+              }
+            ],
+            "action": "Doit",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a pitch rise from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 40,
+                "name": "E1"
+              }
+            ],
+            "action": "Static tonguing",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Repeat the currently playing note."
+          },
+          {
+            "notes": [
+              {
+                "number": 41,
+                "name": "F1"
+              }
+            ],
+            "action": "Half-valve bend down",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Bend down half a semitone."
+          },
+          {
+            "notes": [
+              {
+                "number": 42,
+                "name": "F#1"
+              }
+            ],
+            "action": "Half-valve bend up",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Bend up half a semitone."
+          },
+          {
+            "notes": [
+              {
+                "number": 43,
+                "name": "G1"
+              }
+            ],
+            "action": "Half-valve effect",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "No pitch change; velocity controls intensity."
+          }
+        ]
       }
     ]
   },
@@ -5363,6 +5681,156 @@
         "articulationId": "performance",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "current",
+        "completeness": "partial",
+        "scope": "Documented defaults and selectable inputs; controller assignments can be changed. Individual patches not independently tested.",
+        "generalNotes": [
+          "Airflow can alternatively be assigned to note velocity or pitch bend. Overlapping notes trigger legato.",
+          "Vibrato, glide and other controls are assignable; default CCs are not specified in the guide.",
+          "Wind controllers are supported; select controller type in MIDI preferences.",
+          "Mute selection is assignable to a CC; no default number is stated in the guide."
+        ],
+        "source": {
+          "title": "Acousticsamples vhorns-brass-section user guide",
+          "location": "https://www.acousticsamples.net/product/100/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Default modulation-wheel assignment; zero airflow produces no sound. Reassignable."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 2
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Optional breath-controller assignment, not the default."
+          },
+          {
+            "input": {
+              "type": "pitchBend"
+            },
+            "parameter": "Pitch bend",
+            "sourcePage": 1,
+            "notes": "Standard or advanced bend; can alternatively be assigned to airflow or vibrato."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "current",
+        "completeness": "partial",
+        "scope": "Documented family performance keys. Positions are adjustable; applicability of half-valve effects to individual instruments has not been tested. MIDI note numbers inferred from UVI naming and require verification.",
+        "noteNaming": "Manual names C#1–G1. MIDI numbers assume UVI numbering, where C-2 is MIDI 0; verify octave in the instrument.",
+        "generalNotes": [
+          "These are performance triggers; ordinary articulations are played without articulation switching."
+        ],
+        "source": {
+          "title": "Acousticsamples vhorns-brass-section user guide",
+          "location": "https://www.acousticsamples.net/product/100/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 37,
+                "name": "C#1"
+              }
+            ],
+            "action": "Fall",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a fall from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 38,
+                "name": "D1"
+              }
+            ],
+            "action": "Drop",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a pitch fall from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 39,
+                "name": "D#1"
+              }
+            ],
+            "action": "Doit",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a pitch rise from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 40,
+                "name": "E1"
+              }
+            ],
+            "action": "Static tonguing",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Repeat the currently playing note."
+          },
+          {
+            "notes": [
+              {
+                "number": 41,
+                "name": "F1"
+              }
+            ],
+            "action": "Half-valve bend down",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Bend down half a semitone."
+          },
+          {
+            "notes": [
+              {
+                "number": 42,
+                "name": "F#1"
+              }
+            ],
+            "action": "Half-valve bend up",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Bend up half a semitone."
+          },
+          {
+            "notes": [
+              {
+                "number": 43,
+                "name": "G1"
+              }
+            ],
+            "action": "Half-valve effect",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "No pitch change; velocity controls intensity."
+          }
+        ]
+      }
     ]
   },
   {
@@ -5373,6 +5841,156 @@
       {
         "articulationId": "performance",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "current",
+        "completeness": "partial",
+        "scope": "Documented defaults and selectable inputs; controller assignments can be changed. Individual patches not independently tested.",
+        "generalNotes": [
+          "Airflow can alternatively be assigned to note velocity or pitch bend. Overlapping notes trigger legato.",
+          "Vibrato, glide and other controls are assignable; default CCs are not specified in the guide.",
+          "Wind controllers are supported; select controller type in MIDI preferences.",
+          "Mute selection is assignable to a CC; no default number is stated in the guide."
+        ],
+        "source": {
+          "title": "Acousticsamples vhorns-brass-section user guide",
+          "location": "https://www.acousticsamples.net/product/100/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Default modulation-wheel assignment; zero airflow produces no sound. Reassignable."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 2
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Optional breath-controller assignment, not the default."
+          },
+          {
+            "input": {
+              "type": "pitchBend"
+            },
+            "parameter": "Pitch bend",
+            "sourcePage": 1,
+            "notes": "Standard or advanced bend; can alternatively be assigned to airflow or vibrato."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "current",
+        "completeness": "partial",
+        "scope": "Documented family performance keys. Positions are adjustable; applicability of half-valve effects to individual instruments has not been tested. MIDI note numbers inferred from UVI naming and require verification.",
+        "noteNaming": "Manual names C#1–G1. MIDI numbers assume UVI numbering, where C-2 is MIDI 0; verify octave in the instrument.",
+        "generalNotes": [
+          "These are performance triggers; ordinary articulations are played without articulation switching."
+        ],
+        "source": {
+          "title": "Acousticsamples vhorns-brass-section user guide",
+          "location": "https://www.acousticsamples.net/product/100/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 37,
+                "name": "C#1"
+              }
+            ],
+            "action": "Fall",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a fall from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 38,
+                "name": "D1"
+              }
+            ],
+            "action": "Drop",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a pitch fall from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 39,
+                "name": "D#1"
+              }
+            ],
+            "action": "Doit",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a pitch rise from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 40,
+                "name": "E1"
+              }
+            ],
+            "action": "Static tonguing",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Repeat the currently playing note."
+          },
+          {
+            "notes": [
+              {
+                "number": 41,
+                "name": "F1"
+              }
+            ],
+            "action": "Half-valve bend down",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Bend down half a semitone."
+          },
+          {
+            "notes": [
+              {
+                "number": 42,
+                "name": "F#1"
+              }
+            ],
+            "action": "Half-valve bend up",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Bend up half a semitone."
+          },
+          {
+            "notes": [
+              {
+                "number": 43,
+                "name": "G1"
+              }
+            ],
+            "action": "Half-valve effect",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "No pitch change; velocity controls intensity."
+          }
+        ]
       }
     ]
   },
@@ -5385,6 +6003,155 @@
         "articulationId": "performance",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "2.0",
+        "completeness": "partial",
+        "scope": "Documented defaults and selectable inputs; controller assignments can be changed. Individual patches not independently tested.",
+        "generalNotes": [
+          "Note velocity can shape sustain and legato attacks and can optionally control airflow. Overlapping notes trigger legato.",
+          "Vibrato, glide duration and flutter can be controlled with assignable inputs; the guide does not state their default CC numbers.",
+          "MPE and wind controllers are supported; select the controller type in MIDI preferences."
+        ],
+        "source": {
+          "title": "Acousticsamples vwinds-clarinets user guide",
+          "location": "https://www.acousticsamples.net/product/112/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Default modulation-wheel assignment; zero airflow produces no sound. Reassignable."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 2
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Optional assignment for breath controllers, not the default."
+          },
+          {
+            "input": {
+              "type": "pitchBend"
+            },
+            "parameter": "Pitch bend",
+            "sourcePage": 1,
+            "notes": "Normal or advanced bend, adjustable range 1–3 semitones. Can alternatively be assigned to airflow or vibrato."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "2.0",
+        "completeness": "partial",
+        "scope": "Documented performance keys; positions can be changed in MIDI preferences. The product manual does not state MIDI note numbers; numbers are inferred from UVI note naming and require verification in the instrument.",
+        "noteNaming": "Manual names C1–A1. MIDI numbers assume UVI numbering, where C-2 is MIDI 0; verify octave in the loaded instrument.",
+        "generalNotes": [
+          "These are performance triggers, not ordinary articulation selectors. Overlapping notes trigger legato."
+        ],
+        "source": {
+          "title": "Acousticsamples vwinds-clarinets user guide",
+          "location": "https://www.acousticsamples.net/product/112/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 36,
+                "name": "C1"
+              }
+            ],
+            "action": "Key noise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Velocity controls key-noise volume."
+          },
+          {
+            "notes": [
+              {
+                "number": 37,
+                "name": "C#1"
+              }
+            ],
+            "action": "Fall",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a fall from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 39,
+                "name": "D#1"
+              }
+            ],
+            "action": "Rise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a rise from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 40,
+                "name": "E1"
+              }
+            ],
+            "action": "Repeat / tonguing",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Repeat the current note for tonguing."
+          },
+          {
+            "notes": [
+              {
+                "number": 41,
+                "name": "F1"
+              }
+            ],
+            "action": "Bend down",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Bend down half a semitone."
+          },
+          {
+            "notes": [
+              {
+                "number": 42,
+                "name": "F#1"
+              }
+            ],
+            "action": "Bend up",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Bend up half a semitone."
+          },
+          {
+            "notes": [
+              {
+                "number": 45,
+                "name": "A1"
+              }
+            ],
+            "action": "Breath noise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Velocity controls breath volume; flutes also respond to modulation."
+          }
+        ]
+      }
     ]
   },
   {
@@ -5395,6 +6162,155 @@
       {
         "articulationId": "performance",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "2.0",
+        "completeness": "partial",
+        "scope": "Documented defaults and selectable inputs; controller assignments can be changed. Individual patches not independently tested.",
+        "generalNotes": [
+          "Note velocity can shape sustain and legato attacks and can optionally control airflow. Overlapping notes trigger legato.",
+          "Vibrato, glide duration and flutter can be controlled with assignable inputs; the guide does not state their default CC numbers.",
+          "MPE and wind controllers are supported; select the controller type in MIDI preferences."
+        ],
+        "source": {
+          "title": "Acousticsamples vwinds-clarinets user guide",
+          "location": "https://www.acousticsamples.net/product/112/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Default modulation-wheel assignment; zero airflow produces no sound. Reassignable."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 2
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Optional assignment for breath controllers, not the default."
+          },
+          {
+            "input": {
+              "type": "pitchBend"
+            },
+            "parameter": "Pitch bend",
+            "sourcePage": 1,
+            "notes": "Normal or advanced bend, adjustable range 1–3 semitones. Can alternatively be assigned to airflow or vibrato."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "2.0",
+        "completeness": "partial",
+        "scope": "Documented performance keys; positions can be changed in MIDI preferences. The product manual does not state MIDI note numbers; numbers are inferred from UVI note naming and require verification in the instrument.",
+        "noteNaming": "Manual names C1–A1. MIDI numbers assume UVI numbering, where C-2 is MIDI 0; verify octave in the loaded instrument.",
+        "generalNotes": [
+          "These are performance triggers, not ordinary articulation selectors. Overlapping notes trigger legato."
+        ],
+        "source": {
+          "title": "Acousticsamples vwinds-clarinets user guide",
+          "location": "https://www.acousticsamples.net/product/112/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 36,
+                "name": "C1"
+              }
+            ],
+            "action": "Key noise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Velocity controls key-noise volume."
+          },
+          {
+            "notes": [
+              {
+                "number": 37,
+                "name": "C#1"
+              }
+            ],
+            "action": "Fall",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a fall from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 39,
+                "name": "D#1"
+              }
+            ],
+            "action": "Rise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a rise from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 40,
+                "name": "E1"
+              }
+            ],
+            "action": "Repeat / tonguing",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Repeat the current note for tonguing."
+          },
+          {
+            "notes": [
+              {
+                "number": 41,
+                "name": "F1"
+              }
+            ],
+            "action": "Bend down",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Bend down half a semitone."
+          },
+          {
+            "notes": [
+              {
+                "number": 42,
+                "name": "F#1"
+              }
+            ],
+            "action": "Bend up",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Bend up half a semitone."
+          },
+          {
+            "notes": [
+              {
+                "number": 45,
+                "name": "A1"
+              }
+            ],
+            "action": "Breath noise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Velocity controls breath volume; flutes also respond to modulation."
+          }
+        ]
       }
     ]
   },
@@ -5407,6 +6323,155 @@
         "articulationId": "performance",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "2.0",
+        "completeness": "partial",
+        "scope": "Documented defaults and selectable inputs; controller assignments can be changed. Individual patches not independently tested.",
+        "generalNotes": [
+          "Note velocity can shape sustain and legato attacks and can optionally control airflow. Overlapping notes trigger legato.",
+          "Vibrato, glide duration and flutter can be controlled with assignable inputs; the guide does not state their default CC numbers.",
+          "MPE and wind controllers are supported; select the controller type in MIDI preferences."
+        ],
+        "source": {
+          "title": "Acousticsamples vwinds-clarinets user guide",
+          "location": "https://www.acousticsamples.net/product/112/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Default modulation-wheel assignment; zero airflow produces no sound. Reassignable."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 2
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Optional assignment for breath controllers, not the default."
+          },
+          {
+            "input": {
+              "type": "pitchBend"
+            },
+            "parameter": "Pitch bend",
+            "sourcePage": 1,
+            "notes": "Normal or advanced bend, adjustable range 1–3 semitones. Can alternatively be assigned to airflow or vibrato."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "2.0",
+        "completeness": "partial",
+        "scope": "Documented performance keys; positions can be changed in MIDI preferences. The product manual does not state MIDI note numbers; numbers are inferred from UVI note naming and require verification in the instrument.",
+        "noteNaming": "Manual names C1–A1. MIDI numbers assume UVI numbering, where C-2 is MIDI 0; verify octave in the loaded instrument.",
+        "generalNotes": [
+          "These are performance triggers, not ordinary articulation selectors. Overlapping notes trigger legato."
+        ],
+        "source": {
+          "title": "Acousticsamples vwinds-clarinets user guide",
+          "location": "https://www.acousticsamples.net/product/112/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 36,
+                "name": "C1"
+              }
+            ],
+            "action": "Key noise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Velocity controls key-noise volume."
+          },
+          {
+            "notes": [
+              {
+                "number": 37,
+                "name": "C#1"
+              }
+            ],
+            "action": "Fall",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a fall from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 39,
+                "name": "D#1"
+              }
+            ],
+            "action": "Rise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a rise from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 40,
+                "name": "E1"
+              }
+            ],
+            "action": "Repeat / tonguing",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Repeat the current note for tonguing."
+          },
+          {
+            "notes": [
+              {
+                "number": 41,
+                "name": "F1"
+              }
+            ],
+            "action": "Bend down",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Bend down half a semitone."
+          },
+          {
+            "notes": [
+              {
+                "number": 42,
+                "name": "F#1"
+              }
+            ],
+            "action": "Bend up",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Bend up half a semitone."
+          },
+          {
+            "notes": [
+              {
+                "number": 45,
+                "name": "A1"
+              }
+            ],
+            "action": "Breath noise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Velocity controls breath volume; flutes also respond to modulation."
+          }
+        ]
+      }
     ]
   },
   {
@@ -5417,6 +6482,155 @@
       {
         "articulationId": "performance",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "2.0",
+        "completeness": "partial",
+        "scope": "Documented defaults and selectable inputs; controller assignments can be changed. Individual patches not independently tested.",
+        "generalNotes": [
+          "Note velocity can shape sustain and legato attacks and can optionally control airflow. Overlapping notes trigger legato.",
+          "Vibrato, glide duration and flutter can be controlled with assignable inputs; the guide does not state their default CC numbers.",
+          "MPE and wind controllers are supported; select the controller type in MIDI preferences."
+        ],
+        "source": {
+          "title": "Acousticsamples vwinds-clarinets user guide",
+          "location": "https://www.acousticsamples.net/product/112/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Default modulation-wheel assignment; zero airflow produces no sound. Reassignable."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 2
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Optional assignment for breath controllers, not the default."
+          },
+          {
+            "input": {
+              "type": "pitchBend"
+            },
+            "parameter": "Pitch bend",
+            "sourcePage": 1,
+            "notes": "Normal or advanced bend, adjustable range 1–3 semitones. Can alternatively be assigned to airflow or vibrato."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "2.0",
+        "completeness": "partial",
+        "scope": "Documented performance keys; positions can be changed in MIDI preferences. The product manual does not state MIDI note numbers; numbers are inferred from UVI note naming and require verification in the instrument.",
+        "noteNaming": "Manual names C1–A1. MIDI numbers assume UVI numbering, where C-2 is MIDI 0; verify octave in the loaded instrument.",
+        "generalNotes": [
+          "These are performance triggers, not ordinary articulation selectors. Overlapping notes trigger legato."
+        ],
+        "source": {
+          "title": "Acousticsamples vwinds-clarinets user guide",
+          "location": "https://www.acousticsamples.net/product/112/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 36,
+                "name": "C1"
+              }
+            ],
+            "action": "Key noise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Velocity controls key-noise volume."
+          },
+          {
+            "notes": [
+              {
+                "number": 37,
+                "name": "C#1"
+              }
+            ],
+            "action": "Fall",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a fall from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 39,
+                "name": "D#1"
+              }
+            ],
+            "action": "Rise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a rise from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 40,
+                "name": "E1"
+              }
+            ],
+            "action": "Repeat / tonguing",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Repeat the current note for tonguing."
+          },
+          {
+            "notes": [
+              {
+                "number": 41,
+                "name": "F1"
+              }
+            ],
+            "action": "Bend down",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Bend down half a semitone."
+          },
+          {
+            "notes": [
+              {
+                "number": 42,
+                "name": "F#1"
+              }
+            ],
+            "action": "Bend up",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Bend up half a semitone."
+          },
+          {
+            "notes": [
+              {
+                "number": 45,
+                "name": "A1"
+              }
+            ],
+            "action": "Breath noise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Velocity controls breath volume; flutes also respond to modulation."
+          }
+        ]
       }
     ]
   },
@@ -5429,6 +6643,155 @@
         "articulationId": "performance",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "2.0",
+        "completeness": "partial",
+        "scope": "Documented defaults and selectable inputs; controller assignments can be changed. Individual patches not independently tested.",
+        "generalNotes": [
+          "Note velocity can shape sustain and legato attacks and can optionally control airflow. Overlapping notes trigger legato.",
+          "Vibrato, glide duration and flutter can be controlled with assignable inputs; the guide does not state their default CC numbers.",
+          "MPE and wind controllers are supported; select the controller type in MIDI preferences."
+        ],
+        "source": {
+          "title": "Acousticsamples vwinds-clarinets user guide",
+          "location": "https://www.acousticsamples.net/product/112/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Default modulation-wheel assignment; zero airflow produces no sound. Reassignable."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 2
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Optional assignment for breath controllers, not the default."
+          },
+          {
+            "input": {
+              "type": "pitchBend"
+            },
+            "parameter": "Pitch bend",
+            "sourcePage": 1,
+            "notes": "Normal or advanced bend, adjustable range 1–3 semitones. Can alternatively be assigned to airflow or vibrato."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "2.0",
+        "completeness": "partial",
+        "scope": "Documented performance keys; positions can be changed in MIDI preferences. The product manual does not state MIDI note numbers; numbers are inferred from UVI note naming and require verification in the instrument.",
+        "noteNaming": "Manual names C1–A1. MIDI numbers assume UVI numbering, where C-2 is MIDI 0; verify octave in the loaded instrument.",
+        "generalNotes": [
+          "These are performance triggers, not ordinary articulation selectors. Overlapping notes trigger legato."
+        ],
+        "source": {
+          "title": "Acousticsamples vwinds-clarinets user guide",
+          "location": "https://www.acousticsamples.net/product/112/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 36,
+                "name": "C1"
+              }
+            ],
+            "action": "Key noise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Velocity controls key-noise volume."
+          },
+          {
+            "notes": [
+              {
+                "number": 37,
+                "name": "C#1"
+              }
+            ],
+            "action": "Fall",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a fall from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 39,
+                "name": "D#1"
+              }
+            ],
+            "action": "Rise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a rise from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 40,
+                "name": "E1"
+              }
+            ],
+            "action": "Repeat / tonguing",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Repeat the current note for tonguing."
+          },
+          {
+            "notes": [
+              {
+                "number": 41,
+                "name": "F1"
+              }
+            ],
+            "action": "Bend down",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Bend down half a semitone."
+          },
+          {
+            "notes": [
+              {
+                "number": 42,
+                "name": "F#1"
+              }
+            ],
+            "action": "Bend up",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Bend up half a semitone."
+          },
+          {
+            "notes": [
+              {
+                "number": 45,
+                "name": "A1"
+              }
+            ],
+            "action": "Breath noise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Velocity controls breath volume; flutes also respond to modulation."
+          }
+        ]
+      }
     ]
   },
   {
@@ -5439,6 +6802,167 @@
       {
         "articulationId": "performance",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "2.0",
+        "completeness": "partial",
+        "scope": "Documented defaults and selectable inputs; controller assignments can be changed. Individual patches not independently tested.",
+        "generalNotes": [
+          "Note velocity can shape sustain and legato attacks and can optionally control airflow. Overlapping notes trigger legato.",
+          "Vibrato, glide duration and flutter can be controlled with assignable inputs; the guide does not state their default CC numbers.",
+          "MPE and wind controllers are supported; select the controller type in MIDI preferences."
+        ],
+        "source": {
+          "title": "Acousticsamples vwinds-double-reeds user guide",
+          "location": "https://www.acousticsamples.net/product/107/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Default modulation-wheel assignment; zero airflow produces no sound. Reassignable."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 2
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Optional assignment for breath controllers, not the default."
+          },
+          {
+            "input": {
+              "type": "pitchBend"
+            },
+            "parameter": "Pitch bend",
+            "sourcePage": 1,
+            "notes": "Normal or advanced bend, adjustable range 1–3 semitones. Can alternatively be assigned to airflow or vibrato."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "2.0",
+        "completeness": "partial",
+        "scope": "Documented performance keys; positions can be changed in MIDI preferences. The product manual does not state MIDI note numbers; numbers are inferred from UVI note naming and require verification in the instrument.",
+        "noteNaming": "Manual names C1–A1. MIDI numbers assume UVI numbering, where C-2 is MIDI 0; verify octave in the loaded instrument.",
+        "generalNotes": [
+          "These are performance triggers, not ordinary articulation selectors. Overlapping notes trigger legato."
+        ],
+        "source": {
+          "title": "Acousticsamples vwinds-double-reeds user guide",
+          "location": "https://www.acousticsamples.net/product/107/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 36,
+                "name": "C1"
+              }
+            ],
+            "action": "Key noise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Velocity controls key-noise volume."
+          },
+          {
+            "notes": [
+              {
+                "number": 37,
+                "name": "C#1"
+              }
+            ],
+            "action": "Fall",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a fall from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 38,
+                "name": "D1"
+              }
+            ],
+            "action": "Tongued legato",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Transforms real legato transitions into tongued legato; documented for version 2."
+          },
+          {
+            "notes": [
+              {
+                "number": 39,
+                "name": "D#1"
+              }
+            ],
+            "action": "Rise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a rise from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 40,
+                "name": "E1"
+              }
+            ],
+            "action": "Repeat / tonguing",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Repeat the current note for tonguing."
+          },
+          {
+            "notes": [
+              {
+                "number": 41,
+                "name": "F1"
+              }
+            ],
+            "action": "Bend down",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Bend down half a semitone."
+          },
+          {
+            "notes": [
+              {
+                "number": 42,
+                "name": "F#1"
+              }
+            ],
+            "action": "Bend up",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Bend up half a semitone."
+          },
+          {
+            "notes": [
+              {
+                "number": 45,
+                "name": "A1"
+              }
+            ],
+            "action": "Breath noise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Velocity controls breath volume; flutes also respond to modulation."
+          }
+        ]
       }
     ]
   },
@@ -5451,6 +6975,167 @@
         "articulationId": "performance",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "2.0",
+        "completeness": "partial",
+        "scope": "Documented defaults and selectable inputs; controller assignments can be changed. Individual patches not independently tested.",
+        "generalNotes": [
+          "Note velocity can shape sustain and legato attacks and can optionally control airflow. Overlapping notes trigger legato.",
+          "Vibrato, glide duration and flutter can be controlled with assignable inputs; the guide does not state their default CC numbers.",
+          "MPE and wind controllers are supported; select the controller type in MIDI preferences."
+        ],
+        "source": {
+          "title": "Acousticsamples vwinds-double-reeds user guide",
+          "location": "https://www.acousticsamples.net/product/107/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Default modulation-wheel assignment; zero airflow produces no sound. Reassignable."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 2
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Optional assignment for breath controllers, not the default."
+          },
+          {
+            "input": {
+              "type": "pitchBend"
+            },
+            "parameter": "Pitch bend",
+            "sourcePage": 1,
+            "notes": "Normal or advanced bend, adjustable range 1–3 semitones. Can alternatively be assigned to airflow or vibrato."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "2.0",
+        "completeness": "partial",
+        "scope": "Documented performance keys; positions can be changed in MIDI preferences. The product manual does not state MIDI note numbers; numbers are inferred from UVI note naming and require verification in the instrument.",
+        "noteNaming": "Manual names C1–A1. MIDI numbers assume UVI numbering, where C-2 is MIDI 0; verify octave in the loaded instrument.",
+        "generalNotes": [
+          "These are performance triggers, not ordinary articulation selectors. Overlapping notes trigger legato."
+        ],
+        "source": {
+          "title": "Acousticsamples vwinds-double-reeds user guide",
+          "location": "https://www.acousticsamples.net/product/107/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 36,
+                "name": "C1"
+              }
+            ],
+            "action": "Key noise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Velocity controls key-noise volume."
+          },
+          {
+            "notes": [
+              {
+                "number": 37,
+                "name": "C#1"
+              }
+            ],
+            "action": "Fall",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a fall from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 38,
+                "name": "D1"
+              }
+            ],
+            "action": "Tongued legato",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Transforms real legato transitions into tongued legato; documented for version 2."
+          },
+          {
+            "notes": [
+              {
+                "number": 39,
+                "name": "D#1"
+              }
+            ],
+            "action": "Rise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a rise from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 40,
+                "name": "E1"
+              }
+            ],
+            "action": "Repeat / tonguing",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Repeat the current note for tonguing."
+          },
+          {
+            "notes": [
+              {
+                "number": 41,
+                "name": "F1"
+              }
+            ],
+            "action": "Bend down",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Bend down half a semitone."
+          },
+          {
+            "notes": [
+              {
+                "number": 42,
+                "name": "F#1"
+              }
+            ],
+            "action": "Bend up",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Bend up half a semitone."
+          },
+          {
+            "notes": [
+              {
+                "number": 45,
+                "name": "A1"
+              }
+            ],
+            "action": "Breath noise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Velocity controls breath volume; flutes also respond to modulation."
+          }
+        ]
+      }
     ]
   },
   {
@@ -5461,6 +7146,167 @@
       {
         "articulationId": "performance",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "2.0",
+        "completeness": "partial",
+        "scope": "Documented defaults and selectable inputs; controller assignments can be changed. Individual patches not independently tested.",
+        "generalNotes": [
+          "Note velocity can shape sustain and legato attacks and can optionally control airflow. Overlapping notes trigger legato.",
+          "Vibrato, glide duration and flutter can be controlled with assignable inputs; the guide does not state their default CC numbers.",
+          "MPE and wind controllers are supported; select the controller type in MIDI preferences."
+        ],
+        "source": {
+          "title": "Acousticsamples vwinds-double-reeds user guide",
+          "location": "https://www.acousticsamples.net/product/107/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Default modulation-wheel assignment; zero airflow produces no sound. Reassignable."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 2
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Optional assignment for breath controllers, not the default."
+          },
+          {
+            "input": {
+              "type": "pitchBend"
+            },
+            "parameter": "Pitch bend",
+            "sourcePage": 1,
+            "notes": "Normal or advanced bend, adjustable range 1–3 semitones. Can alternatively be assigned to airflow or vibrato."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "2.0",
+        "completeness": "partial",
+        "scope": "Documented performance keys; positions can be changed in MIDI preferences. The product manual does not state MIDI note numbers; numbers are inferred from UVI note naming and require verification in the instrument.",
+        "noteNaming": "Manual names C1–A1. MIDI numbers assume UVI numbering, where C-2 is MIDI 0; verify octave in the loaded instrument.",
+        "generalNotes": [
+          "These are performance triggers, not ordinary articulation selectors. Overlapping notes trigger legato."
+        ],
+        "source": {
+          "title": "Acousticsamples vwinds-double-reeds user guide",
+          "location": "https://www.acousticsamples.net/product/107/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 36,
+                "name": "C1"
+              }
+            ],
+            "action": "Key noise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Velocity controls key-noise volume."
+          },
+          {
+            "notes": [
+              {
+                "number": 37,
+                "name": "C#1"
+              }
+            ],
+            "action": "Fall",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a fall from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 38,
+                "name": "D1"
+              }
+            ],
+            "action": "Tongued legato",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Transforms real legato transitions into tongued legato; documented for version 2."
+          },
+          {
+            "notes": [
+              {
+                "number": 39,
+                "name": "D#1"
+              }
+            ],
+            "action": "Rise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a rise from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 40,
+                "name": "E1"
+              }
+            ],
+            "action": "Repeat / tonguing",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Repeat the current note for tonguing."
+          },
+          {
+            "notes": [
+              {
+                "number": 41,
+                "name": "F1"
+              }
+            ],
+            "action": "Bend down",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Bend down half a semitone."
+          },
+          {
+            "notes": [
+              {
+                "number": 42,
+                "name": "F#1"
+              }
+            ],
+            "action": "Bend up",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Bend up half a semitone."
+          },
+          {
+            "notes": [
+              {
+                "number": 45,
+                "name": "A1"
+              }
+            ],
+            "action": "Breath noise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Velocity controls breath volume; flutes also respond to modulation."
+          }
+        ]
       }
     ]
   },
@@ -5473,6 +7319,167 @@
         "articulationId": "performance",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "2.0",
+        "completeness": "partial",
+        "scope": "Documented defaults and selectable inputs; controller assignments can be changed. Individual patches not independently tested.",
+        "generalNotes": [
+          "Note velocity can shape sustain and legato attacks and can optionally control airflow. Overlapping notes trigger legato.",
+          "Vibrato, glide duration and flutter can be controlled with assignable inputs; the guide does not state their default CC numbers.",
+          "MPE and wind controllers are supported; select the controller type in MIDI preferences."
+        ],
+        "source": {
+          "title": "Acousticsamples vwinds-double-reeds user guide",
+          "location": "https://www.acousticsamples.net/product/107/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Default modulation-wheel assignment; zero airflow produces no sound. Reassignable."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 2
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Optional assignment for breath controllers, not the default."
+          },
+          {
+            "input": {
+              "type": "pitchBend"
+            },
+            "parameter": "Pitch bend",
+            "sourcePage": 1,
+            "notes": "Normal or advanced bend, adjustable range 1–3 semitones. Can alternatively be assigned to airflow or vibrato."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "2.0",
+        "completeness": "partial",
+        "scope": "Documented performance keys; positions can be changed in MIDI preferences. The product manual does not state MIDI note numbers; numbers are inferred from UVI note naming and require verification in the instrument.",
+        "noteNaming": "Manual names C1–A1. MIDI numbers assume UVI numbering, where C-2 is MIDI 0; verify octave in the loaded instrument.",
+        "generalNotes": [
+          "These are performance triggers, not ordinary articulation selectors. Overlapping notes trigger legato."
+        ],
+        "source": {
+          "title": "Acousticsamples vwinds-double-reeds user guide",
+          "location": "https://www.acousticsamples.net/product/107/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 36,
+                "name": "C1"
+              }
+            ],
+            "action": "Key noise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Velocity controls key-noise volume."
+          },
+          {
+            "notes": [
+              {
+                "number": 37,
+                "name": "C#1"
+              }
+            ],
+            "action": "Fall",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a fall from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 38,
+                "name": "D1"
+              }
+            ],
+            "action": "Tongued legato",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Transforms real legato transitions into tongued legato; documented for version 2."
+          },
+          {
+            "notes": [
+              {
+                "number": 39,
+                "name": "D#1"
+              }
+            ],
+            "action": "Rise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a rise from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 40,
+                "name": "E1"
+              }
+            ],
+            "action": "Repeat / tonguing",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Repeat the current note for tonguing."
+          },
+          {
+            "notes": [
+              {
+                "number": 41,
+                "name": "F1"
+              }
+            ],
+            "action": "Bend down",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Bend down half a semitone."
+          },
+          {
+            "notes": [
+              {
+                "number": 42,
+                "name": "F#1"
+              }
+            ],
+            "action": "Bend up",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Bend up half a semitone."
+          },
+          {
+            "notes": [
+              {
+                "number": 45,
+                "name": "A1"
+              }
+            ],
+            "action": "Breath noise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Velocity controls breath volume; flutes also respond to modulation."
+          }
+        ]
+      }
     ]
   },
   {
@@ -5483,6 +7490,155 @@
       {
         "articulationId": "performance",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "current",
+        "completeness": "partial",
+        "scope": "Documented defaults and selectable inputs; controller assignments can be changed. Individual patches not independently tested.",
+        "generalNotes": [
+          "Note velocity can shape sustain and legato attacks and can optionally control airflow. Overlapping notes trigger legato.",
+          "Vibrato, glide duration and flutter can be controlled with assignable inputs; the guide does not state their default CC numbers.",
+          "MPE and wind controllers are supported; select the controller type in MIDI preferences."
+        ],
+        "source": {
+          "title": "Acousticsamples vwinds-flutes user guide",
+          "location": "https://www.acousticsamples.net/product/119/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Default modulation-wheel assignment; zero airflow produces no sound. Reassignable."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 2
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Optional assignment for breath controllers, not the default."
+          },
+          {
+            "input": {
+              "type": "pitchBend"
+            },
+            "parameter": "Pitch bend",
+            "sourcePage": 1,
+            "notes": "Normal or advanced bend, adjustable range 1–3 semitones. Can alternatively be assigned to airflow or vibrato."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "current",
+        "completeness": "partial",
+        "scope": "Documented performance keys; positions can be changed in MIDI preferences. The product manual does not state MIDI note numbers; numbers are inferred from UVI note naming and require verification in the instrument.",
+        "noteNaming": "Manual names C1–A1. MIDI numbers assume UVI numbering, where C-2 is MIDI 0; verify octave in the loaded instrument.",
+        "generalNotes": [
+          "These are performance triggers, not ordinary articulation selectors. Overlapping notes trigger legato."
+        ],
+        "source": {
+          "title": "Acousticsamples vwinds-flutes user guide",
+          "location": "https://www.acousticsamples.net/product/119/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 36,
+                "name": "C1"
+              }
+            ],
+            "action": "Key noise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Velocity controls key-noise volume."
+          },
+          {
+            "notes": [
+              {
+                "number": 37,
+                "name": "C#1"
+              }
+            ],
+            "action": "Fall",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a fall from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 39,
+                "name": "D#1"
+              }
+            ],
+            "action": "Rise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a rise from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 40,
+                "name": "E1"
+              }
+            ],
+            "action": "Repeat / tonguing",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Repeat the current note for tonguing."
+          },
+          {
+            "notes": [
+              {
+                "number": 41,
+                "name": "F1"
+              }
+            ],
+            "action": "Bend down",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Bend down half a semitone."
+          },
+          {
+            "notes": [
+              {
+                "number": 42,
+                "name": "F#1"
+              }
+            ],
+            "action": "Bend up",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Bend up half a semitone."
+          },
+          {
+            "notes": [
+              {
+                "number": 45,
+                "name": "A1"
+              }
+            ],
+            "action": "Breath noise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Velocity controls breath volume; flutes also respond to modulation."
+          }
+        ]
       }
     ]
   },
@@ -5495,6 +7651,155 @@
         "articulationId": "performance",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "current",
+        "completeness": "partial",
+        "scope": "Documented defaults and selectable inputs; controller assignments can be changed. Individual patches not independently tested.",
+        "generalNotes": [
+          "Note velocity can shape sustain and legato attacks and can optionally control airflow. Overlapping notes trigger legato.",
+          "Vibrato, glide duration and flutter can be controlled with assignable inputs; the guide does not state their default CC numbers.",
+          "MPE and wind controllers are supported; select the controller type in MIDI preferences."
+        ],
+        "source": {
+          "title": "Acousticsamples vwinds-flutes user guide",
+          "location": "https://www.acousticsamples.net/product/119/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Default modulation-wheel assignment; zero airflow produces no sound. Reassignable."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 2
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Optional assignment for breath controllers, not the default."
+          },
+          {
+            "input": {
+              "type": "pitchBend"
+            },
+            "parameter": "Pitch bend",
+            "sourcePage": 1,
+            "notes": "Normal or advanced bend, adjustable range 1–3 semitones. Can alternatively be assigned to airflow or vibrato."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "current",
+        "completeness": "partial",
+        "scope": "Documented performance keys; positions can be changed in MIDI preferences. The product manual does not state MIDI note numbers; numbers are inferred from UVI note naming and require verification in the instrument.",
+        "noteNaming": "Manual names C1–A1. MIDI numbers assume UVI numbering, where C-2 is MIDI 0; verify octave in the loaded instrument.",
+        "generalNotes": [
+          "These are performance triggers, not ordinary articulation selectors. Overlapping notes trigger legato."
+        ],
+        "source": {
+          "title": "Acousticsamples vwinds-flutes user guide",
+          "location": "https://www.acousticsamples.net/product/119/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 36,
+                "name": "C1"
+              }
+            ],
+            "action": "Key noise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Velocity controls key-noise volume."
+          },
+          {
+            "notes": [
+              {
+                "number": 37,
+                "name": "C#1"
+              }
+            ],
+            "action": "Fall",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a fall from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 39,
+                "name": "D#1"
+              }
+            ],
+            "action": "Rise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a rise from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 40,
+                "name": "E1"
+              }
+            ],
+            "action": "Repeat / tonguing",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Repeat the current note for tonguing."
+          },
+          {
+            "notes": [
+              {
+                "number": 41,
+                "name": "F1"
+              }
+            ],
+            "action": "Bend down",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Bend down half a semitone."
+          },
+          {
+            "notes": [
+              {
+                "number": 42,
+                "name": "F#1"
+              }
+            ],
+            "action": "Bend up",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Bend up half a semitone."
+          },
+          {
+            "notes": [
+              {
+                "number": 45,
+                "name": "A1"
+              }
+            ],
+            "action": "Breath noise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Velocity controls breath volume; flutes also respond to modulation."
+          }
+        ]
+      }
     ]
   },
   {
@@ -5505,6 +7810,155 @@
       {
         "articulationId": "performance",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "current",
+        "completeness": "partial",
+        "scope": "Documented defaults and selectable inputs; controller assignments can be changed. Individual patches not independently tested.",
+        "generalNotes": [
+          "Note velocity can shape sustain and legato attacks and can optionally control airflow. Overlapping notes trigger legato.",
+          "Vibrato, glide duration and flutter can be controlled with assignable inputs; the guide does not state their default CC numbers.",
+          "MPE and wind controllers are supported; select the controller type in MIDI preferences."
+        ],
+        "source": {
+          "title": "Acousticsamples vwinds-flutes user guide",
+          "location": "https://www.acousticsamples.net/product/119/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Default modulation-wheel assignment; zero airflow produces no sound. Reassignable."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 2
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Optional assignment for breath controllers, not the default."
+          },
+          {
+            "input": {
+              "type": "pitchBend"
+            },
+            "parameter": "Pitch bend",
+            "sourcePage": 1,
+            "notes": "Normal or advanced bend, adjustable range 1–3 semitones. Can alternatively be assigned to airflow or vibrato."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "current",
+        "completeness": "partial",
+        "scope": "Documented performance keys; positions can be changed in MIDI preferences. The product manual does not state MIDI note numbers; numbers are inferred from UVI note naming and require verification in the instrument.",
+        "noteNaming": "Manual names C1–A1. MIDI numbers assume UVI numbering, where C-2 is MIDI 0; verify octave in the loaded instrument.",
+        "generalNotes": [
+          "These are performance triggers, not ordinary articulation selectors. Overlapping notes trigger legato."
+        ],
+        "source": {
+          "title": "Acousticsamples vwinds-flutes user guide",
+          "location": "https://www.acousticsamples.net/product/119/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 36,
+                "name": "C1"
+              }
+            ],
+            "action": "Key noise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Velocity controls key-noise volume."
+          },
+          {
+            "notes": [
+              {
+                "number": 37,
+                "name": "C#1"
+              }
+            ],
+            "action": "Fall",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a fall from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 39,
+                "name": "D#1"
+              }
+            ],
+            "action": "Rise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a rise from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 40,
+                "name": "E1"
+              }
+            ],
+            "action": "Repeat / tonguing",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Repeat the current note for tonguing."
+          },
+          {
+            "notes": [
+              {
+                "number": 41,
+                "name": "F1"
+              }
+            ],
+            "action": "Bend down",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Bend down half a semitone."
+          },
+          {
+            "notes": [
+              {
+                "number": 42,
+                "name": "F#1"
+              }
+            ],
+            "action": "Bend up",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Bend up half a semitone."
+          },
+          {
+            "notes": [
+              {
+                "number": 45,
+                "name": "A1"
+              }
+            ],
+            "action": "Breath noise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Velocity controls breath volume; flutes also respond to modulation."
+          }
+        ]
       }
     ]
   },
@@ -5517,6 +7971,155 @@
         "articulationId": "performance",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "current",
+        "completeness": "partial",
+        "scope": "Documented defaults and selectable inputs; controller assignments can be changed. Individual patches not independently tested.",
+        "generalNotes": [
+          "Note velocity can shape sustain and legato attacks and can optionally control airflow. Overlapping notes trigger legato.",
+          "Vibrato, glide duration and flutter can be controlled with assignable inputs; the guide does not state their default CC numbers.",
+          "MPE and wind controllers are supported; select the controller type in MIDI preferences."
+        ],
+        "source": {
+          "title": "Acousticsamples vwinds-flutes user guide",
+          "location": "https://www.acousticsamples.net/product/119/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Default modulation-wheel assignment; zero airflow produces no sound. Reassignable."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 2
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Optional assignment for breath controllers, not the default."
+          },
+          {
+            "input": {
+              "type": "pitchBend"
+            },
+            "parameter": "Pitch bend",
+            "sourcePage": 1,
+            "notes": "Normal or advanced bend, adjustable range 1–3 semitones. Can alternatively be assigned to airflow or vibrato."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "current",
+        "completeness": "partial",
+        "scope": "Documented performance keys; positions can be changed in MIDI preferences. The product manual does not state MIDI note numbers; numbers are inferred from UVI note naming and require verification in the instrument.",
+        "noteNaming": "Manual names C1–A1. MIDI numbers assume UVI numbering, where C-2 is MIDI 0; verify octave in the loaded instrument.",
+        "generalNotes": [
+          "These are performance triggers, not ordinary articulation selectors. Overlapping notes trigger legato."
+        ],
+        "source": {
+          "title": "Acousticsamples vwinds-flutes user guide",
+          "location": "https://www.acousticsamples.net/product/119/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 36,
+                "name": "C1"
+              }
+            ],
+            "action": "Key noise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Velocity controls key-noise volume."
+          },
+          {
+            "notes": [
+              {
+                "number": 37,
+                "name": "C#1"
+              }
+            ],
+            "action": "Fall",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a fall from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 39,
+                "name": "D#1"
+              }
+            ],
+            "action": "Rise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a rise from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 40,
+                "name": "E1"
+              }
+            ],
+            "action": "Repeat / tonguing",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Repeat the current note for tonguing."
+          },
+          {
+            "notes": [
+              {
+                "number": 41,
+                "name": "F1"
+              }
+            ],
+            "action": "Bend down",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Bend down half a semitone."
+          },
+          {
+            "notes": [
+              {
+                "number": 42,
+                "name": "F#1"
+              }
+            ],
+            "action": "Bend up",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Bend up half a semitone."
+          },
+          {
+            "notes": [
+              {
+                "number": 45,
+                "name": "A1"
+              }
+            ],
+            "action": "Breath noise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Velocity controls breath volume; flutes also respond to modulation."
+          }
+        ]
+      }
     ]
   },
   {
@@ -5527,6 +8130,155 @@
       {
         "articulationId": "performance",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "current",
+        "completeness": "partial",
+        "scope": "Documented defaults and selectable inputs; controller assignments can be changed. Individual patches not independently tested.",
+        "generalNotes": [
+          "Note velocity can shape sustain and legato attacks and can optionally control airflow. Overlapping notes trigger legato.",
+          "Vibrato, glide duration and flutter can be controlled with assignable inputs; the guide does not state their default CC numbers.",
+          "MPE and wind controllers are supported; select the controller type in MIDI preferences."
+        ],
+        "source": {
+          "title": "Acousticsamples vwinds-flutes user guide",
+          "location": "https://www.acousticsamples.net/product/119/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Default modulation-wheel assignment; zero airflow produces no sound. Reassignable."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 2
+            },
+            "parameter": "Airflow / dynamics",
+            "sourcePage": 1,
+            "notes": "Optional assignment for breath controllers, not the default."
+          },
+          {
+            "input": {
+              "type": "pitchBend"
+            },
+            "parameter": "Pitch bend",
+            "sourcePage": 1,
+            "notes": "Normal or advanced bend, adjustable range 1–3 semitones. Can alternatively be assigned to airflow or vibrato."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "current",
+        "completeness": "partial",
+        "scope": "Documented performance keys; positions can be changed in MIDI preferences. The product manual does not state MIDI note numbers; numbers are inferred from UVI note naming and require verification in the instrument.",
+        "noteNaming": "Manual names C1–A1. MIDI numbers assume UVI numbering, where C-2 is MIDI 0; verify octave in the loaded instrument.",
+        "generalNotes": [
+          "These are performance triggers, not ordinary articulation selectors. Overlapping notes trigger legato."
+        ],
+        "source": {
+          "title": "Acousticsamples vwinds-flutes user guide",
+          "location": "https://www.acousticsamples.net/product/119/manual",
+          "access": "Official online manual",
+          "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 36,
+                "name": "C1"
+              }
+            ],
+            "action": "Key noise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Velocity controls key-noise volume."
+          },
+          {
+            "notes": [
+              {
+                "number": 37,
+                "name": "C#1"
+              }
+            ],
+            "action": "Fall",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a fall from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 39,
+                "name": "D#1"
+              }
+            ],
+            "action": "Rise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Trigger a rise from the current note."
+          },
+          {
+            "notes": [
+              {
+                "number": 40,
+                "name": "E1"
+              }
+            ],
+            "action": "Repeat / tonguing",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Repeat the current note for tonguing."
+          },
+          {
+            "notes": [
+              {
+                "number": 41,
+                "name": "F1"
+              }
+            ],
+            "action": "Bend down",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Bend down half a semitone."
+          },
+          {
+            "notes": [
+              {
+                "number": 42,
+                "name": "F#1"
+              }
+            ],
+            "action": "Bend up",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Bend up half a semitone."
+          },
+          {
+            "notes": [
+              {
+                "number": 45,
+                "name": "A1"
+              }
+            ],
+            "action": "Breath noise",
+            "group": "performance",
+            "sourcePage": 1,
+            "description": "Velocity controls breath volume; flutes also respond to modulation."
+          }
+        ]
       }
     ]
   },

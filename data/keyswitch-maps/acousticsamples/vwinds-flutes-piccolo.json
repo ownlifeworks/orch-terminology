@@ -1,0 +1,104 @@
+{
+  "vendorId": "acousticsamples",
+  "libraryId": "vwinds-flutes",
+  "instrumentId": "piccolo",
+  "productVersion": "current",
+  "completeness": "partial",
+  "scope": "Documented performance keys; positions can be changed in MIDI preferences. The product manual does not state MIDI note numbers; numbers are inferred from UVI note naming and require verification in the instrument.",
+  "noteNaming": "Manual names C1–A1. MIDI numbers assume UVI numbering, where C-2 is MIDI 0; verify octave in the loaded instrument.",
+  "generalNotes": [
+    "These are performance triggers, not ordinary articulation selectors. Overlapping notes trigger legato."
+  ],
+  "source": {
+    "title": "Acousticsamples vwinds-flutes user guide",
+    "location": "https://www.acousticsamples.net/product/119/manual",
+    "access": "Official online manual",
+    "pages": "Single-page online guide; sourcePage 1 denotes the web page."
+  },
+  "mappings": [
+    {
+      "notes": [
+        {
+          "number": 36,
+          "name": "C1"
+        }
+      ],
+      "action": "Key noise",
+      "group": "performance",
+      "sourcePage": 1,
+      "description": "Velocity controls key-noise volume."
+    },
+    {
+      "notes": [
+        {
+          "number": 37,
+          "name": "C#1"
+        }
+      ],
+      "action": "Fall",
+      "group": "performance",
+      "sourcePage": 1,
+      "description": "Trigger a fall from the current note."
+    },
+    {
+      "notes": [
+        {
+          "number": 39,
+          "name": "D#1"
+        }
+      ],
+      "action": "Rise",
+      "group": "performance",
+      "sourcePage": 1,
+      "description": "Trigger a rise from the current note."
+    },
+    {
+      "notes": [
+        {
+          "number": 40,
+          "name": "E1"
+        }
+      ],
+      "action": "Repeat / tonguing",
+      "group": "performance",
+      "sourcePage": 1,
+      "description": "Repeat the current note for tonguing."
+    },
+    {
+      "notes": [
+        {
+          "number": 41,
+          "name": "F1"
+        }
+      ],
+      "action": "Bend down",
+      "group": "performance",
+      "sourcePage": 1,
+      "description": "Bend down half a semitone."
+    },
+    {
+      "notes": [
+        {
+          "number": 42,
+          "name": "F#1"
+        }
+      ],
+      "action": "Bend up",
+      "group": "performance",
+      "sourcePage": 1,
+      "description": "Bend up half a semitone."
+    },
+    {
+      "notes": [
+        {
+          "number": 45,
+          "name": "A1"
+        }
+      ],
+      "action": "Breath noise",
+      "group": "performance",
+      "sourcePage": 1,
+      "description": "Velocity controls breath volume; flutes also respond to modulation."
+    }
+  ]
+}
