@@ -1,0 +1,25 @@
+{
+  "vendorId": "audio-imperia",
+  "libraryId": "solo",
+  "instrumentId": "flute",
+  "productVersion": "unspecified",
+  "completeness": "partial",
+  "scope": "Library-wide behavior described in review; applies to long and legato articulations, not a claim about all controls or patches. Product version and individual factory patches have not been independently verified.",
+  "source": {
+    "title": "Sound On Sound: Audio Imperia Solo review",
+    "location": "https://www.soundonsound.com/reviews/audio-imperia-solo",
+    "access": "Public source",
+    "pages": "Single web page"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Long-note dynamics / volume",
+      "sourcePage": 1,
+      "notes": "Mod wheel controls legato and sustain volume. Legato recordings use one dynamic layer; this is not a crossfade between multiple recorded legato dynamics. Short notes use playing-note velocity."
+    }
+  ]
+}

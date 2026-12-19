@@ -1,0 +1,25 @@
+{
+  "vendorId": "audio-imperia",
+  "libraryId": "jaeger",
+  "instrumentId": "horns-a6",
+  "productVersion": "unspecified",
+  "completeness": "partial",
+  "scope": "Pyramid manual describes general tonal patch controls. sourcePage 1 denotes the online source; see research note for section reference. Product version and individual factory patches have not been independently verified.",
+  "source": {
+    "title": "Audio Imperia Jaeger Pyramid manual",
+    "location": "https://help.audioimperia.com/wp-content/uploads/2022/11/Legacy_Manuals_Jaeger_Manual.pdf",
+    "access": "Public source",
+    "pages": "Single web page"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Long-note dynamics",
+      "sourcePage": 1,
+      "notes": "The manual describes the mod wheel for long dynamics and velocity for shorts. Applicable behavior depends on articulation and patch; controls can be remapped."
+    }
+  ]
+}

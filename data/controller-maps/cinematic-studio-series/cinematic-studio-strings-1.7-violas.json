@@ -1,0 +1,52 @@
+{
+  "vendorId": "cinematic-studio-series",
+  "libraryId": "cinematic-studio-strings",
+  "instrumentId": "violas",
+  "productVersion": "1.7",
+  "completeness": "partial",
+  "scope": "Manual describes library-wide defaults; section patches have not been independently tested. Controls can be remapped. The manual refers to v1.7 features but does not state its own version. Page numbers are manual page numbers.",
+  "source": {
+    "title": "Cinematic Studio Strings User Manual (third-party copy)",
+    "location": "https://www.scribd.com/document/889442963/CSS-Manual",
+    "access": "Public third-party copy",
+    "pages": "Manual pages 3–8"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics / short-articulation selection",
+      "sourcePage": 3,
+      "notes": "Controls sustained dynamics; the staccato-family selector also defaults to CC1 (manual page 6). The selector can be remapped or unassigned."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 2
+      },
+      "parameter": "Vibrato crossfade",
+      "sourcePage": 5,
+      "notes": "Default vibrato control; zero accesses non-vibrato sustains. Assignment can be changed in Config."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 5
+      },
+      "parameter": "Portamento volume",
+      "sourcePage": 4,
+      "notes": "Controls portamento slide volume by default; assignment can be changed in Config. Portamento is triggered by low playing-note velocity."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 58
+      },
+      "parameter": "Articulation and function selection",
+      "sourcePage": 8,
+      "notes": "Default Key Switch CC, remappable in Config. Values: 0–5 sustain low-latency, 6–10 sustain expressive, 11–15 spiccato, 16–20 staccatissimo, 21–25 staccato, 26–30 sforzando, 31–35 pizzicato, 36–40 Bartok snap, 41–45 col legno, 46–50 trills, 51–55 harmonics, 56–60 tremolo, 61–65 measured tremolo, 66–70 marcato without overlay, 71–75 marcato with overlay, 76–80 legato on, 81–85 legato off, 86–90 con sordino on, 91–95 con sordino off. Patch-specific availability has not been verified."
+    }
+  ]
+}

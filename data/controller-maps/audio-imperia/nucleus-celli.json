@@ -1,0 +1,25 @@
+{
+  "vendorId": "audio-imperia",
+  "libraryId": "nucleus",
+  "instrumentId": "celli",
+  "productVersion": "unspecified",
+  "completeness": "partial",
+  "scope": "Review describes string and woodwind ensembles; applies to suitable sustain articulations only. Product version and individual factory patches have not been independently verified.",
+  "source": {
+    "title": "Sound On Sound: Audio Imperia Nucleus review",
+    "location": "https://www.soundonsound.com/reviews/audio-imperia-nucleus",
+    "access": "Public source",
+    "pages": "Single web page"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 21
+      },
+      "parameter": "Vibrato",
+      "sourcePage": 1,
+      "notes": "The review describes CC21 vibrato on string and woodwind section sustains. Availability in individual patches, other articulations and versions remains unverified."
+    }
+  ]
+}

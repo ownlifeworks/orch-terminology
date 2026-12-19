@@ -3,18 +3,77 @@
     "vendorId": "acousticsamples",
     "libraryId": "vbrass-french-horns",
     "instrumentId": "horn",
-    "articulations": [{ "articulationId": "performance", "variantIds": [] }]
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
   },
   {
     "vendorId": "acousticsamples",
     "libraryId": "vbrass-french-horns",
     "instrumentId": "triple-horn",
-    "articulations": [{ "articulationId": "performance", "variantIds": [] }]
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
   },
   {
     "vendorId": "acousticsamples",
     "libraryId": "vbrass-french-horns",
     "instrumentId": "wagner-tuba",
-    "articulations": [{ "articulationId": "performance", "variantIds": [] }]
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vbrass-french-horns",
+    "instrumentId": "horn-1",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vbrass-french-horns",
+    "instrumentId": "horn-2",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vbrass-french-horns",
+    "instrumentId": "horn-3",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vbrass-french-horns",
+    "instrumentId": "horn-4",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
   }
 ]

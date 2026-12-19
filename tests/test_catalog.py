@@ -62,6 +62,59 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(versions('bass-clarinet'), {'Professional (manual v2.0)'})
         self.assertEqual(versions('tuba'), {'Discover (manual v2.0)', 'Professional (manual v2.0)'})
 
+    def test_infinite_brass_numbered_players_retain_family_maps(self):
+        catalog, report = build_catalog_document(self.data_dir)
+        self.assertFalse(report.validation_errors)
+        entries = {e['instrumentId']: e for e in catalog if e['vendorId'] == 'aaron-venture' and e['libraryId'] == 'infinite-brass'}
+        families = {'trumpet': ('trumpet', 4), 'horn': ('horn', 6), 'bass-trumpet': ('bass-trumpet', 2),
+                    'tenor-trombone': ('trombone', 3), 'bass-trombone': ('bass-trombone', 3),
+                    'contrabass-trombone': ('contrabass-trombone', 3), 'cimbasso': ('cimbasso', 3),
+                    'euphonium': ('euphonium', 2)}
+        self.assertEqual(len(entries), 37)
+        for family, (prefix, count) in families.items():
+            for number in range(1, count + 1):
+                player = entries[f'{prefix}-{number}']
+                for field in ('controllerMaps', 'keyswitchMaps'):
+                    self.assertEqual(player[field][0]['mappings'], entries[family][field][0]['mappings'])
+        self.assertNotIn(31, {m['input'].get('number') for m in entries['trumpet-1']['controllerMaps'][0]['mappings']})
+        self.assertIn(31, {m['input'].get('number') for m in entries['trombone-1']['controllerMaps'][0]['mappings']})
+
+    def test_numbered_woodwinds_and_acousticsamples_players(self):
+        catalog, report = build_catalog_document(self.data_dir)
+        self.assertFalse(report.validation_errors)
+        entries = {(e['vendorId'], e['libraryId'], e['instrumentId']): e for e in catalog}
+        families = [
+            ('aaron-venture', 'infinite-woodwinds', 'flute', 'flute', 3),
+            ('aaron-venture', 'infinite-woodwinds', 'oboe', 'oboe', 3),
+            ('aaron-venture', 'infinite-woodwinds', 'clarinet', 'clarinet', 3),
+            ('aaron-venture', 'infinite-woodwinds', 'bassoon', 'bassoon', 3),
+            ('aaron-venture', 'infinite-woodwinds', 'soprano-saxophone', 'soprano-saxophone', 2),
+            ('aaron-venture', 'infinite-woodwinds', 'alto-saxophone', 'alto-saxophone', 2),
+            ('aaron-venture', 'infinite-woodwinds', 'tenor-saxophone', 'tenor-saxophone', 2),
+            ('aaron-venture', 'infinite-woodwinds', 'baritone-saxophone', 'baritone-saxophone', 2),
+            ('acousticsamples', 'vbrass-french-horns', 'horn', 'horn', 4),
+            ('acousticsamples', 'vhorns-brass-section', 'trumpet', 'trumpet', 2),
+            ('acousticsamples', 'vhorns-brass-section', 'flugelhorn', 'flugelhorn', 2),
+            ('acousticsamples', 'vhorns-brass-section', 'tenor-trombone', 'trombone', 2),
+            ('acousticsamples', 'vwinds-flutes', 'flute', 'flute', 2),
+            ('acousticsamples', 'vwinds-flutes', 'alto-flute', 'alto-flute', 2),
+            ('acousticsamples', 'vwinds-flutes', 'bass-flute', 'bass-flute', 2),
+            ('acousticsamples', 'vwinds-flutes', 'piccolo', 'piccolo', 2),
+            ('acousticsamples', 'vwinds-clarinets', 'clarinet', 'clarinet', 2),
+            ('acousticsamples', 'vwinds-clarinets', 'bass-clarinet', 'bass-clarinet', 2),
+            ('acousticsamples', 'vwinds-double-reeds', 'oboe', 'oboe', 3),
+            ('acousticsamples', 'vwinds-double-reeds', 'english-horn', 'english-horn', 2),
+            ('acousticsamples', 'vwinds-double-reeds', 'bassoon', 'bassoon', 2),
+        ]
+        for vendor, library, family, prefix, count in families:
+            base = entries[(vendor, library, family)]
+            for number in range(1, count + 1):
+                player = entries[(vendor, library, f'{prefix}-{number}')]
+                for field in ('controllerMaps', 'keyswitchMaps'):
+                    self.assertEqual(bool(player.get(field)), bool(base.get(field)))
+                    if field in base:
+                        self.assertEqual(player[field][0]['mappings'], base[field][0]['mappings'])
+
     def test_samplemodeling_brass_and_strings_map_coverage(self):
         catalog, report = build_catalog_document(self.data_dir)
         self.assertFalse(report.validation_errors)

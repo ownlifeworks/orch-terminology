@@ -1,0 +1,25 @@
+{
+  "vendorId": "cinematic-studio-series",
+  "libraryId": "cinematic-strings-2",
+  "instrumentId": "violas",
+  "productVersion": "2.0",
+  "completeness": "partial",
+  "scope": "Quickstart describes the five section patches; individual factory patches have not been independently tested. Assignments are configurable.",
+  "source": {
+    "title": "Cinematic Strings 2.0 Quickstart Guide (third-party copy)",
+    "location": "https://id.scribd.com/document/164008664/Cinematic-Strings-Quick-Star-00004611",
+    "access": "Public third-party copy",
+    "pages": "Single web page, Legato, chords and vibrato control section"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 2
+      },
+      "parameter": "Vibrato intensity",
+      "notes": "Default vibrato controller; may be changed in the advanced page.",
+      "sourcePage": 1
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "vendorId": "cinematic-studio-series",
+  "libraryId": "cinematic-studio-brass",
+  "instrumentId": "trombones-a2",
+  "productVersion": "unspecified",
+  "completeness": "partial",
+  "scope": "Library-wide documented defaults; product version is not identified in the available manual copy. Patch-specific behavior and availability have not been independently verified. Controls are remappable; page numbers are manual page numbers.",
+  "source": {
+    "title": "Cinematic Studio Brass User Manual (third-party copy)",
+    "location": "https://studylib.net/doc/27663549/csb-manual",
+    "access": "Public third-party copy",
+    "pages": "Manual pages 3–8"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics / short-articulation selection",
+      "sourcePage": 3,
+      "notes": "Controls sustained dynamics; the short-articulation selector also defaults to CC1 (manual page 6). Assignments can be changed."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 58
+      },
+      "parameter": "Articulation and function selection",
+      "sourcePage": 8,
+      "notes": "Default Key Switch CC, remappable in Config. 0–10 sustain; 11–15 repetitions; 16–20 staccatissimo; 21–25 staccato; 26–30 sforzando; 31–40 muted short notes; 41–45 rips; 46–50 trills; 51–55 flutter tongue; 56–60 muted long notes; 61–65 double tongue; 66–70 marcato without overlay; 71–75 marcato with overlay; 76–80 legato on; 81–85 legato off. The manual describes library-wide functions; availability in this patch has not been independently checked."
+    }
+  ]
+}

@@ -3,66 +3,407 @@
     "vendorId": "aaron-venture",
     "libraryId": "infinite-brass",
     "instrumentId": "cimbasso",
-    "articulations": [{ "articulationId": "performance", "variantIds": [] }]
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
   },
   {
     "vendorId": "aaron-venture",
     "libraryId": "infinite-brass",
     "instrumentId": "bass-trumpet",
-    "articulations": [{ "articulationId": "performance", "variantIds": [] }]
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
   },
   {
     "vendorId": "aaron-venture",
     "libraryId": "infinite-brass",
     "instrumentId": "bass-trombone",
-    "articulations": [{ "articulationId": "performance", "variantIds": [] }]
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
   },
   {
     "vendorId": "aaron-venture",
     "libraryId": "infinite-brass",
     "instrumentId": "contrabass-trombone",
-    "articulations": [{ "articulationId": "performance", "variantIds": [] }]
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
   },
   {
     "vendorId": "aaron-venture",
     "libraryId": "infinite-brass",
     "instrumentId": "contrabass-tuba",
-    "articulations": [{ "articulationId": "performance", "variantIds": [] }]
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
   },
   {
     "vendorId": "aaron-venture",
     "libraryId": "infinite-brass",
     "instrumentId": "euphonium",
-    "articulations": [{ "articulationId": "performance", "variantIds": [] }]
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
   },
   {
     "vendorId": "aaron-venture",
     "libraryId": "infinite-brass",
     "instrumentId": "horn",
-    "articulations": [{ "articulationId": "performance", "variantIds": [] }]
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
   },
   {
     "vendorId": "aaron-venture",
     "libraryId": "infinite-brass",
     "instrumentId": "piccolo-trumpet",
-    "articulations": [{ "articulationId": "performance", "variantIds": [] }]
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
   },
   {
     "vendorId": "aaron-venture",
     "libraryId": "infinite-brass",
     "instrumentId": "tenor-trombone",
-    "articulations": [{ "articulationId": "performance", "variantIds": [] }]
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
   },
   {
     "vendorId": "aaron-venture",
     "libraryId": "infinite-brass",
     "instrumentId": "trumpet",
-    "articulations": [{ "articulationId": "performance", "variantIds": [] }]
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
   },
   {
     "vendorId": "aaron-venture",
     "libraryId": "infinite-brass",
     "instrumentId": "tuba",
-    "articulations": [{ "articulationId": "performance", "variantIds": [] }]
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "aaron-venture",
+    "libraryId": "infinite-brass",
+    "instrumentId": "trumpet-1",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "aaron-venture",
+    "libraryId": "infinite-brass",
+    "instrumentId": "trumpet-2",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "aaron-venture",
+    "libraryId": "infinite-brass",
+    "instrumentId": "trumpet-3",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "aaron-venture",
+    "libraryId": "infinite-brass",
+    "instrumentId": "trumpet-4",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "aaron-venture",
+    "libraryId": "infinite-brass",
+    "instrumentId": "horn-1",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "aaron-venture",
+    "libraryId": "infinite-brass",
+    "instrumentId": "horn-2",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "aaron-venture",
+    "libraryId": "infinite-brass",
+    "instrumentId": "horn-3",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "aaron-venture",
+    "libraryId": "infinite-brass",
+    "instrumentId": "horn-4",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "aaron-venture",
+    "libraryId": "infinite-brass",
+    "instrumentId": "horn-5",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "aaron-venture",
+    "libraryId": "infinite-brass",
+    "instrumentId": "horn-6",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "aaron-venture",
+    "libraryId": "infinite-brass",
+    "instrumentId": "bass-trumpet-1",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "aaron-venture",
+    "libraryId": "infinite-brass",
+    "instrumentId": "bass-trumpet-2",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "aaron-venture",
+    "libraryId": "infinite-brass",
+    "instrumentId": "trombone-1",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "aaron-venture",
+    "libraryId": "infinite-brass",
+    "instrumentId": "trombone-2",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "aaron-venture",
+    "libraryId": "infinite-brass",
+    "instrumentId": "trombone-3",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "aaron-venture",
+    "libraryId": "infinite-brass",
+    "instrumentId": "bass-trombone-1",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "aaron-venture",
+    "libraryId": "infinite-brass",
+    "instrumentId": "bass-trombone-2",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "aaron-venture",
+    "libraryId": "infinite-brass",
+    "instrumentId": "bass-trombone-3",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "aaron-venture",
+    "libraryId": "infinite-brass",
+    "instrumentId": "contrabass-trombone-1",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "aaron-venture",
+    "libraryId": "infinite-brass",
+    "instrumentId": "contrabass-trombone-2",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "aaron-venture",
+    "libraryId": "infinite-brass",
+    "instrumentId": "contrabass-trombone-3",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "aaron-venture",
+    "libraryId": "infinite-brass",
+    "instrumentId": "cimbasso-1",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "aaron-venture",
+    "libraryId": "infinite-brass",
+    "instrumentId": "cimbasso-2",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "aaron-venture",
+    "libraryId": "infinite-brass",
+    "instrumentId": "cimbasso-3",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "aaron-venture",
+    "libraryId": "infinite-brass",
+    "instrumentId": "euphonium-1",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "aaron-venture",
+    "libraryId": "infinite-brass",
+    "instrumentId": "euphonium-2",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
   }
 ]

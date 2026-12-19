@@ -1,0 +1,34 @@
+{
+  "vendorId": "cinematic-studio-series",
+  "libraryId": "cinematic-studio-woodwinds",
+  "instrumentId": "oboe",
+  "productVersion": "unspecified",
+  "completeness": "partial",
+  "scope": "Library-wide documented defaults; product version is not identified in the available manual copy. Patch-specific behavior and availability have not been independently verified. Controls are remappable; page numbers are manual page numbers.",
+  "source": {
+    "title": "Cinematic Studio Woodwinds User Manual (third-party copy)",
+    "location": "https://www.scribd.com/document/699590744/CSW-Manual",
+    "access": "Public third-party copy",
+    "pages": "Manual pages 3–8"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics / short-articulation selection",
+      "sourcePage": 3,
+      "notes": "Controls sustained dynamics; the short-articulation selector also defaults to CC1 (manual page 6). Assignments can be changed."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 58
+      },
+      "parameter": "Articulation and function selection",
+      "sourcePage": 8,
+      "notes": "Default Key Switch CC, remappable in Config. 0–5 sustain low-latency legato; 6–10 sustain expressive legato; 11–15 repetitions; 16–20 staccatissimo; 21–25 staccato; 26–30 sforzando; 46–50 trills; 51–55 flutter tongue (flute family only); 61–65 measured repetitions; 66–70 marcato without overlay; 71–75 marcato with overlay; 76–80 legato on; 81–85 legato off. The manual describes library-wide functions; availability in this patch has not been independently checked."
+    }
+  ]
+}

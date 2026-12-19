@@ -3,18 +3,99 @@
     "vendorId": "acousticsamples",
     "libraryId": "vhorns-brass-section",
     "instrumentId": "trumpet",
-    "articulations": [{ "articulationId": "performance", "variantIds": [] }]
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
   },
   {
     "vendorId": "acousticsamples",
     "libraryId": "vhorns-brass-section",
     "instrumentId": "tenor-trombone",
-    "articulations": [{ "articulationId": "performance", "variantIds": [] }]
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
   },
   {
     "vendorId": "acousticsamples",
     "libraryId": "vhorns-brass-section",
     "instrumentId": "flugelhorn",
-    "articulations": [{ "articulationId": "performance", "variantIds": [] }]
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vhorns-brass-section",
+    "instrumentId": "trumpet-1",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vhorns-brass-section",
+    "instrumentId": "trumpet-2",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vhorns-brass-section",
+    "instrumentId": "flugelhorn-1",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vhorns-brass-section",
+    "instrumentId": "flugelhorn-2",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vhorns-brass-section",
+    "instrumentId": "trombone-1",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "acousticsamples",
+    "libraryId": "vhorns-brass-section",
+    "instrumentId": "trombone-2",
+    "articulations": [
+      {
+        "articulationId": "performance",
+        "variantIds": []
+      }
+    ]
   }
 ]
