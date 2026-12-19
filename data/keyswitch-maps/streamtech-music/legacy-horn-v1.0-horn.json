@@ -1,0 +1,131 @@
+{
+  "vendorId": "streamtech-music",
+  "libraryId": "legacy-horn",
+  "instrumentId": "horn",
+  "productVersion": "1.0",
+  "completeness": "partial",
+  "scope": "Default Longs & Shorts category assignments shown on the v1.0 interface screenshot; switches are customizable. Other categories are not shown and individual patches have not been independently tested.",
+  "noteNaming": "Kontakt-style convention inferred: middle C is C3 / MIDI 60, so C-2 is MIDI 0; verify in the loaded instrument.",
+  "generalNotes": [
+    "The Performance Patch selects articulations automatically according to playing speed.",
+    "Legato switch and round-robin reset keys are user-assignable; no default note is documented."
+  ],
+  "source": {
+    "title": "Streamtech Music Legacy Horn User Guide",
+    "location": "T:/libmanuals/Legacy Horn - User Guide.pdf",
+    "access": "Local product manual",
+    "pages": "PDF pages 7, 10, 12-16, 19"
+  },
+  "mappings": [
+    {
+      "notes": [
+        {
+          "number": 0,
+          "name": "C-2"
+        }
+      ],
+      "action": "Sustain",
+      "group": "articulation",
+      "sourcePage": 16
+    },
+    {
+      "notes": [
+        {
+          "number": 1,
+          "name": "C#-2"
+        }
+      ],
+      "action": "Muted long",
+      "group": "articulation",
+      "sourcePage": 16
+    },
+    {
+      "notes": [
+        {
+          "number": 2,
+          "name": "D-2"
+        }
+      ],
+      "action": "Flutter long",
+      "group": "articulation",
+      "sourcePage": 16
+    },
+    {
+      "notes": [
+        {
+          "number": 3,
+          "name": "D#-2"
+        }
+      ],
+      "action": "Trills major",
+      "group": "articulation",
+      "sourcePage": 16
+    },
+    {
+      "notes": [
+        {
+          "number": 4,
+          "name": "E-2"
+        }
+      ],
+      "action": "Trills minor",
+      "group": "articulation",
+      "sourcePage": 16
+    },
+    {
+      "notes": [
+        {
+          "number": 5,
+          "name": "F-2"
+        }
+      ],
+      "action": "Staccatissimo",
+      "group": "articulation",
+      "sourcePage": 16
+    },
+    {
+      "notes": [
+        {
+          "number": 6,
+          "name": "F#-2"
+        }
+      ],
+      "action": "Staccato",
+      "group": "articulation",
+      "sourcePage": 16
+    },
+    {
+      "notes": [
+        {
+          "number": 7,
+          "name": "G-2"
+        }
+      ],
+      "action": "Muted staccato",
+      "group": "articulation",
+      "sourcePage": 16
+    },
+    {
+      "notes": [
+        {
+          "number": 15,
+          "name": "D#-1"
+        }
+      ],
+      "action": "Performance patch",
+      "group": "articulation",
+      "sourcePage": 16
+    },
+    {
+      "notes": [
+        {
+          "number": 26,
+          "name": "D0"
+        }
+      ],
+      "action": "Marcato",
+      "group": "articulation",
+      "sourcePage": 16
+    }
+  ]
+}

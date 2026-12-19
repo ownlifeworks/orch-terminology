@@ -30,10 +30,13 @@ class CatalogTests(unittest.TestCase):
         self.assertFalse(report.validation_errors)
         trumpet = next(e for e in catalog if (e["vendorId"], e["libraryId"], e["instrumentId"]) == ("samplemodeling", "the-trumpet", "trumpet"))
         for field, directory in (("controllerMaps", "controller-maps"), ("keyswitchMaps", "keyswitch-maps")):
-            source = json.loads((self.data_dir / directory / "samplemodeling" / "the-trumpet-v4.json").read_text(encoding="utf-8"))
-            for identity in ("vendorId", "libraryId", "instrumentId"):
-                source.pop(identity)
-            self.assertEqual(trumpet[field], [source])
+            sources = []
+            for filename in ("the-trumpet-v3-trumpet.json", "the-trumpet-v4.json"):
+                source = json.loads((self.data_dir / directory / "samplemodeling" / filename).read_text(encoding="utf-8"))
+                for identity in ("vendorId", "libraryId", "instrumentId"):
+                    source.pop(identity)
+                sources.append(source)
+            self.assertEqual(trumpet[field], sources)
         generated = json.loads((self.data_dir / "catalog.json").read_text(encoding="utf-8-sig"))
         self.assertEqual(catalog, generated)
 
@@ -50,6 +53,15 @@ class CatalogTests(unittest.TestCase):
             _attach_maps(Path(tmp), {}, errors)
             self.assertTrue(any("no matching catalog entry" in error for error in errors))
 
+    def test_bbcso_controller_maps_distinguish_editions(self):
+        catalog, report = build_catalog_document(self.data_dir)
+        self.assertFalse(report.validation_errors)
+        entries = {e['instrumentId']: e for e in catalog if e['vendorId'] == 'spitfire-audio' and e['libraryId'] == 'bbcso'}
+        versions = lambda instrument: {m['productVersion'] for m in entries[instrument].get('controllerMaps', [])}
+        self.assertEqual(versions('violins-i'), {'Discover (manual v2.0)', 'Core (manual v2.0)', 'Professional (manual v2.0)'})
+        self.assertEqual(versions('bass-clarinet'), {'Professional (manual v2.0)'})
+        self.assertEqual(versions('tuba'), {'Discover (manual v2.0)', 'Professional (manual v2.0)'})
+
     def test_samplemodeling_brass_and_strings_map_coverage(self):
         catalog, report = build_catalog_document(self.data_dir)
         self.assertFalse(report.validation_errors)
@@ -60,7 +72,8 @@ class CatalogTests(unittest.TestCase):
             self.assertIn("controllerMaps", entry)
             self.assertIn("keyswitchMaps", entry)
             if entry["libraryId"] == "french-horn-tuba":
-                cc_numbers = {m["input"].get("number") for m in entry["controllerMaps"][0]["mappings"]}
+                version4 = next(m for m in entry["controllerMaps"] if m["productVersion"] == "4.0")
+                cc_numbers = {m["input"].get("number") for m in version4["mappings"]}
                 self.assertNotIn(25, cc_numbers)
                 self.assertEqual(30 in cc_numbers, entry["instrumentId"] in {"horn", "wagner-tuba"})
         for entry in entries:

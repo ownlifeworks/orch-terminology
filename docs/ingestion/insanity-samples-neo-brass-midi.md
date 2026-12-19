@@ -1,0 +1,9 @@
+# NEO Brass MIDI research
+
+Source: `T:/libmanuals/NEO BRASS - User Manual.pdf`, version 2.0.0. The manual describes key switching and overlay modes on PDF page 3, the keyswitch enable control and overlay thresholds on page 5, and an expression volume slider on page 6. The manual does not identify a default CC number for that slider. Do not assume it is CC11 or CC1.
+
+Page 3 says that the articulation switches are C1-B1, while its trombone interface screenshot visibly labels the articulation switches F6 through E7. It shows, in order: expressive longs, marcato, staccato, staccatissimo, triple tongue, falls, flutter tongue, flutter crescendo, shakes, muted comic whaps, muted double whaps, and extreme slides. The screenshot also labels keys for switching performance modes and legato settings. It is an example of a trombone patch, not a list for all instruments.
+
+The manual does not define the octave naming convention or MIDI note numbers, and its written articulation switch range conflicts with the screenshot. In overlay mode, it describes velocities below 65 as enabling the articulation and above 65 as disabling it, but does not state what happens at exactly 65. In keyswitching mode, one articulation is selected at a time regardless of velocity. The switches can be disabled. Ensemble patches additionally allow overlapping articulation ranges to be stacked.
+
+No controller or keyswitch map is published from this research because the schema requires an established CC number or MIDI note number. Verify the instrument's factory patches or obtain a version-specific vendor mapping before adding them; confirm octave convention, note numbers, exact velocity boundary, patch-specific articulation order, and default expression controller. A missing map means unknown, not that no controls or keyswitches exist.

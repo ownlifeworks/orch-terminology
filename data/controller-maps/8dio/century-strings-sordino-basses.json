@@ -1,0 +1,52 @@
+{
+  "vendorId": "8dio",
+  "libraryId": "century-strings-sordino",
+  "instrumentId": "basses",
+  "productVersion": "unspecified",
+  "completeness": "partial",
+  "scope": "Shared controls described in the supplied unversioned Century Strings manual; availability depends on the selected articulation. Individual Sordino patches have not been independently tested. Source pages are PDF page numbers.",
+  "source": {
+    "title": "8Dio Century Strings User Manual (supplied as Sordino manual)",
+    "location": "T:/libmanuals/8Dio Century Strings Sordino - User Manual.pdf",
+    "access": "Local product manual",
+    "pages": "PDF pages 4, 8-10"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics",
+      "sourcePage": 9,
+      "notes": "Mod wheel controls the overall dynamics."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 2
+      },
+      "parameter": "Vibrato",
+      "sourcePage": 10,
+      "notes": "Controls the amount of applied vibrato to the selected sound; unavailable controls are greyed out."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 11
+      },
+      "parameter": "Expression",
+      "sourcePage": 9,
+      "notes": "Controls the overall volume ramp."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 16
+      },
+      "parameter": "Speed / offset",
+      "sourcePage": 9,
+      "notes": "Controls the overall speed and/or offset of the sound."
+    }
+  ]
+}

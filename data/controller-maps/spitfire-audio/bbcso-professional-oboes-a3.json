@@ -1,0 +1,61 @@
+{
+  "vendorId": "spitfire-audio",
+  "libraryId": "bbcso",
+  "instrumentId": "oboes-a3",
+  "productVersion": "Professional (manual v2.0)",
+  "completeness": "partial",
+  "scope": "Professional player-level default CC assignments from the v2.0-named manual; behavior and availability can vary by instrument or technique. Individual factory presets and user remappings have not been tested. The edition and manual version do not identify a plugin or content version.",
+  "source": {
+    "title": "BBC Symphony Orchestra Professional User Manual",
+    "location": "T:/libmanuals/BBCSOPro_Manual_v2.0.pdf",
+    "access": "Local product manual",
+    "pages": "PDF pages 37-43, 44"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics",
+      "sourcePage": 44,
+      "notes": "Controls dynamic layers where supported by the selected technique."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 7
+      },
+      "parameter": "Global gain",
+      "sourcePage": 44,
+      "notes": "Global player gain."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 10
+      },
+      "parameter": "Global pan",
+      "sourcePage": 44,
+      "notes": "Global player pan."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 11
+      },
+      "parameter": "Expression",
+      "sourcePage": 44,
+      "notes": "Expression / volume control."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 19
+      },
+      "parameter": "Reverb",
+      "sourcePage": 44,
+      "notes": "Reverb control; applicability may depend on the loaded preset or technique."
+    }
+  ]
+}

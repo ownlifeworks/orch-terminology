@@ -1,0 +1,61 @@
+{
+  "vendorId": "spitfire-audio",
+  "libraryId": "bbcso",
+  "instrumentId": "clarinets-a3",
+  "productVersion": "Core (manual v2.0)",
+  "completeness": "partial",
+  "scope": "Core player-level default CC assignments from the v2.0-named manual; behavior and availability can vary by instrument or technique. Individual factory presets and user remappings have not been tested. The edition and manual version do not identify a plugin or content version.",
+  "source": {
+    "title": "BBC Symphony Orchestra Core User Manual",
+    "location": "T:/libmanuals/BBCSOCore_Manual_v2.0.pdf",
+    "access": "Local product manual",
+    "pages": "PDF pages 31-35, 36"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics",
+      "sourcePage": 36,
+      "notes": "Controls dynamic layers where supported by the selected technique."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 7
+      },
+      "parameter": "Global gain",
+      "sourcePage": 36,
+      "notes": "Global player gain."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 10
+      },
+      "parameter": "Global pan",
+      "sourcePage": 36,
+      "notes": "Global player pan."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 11
+      },
+      "parameter": "Expression",
+      "sourcePage": 36,
+      "notes": "Expression / volume control."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 19
+      },
+      "parameter": "Reverb",
+      "sourcePage": 36,
+      "notes": "Reverb control; applicability may depend on the loaded preset or technique."
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "vendorId": "samplemodeling",
+  "libraryId": "the-trombone",
+  "instrumentId": "valve-trombone",
+  "productVersion": "3.0",
+  "completeness": "partial",
+  "scope": "Documented version 3 keyswitches before transposition. Individual patches have not been independently tested.",
+  "noteNaming": "Yamaha convention: middle C is C3, MIDI note 60.",
+  "generalNotes": [
+    "Keyswitch effect intensity depends on note-on velocity; CC26 and CC27 can adjust durations while holding a switch.",
+    "The manual inconsistently labels two release switches G#1 and A1; these are omitted pending verification. Bass range is two octaves below tenor; valve layout requires verification."
+  ],
+  "source": {
+    "title": "Samplemodeling the-trombone v3 User Manual",
+    "location": "T:/libmanuals/The Trombone 3 User Manual.pdf",
+    "access": "Local product manual",
+    "pages": "PDF pages 8, 14-22, 36-37"
+  },
+  "mappings": [
+    {
+      "notes": [
+        {
+          "number": 24,
+          "name": "C0"
+        }
+      ],
+      "action": "Accent",
+      "group": "note-on",
+      "sourcePage": 36
+    },
+    {
+      "notes": [
+        {
+          "number": 25,
+          "name": "C#0"
+        }
+      ],
+      "action": "Fast crescendo",
+      "group": "note-on",
+      "sourcePage": 36
+    },
+    {
+      "notes": [
+        {
+          "number": 26,
+          "name": "D0"
+        }
+      ],
+      "action": "Upward pitch bend",
+      "group": "note-on",
+      "sourcePage": 36
+    },
+    {
+      "notes": [
+        {
+          "number": 27,
+          "name": "D#0"
+        }
+      ],
+      "action": "Transient vibrato",
+      "group": "on-the-fly",
+      "sourcePage": 36
+    },
+    {
+      "notes": [
+        {
+          "number": 28,
+          "name": "E0"
+        }
+      ],
+      "action": "Fading vibrato",
+      "group": "on-the-fly",
+      "sourcePage": 36
+    },
+    {
+      "notes": [
+        {
+          "number": 29,
+          "name": "F0"
+        }
+      ],
+      "action": "Vibrato-like ending 1",
+      "group": "on-the-fly",
+      "sourcePage": 36
+    },
+    {
+      "notes": [
+        {
+          "number": 30,
+          "name": "F#0"
+        }
+      ],
+      "action": "Vibrato-like ending 2",
+      "group": "on-the-fly",
+      "sourcePage": 36
+    },
+    {
+      "notes": [
+        {
+          "number": 31,
+          "name": "G0"
+        }
+      ],
+      "action": "Release pattern 1",
+      "group": "note-off",
+      "sourcePage": 36
+    },
+    {
+      "notes": [
+        {
+          "number": 34,
+          "name": "A#0"
+        }
+      ],
+      "action": "Wah-wah",
+      "group": "performance",
+      "sourcePage": 37
+    },
+    {
+      "notes": [
+        {
+          "number": 35,
+          "name": "B0"
+        }
+      ],
+      "action": "Short fall",
+      "group": "performance",
+      "sourcePage": 37
+    },
+    {
+      "notes": [
+        {
+          "number": 36,
+          "name": "C1"
+        }
+      ],
+      "action": "Automated split portamento",
+      "group": "performance",
+      "sourcePage": 37
+    },
+    {
+      "notes": [
+        {
+          "number": 36,
+          "name": "C1"
+        },
+        {
+          "number": 24,
+          "name": "C0"
+        }
+      ],
+      "action": "Chromatic split portamento",
+      "group": "second-level",
+      "sourcePage": 37
+    },
+    {
+      "notes": [
+        {
+          "number": 36,
+          "name": "C1"
+        },
+        {
+          "number": 25,
+          "name": "C#0"
+        }
+      ],
+      "action": "Semi-chromatic split portamento",
+      "group": "second-level",
+      "sourcePage": 37
+    },
+    {
+      "notes": [
+        {
+          "number": 36,
+          "name": "C1"
+        },
+        {
+          "number": 26,
+          "name": "D0"
+        }
+      ],
+      "action": "Half-valve split portamento",
+      "group": "second-level",
+      "sourcePage": 37
+    },
+    {
+      "notes": [
+        {
+          "number": 36,
+          "name": "C1"
+        },
+        {
+          "number": 27,
+          "name": "D#0"
+        }
+      ],
+      "action": "Arabic scale split portamento",
+      "group": "second-level",
+      "sourcePage": 37
+    },
+    {
+      "notes": [
+        {
+          "number": 36,
+          "name": "C1"
+        },
+        {
+          "number": 28,
+          "name": "E0"
+        }
+      ],
+      "action": "Pentatonic scale split portamento",
+      "group": "second-level",
+      "sourcePage": 37
+    },
+    {
+      "notes": [
+        {
+          "number": 36,
+          "name": "C1"
+        },
+        {
+          "number": 29,
+          "name": "F0"
+        }
+      ],
+      "action": "Mixed mode split portamento",
+      "group": "second-level",
+      "sourcePage": 37
+    },
+    {
+      "notes": [
+        {
+          "number": 36,
+          "name": "C1"
+        },
+        {
+          "number": 30,
+          "name": "F#0"
+        }
+      ],
+      "action": "Doit",
+      "group": "second-level",
+      "sourcePage": 37
+    },
+    {
+      "notes": [
+        {
+          "number": 36,
+          "name": "C1"
+        },
+        {
+          "number": 31,
+          "name": "G0"
+        }
+      ],
+      "action": "Half-valve doit",
+      "group": "second-level",
+      "sourcePage": 37
+    },
+    {
+      "notes": [
+        {
+          "number": 36,
+          "name": "C1"
+        },
+        {
+          "number": 32,
+          "name": "G#0"
+        }
+      ],
+      "action": "Chromatic long fall",
+      "group": "second-level",
+      "sourcePage": 37
+    },
+    {
+      "notes": [
+        {
+          "number": 36,
+          "name": "C1"
+        },
+        {
+          "number": 33,
+          "name": "A0"
+        }
+      ],
+      "action": "Chromatic fall",
+      "group": "second-level",
+      "sourcePage": 37
+    },
+    {
+      "notes": [
+        {
+          "number": 36,
+          "name": "C1"
+        },
+        {
+          "number": 34,
+          "name": "A#0"
+        }
+      ],
+      "action": "Half-valve fall",
+      "group": "second-level",
+      "sourcePage": 37
+    }
+  ]
+}

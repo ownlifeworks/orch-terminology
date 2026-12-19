@@ -1,0 +1,137 @@
+{
+  "vendorId": "audiobro",
+  "libraryId": "la-scoring-strings-3",
+  "instrumentId": "violins-ii",
+  "productVersion": "3",
+  "completeness": "partial",
+  "scope": "Manual-listed defaults for LASS 3; controls may be remapped and availability depends on patch, articulation and mode. Individual patches, including first chairs, have not been independently tested. CC48-60 are reserved for internal use and should not be used. Source pages are PDF page numbers.",
+  "source": {
+    "title": "Audiobro LA Scoring Strings 3 User Manual",
+    "location": "T:/libmanuals/LA Scoring Strings 3 Manual.pdf",
+    "access": "Local product manual",
+    "pages": "PDF pages 13, 15-16, 23, 26-27"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics",
+      "sourcePage": 13,
+      "notes": "Default CC+velocity mode: CC controls sustained dynamics and scales short-note velocity. Other dynamics modes change this behavior."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 2
+      },
+      "parameter": "Non-vibrato to vibrato",
+      "sourcePage": 13,
+      "notes": "Manual NV-Vib mode must be enabled."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 3
+      },
+      "parameter": "Detune amount",
+      "sourcePage": 13
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 4
+      },
+      "parameter": "Articulation variation",
+      "sourcePage": 13,
+      "notes": "Controls sustain attack variation or short-note type when slider control is selected."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 7
+      },
+      "parameter": "Master volume",
+      "sourcePage": 13,
+      "notes": "Master volume of the patch; distinct from the additional CC11 volume control."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 9
+      },
+      "parameter": "Legato transition type",
+      "sourcePage": 13,
+      "notes": "Controls legato, portamento and glissando when slider control is selected."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 11
+      },
+      "parameter": "Volume",
+      "sourcePage": 13,
+      "notes": "Additional volume control; DynSync can make it follow dynamics."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 12
+      },
+      "parameter": "Filter cutoff",
+      "sourcePage": 13
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 13
+      },
+      "parameter": "Filter resonance",
+      "sourcePage": 13
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 14
+      },
+      "parameter": "Brightness",
+      "sourcePage": 13
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 15
+      },
+      "parameter": "Shorts tighten",
+      "sourcePage": 13,
+      "notes": "Controls short-note duration and release; applies to shorts."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 30
+      },
+      "parameter": "Auto Divisi switch",
+      "sourcePage": 13,
+      "notes": "Controls Auto Divisi where available."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 64
+      },
+      "parameter": "Sustain pedal",
+      "sourcePage": 13,
+      "notes": "In legato, holds released notes until the next legato transition. With shorts, invokes the Auto Rhythm Tool."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 90
+      },
+      "parameter": "Detune switch",
+      "sourcePage": 13
+    }
+  ]
+}

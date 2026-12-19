@@ -1,0 +1,307 @@
+{
+  "vendorId": "samplemodeling",
+  "libraryId": "french-horn-tuba",
+  "instrumentId": "horn",
+  "productVersion": "3.0",
+  "completeness": "partial",
+  "scope": "Documented version 3 keyswitches before transposition. Individual patches have not been independently tested.",
+  "noteNaming": "Yamaha convention: middle C is C3, MIDI note 60.",
+  "generalNotes": [
+    "Keyswitch effect intensity depends on note-on velocity; CC26 and CC27 can adjust durations while holding a switch.",
+    "F# in the primary layout is omitted because the text does not assign it an action. Wah-wah is disabled in this family."
+  ],
+  "source": {
+    "title": "Samplemodeling french-horn-tuba v3 User Manual",
+    "location": "T:/libmanuals/USER MANUAL (French Horn and Tuba v.3).pdf",
+    "access": "Local product manual",
+    "pages": "PDF pages 8, 13-22, 33-34"
+  },
+  "mappings": [
+    {
+      "notes": [
+        {
+          "number": 12,
+          "name": "C-1"
+        }
+      ],
+      "action": "Accent",
+      "group": "note-on",
+      "sourcePage": 33
+    },
+    {
+      "notes": [
+        {
+          "number": 13,
+          "name": "C#-1"
+        }
+      ],
+      "action": "Crescendo",
+      "group": "note-on",
+      "sourcePage": 33
+    },
+    {
+      "notes": [
+        {
+          "number": 14,
+          "name": "D-1"
+        }
+      ],
+      "action": "Slower crescendo",
+      "group": "note-on",
+      "sourcePage": 33
+    },
+    {
+      "notes": [
+        {
+          "number": 15,
+          "name": "D#-1"
+        }
+      ],
+      "action": "Transient vibrato",
+      "group": "on-the-fly",
+      "sourcePage": 33
+    },
+    {
+      "notes": [
+        {
+          "number": 16,
+          "name": "E-1"
+        }
+      ],
+      "action": "Vibrato-like ending 1",
+      "group": "on-the-fly",
+      "sourcePage": 33
+    },
+    {
+      "notes": [
+        {
+          "number": 17,
+          "name": "F-1"
+        }
+      ],
+      "action": "Vibrato-like ending 2",
+      "group": "on-the-fly",
+      "sourcePage": 33
+    },
+    {
+      "notes": [
+        {
+          "number": 19,
+          "name": "G-1"
+        }
+      ],
+      "action": "Short swell",
+      "group": "on-the-fly",
+      "sourcePage": 33
+    },
+    {
+      "notes": [
+        {
+          "number": 20,
+          "name": "G#-1"
+        }
+      ],
+      "action": "Vibrato-like release 1",
+      "group": "note-off",
+      "sourcePage": 33
+    },
+    {
+      "notes": [
+        {
+          "number": 21,
+          "name": "A-1"
+        }
+      ],
+      "action": "Vibrato-like release 2",
+      "group": "note-off",
+      "sourcePage": 33
+    },
+    {
+      "notes": [
+        {
+          "number": 23,
+          "name": "B-1"
+        }
+      ],
+      "action": "Short fall",
+      "group": "performance",
+      "sourcePage": 34
+    },
+    {
+      "notes": [
+        {
+          "number": 24,
+          "name": "C0"
+        }
+      ],
+      "action": "Automated split portamento",
+      "group": "performance",
+      "sourcePage": 34
+    },
+    {
+      "notes": [
+        {
+          "number": 24,
+          "name": "C0"
+        },
+        {
+          "number": 12,
+          "name": "C-1"
+        }
+      ],
+      "action": "Chromatic split portamento",
+      "group": "second-level",
+      "sourcePage": 34
+    },
+    {
+      "notes": [
+        {
+          "number": 24,
+          "name": "C0"
+        },
+        {
+          "number": 13,
+          "name": "C#-1"
+        }
+      ],
+      "action": "Rip / split gliss forte 1",
+      "group": "second-level",
+      "sourcePage": 34
+    },
+    {
+      "notes": [
+        {
+          "number": 24,
+          "name": "C0"
+        },
+        {
+          "number": 14,
+          "name": "D-1"
+        }
+      ],
+      "action": "Half-valve gliss",
+      "group": "second-level",
+      "sourcePage": 34
+    },
+    {
+      "notes": [
+        {
+          "number": 24,
+          "name": "C0"
+        },
+        {
+          "number": 15,
+          "name": "D#-1"
+        }
+      ],
+      "action": "Rip / split gliss forte 2",
+      "group": "second-level",
+      "sourcePage": 34
+    },
+    {
+      "notes": [
+        {
+          "number": 24,
+          "name": "C0"
+        },
+        {
+          "number": 16,
+          "name": "E-1"
+        }
+      ],
+      "action": "Diminished split portamento",
+      "group": "second-level",
+      "sourcePage": 34
+    },
+    {
+      "notes": [
+        {
+          "number": 24,
+          "name": "C0"
+        },
+        {
+          "number": 17,
+          "name": "F-1"
+        }
+      ],
+      "action": "Mixed mode gliss",
+      "group": "second-level",
+      "sourcePage": 34
+    },
+    {
+      "notes": [
+        {
+          "number": 24,
+          "name": "C0"
+        },
+        {
+          "number": 18,
+          "name": "F#-1"
+        }
+      ],
+      "action": "Doit",
+      "group": "second-level",
+      "sourcePage": 34
+    },
+    {
+      "notes": [
+        {
+          "number": 24,
+          "name": "C0"
+        },
+        {
+          "number": 19,
+          "name": "G-1"
+        }
+      ],
+      "action": "Half-valve doit",
+      "group": "second-level",
+      "sourcePage": 34
+    },
+    {
+      "notes": [
+        {
+          "number": 24,
+          "name": "C0"
+        },
+        {
+          "number": 20,
+          "name": "G#-1"
+        }
+      ],
+      "action": "Chromatic long fall",
+      "group": "second-level",
+      "sourcePage": 34
+    },
+    {
+      "notes": [
+        {
+          "number": 24,
+          "name": "C0"
+        },
+        {
+          "number": 21,
+          "name": "A-1"
+        }
+      ],
+      "action": "Chromatic fall",
+      "group": "second-level",
+      "sourcePage": 34
+    },
+    {
+      "notes": [
+        {
+          "number": 24,
+          "name": "C0"
+        },
+        {
+          "number": 22,
+          "name": "A#-1"
+        }
+      ],
+      "action": "Half-valve fall",
+      "group": "second-level",
+      "sourcePage": 34
+    }
+  ]
+}

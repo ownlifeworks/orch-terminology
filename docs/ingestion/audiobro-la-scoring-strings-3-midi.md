@@ -1,0 +1,5 @@
+# LA Scoring Strings 3 MIDI research
+
+Source: `T:/libmanuals/LA Scoring Strings 3 Manual.pdf`, PDF pages 13, 15-16, 23, 26-27 and 35-36. Page 13 provides the library's default CC list. The maps are partial and represent documented defaults, not observations of loaded patches. They cover the catalog's five section and four first-chair identities; each patch has not been independently tested and controls may depend on the articulation, mode, or patch. CC8 is recorded for the bass section only; the manual does not establish whether the same control applies to the bass first chair. The manual reserves CC48-60 for internal use.
+
+The Switcher supports user-configurable note and CC assignments, including additional conditions and stacks. Page 35 gives C0 for a legato preset as an example; it does not establish the factory layout for every instrument or preset. No keyswitch maps are published until the factory presets and MIDI note numbers can be verified. Missing maps do not mean there are no switches.

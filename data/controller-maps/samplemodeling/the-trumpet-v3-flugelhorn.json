@@ -1,0 +1,231 @@
+{
+  "vendorId": "samplemodeling",
+  "libraryId": "the-trumpet",
+  "instrumentId": "flugelhorn",
+  "productVersion": "3.0",
+  "completeness": "partial",
+  "scope": "Documented version 3 defaults; controllers may be remapped and individual patches have not been independently tested. Source pages are PDF page numbers.",
+  "source": {
+    "title": "Samplemodeling the-trumpet v3 User Manual",
+    "location": "T:/libmanuals/The Trumpet 3 USER MANUAL.pdf",
+    "access": "Local product manual",
+    "pages": "PDF pages 8, 14-22, 35-36"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 11
+      },
+      "parameter": "Expression / dynamics",
+      "sourcePage": 14
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Vibrato or shake intensity",
+      "sourcePage": 14
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 19
+      },
+      "parameter": "Vibrato rate",
+      "sourcePage": 14
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 26
+      },
+      "parameter": "Attack duration",
+      "sourcePage": 14,
+      "notes": "Also adjusts keyswitch effect duration while the switch is held."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 27
+      },
+      "parameter": "Release duration",
+      "sourcePage": 14,
+      "notes": "Also adjusts keyswitch effect duration while the switch is held."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 20
+      },
+      "parameter": "Attack pitch modulation",
+      "sourcePage": 14
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 22
+      },
+      "parameter": "Transition flutter intensity",
+      "sourcePage": 15
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 21
+      },
+      "parameter": "Growl intensity",
+      "sourcePage": 15
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 23
+      },
+      "parameter": "Flutter tonguing intensity",
+      "sourcePage": 15
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 100
+      },
+      "parameter": "Mute selection",
+      "sourcePage": 15,
+      "notes": "Mute availability depends on instrument; changes take effect on a detached note."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 24
+      },
+      "parameter": "Dynamics to pitch",
+      "sourcePage": 15
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 28
+      },
+      "parameter": "Random detune",
+      "sourcePage": 15
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 32
+      },
+      "parameter": "Pitch fluctuation",
+      "sourcePage": 15
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 5
+      },
+      "parameter": "Portamento time",
+      "sourcePage": 16,
+      "notes": "Keyboard mode defaults to velocity control; CC5 can be blended in. Wind-controller mode uses CC5."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 90
+      },
+      "parameter": "Harmonic frequency shift",
+      "sourcePage": 17
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 91
+      },
+      "parameter": "First active harmonic group gain",
+      "sourcePage": 16
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 92
+      },
+      "parameter": "Second active harmonic group gain",
+      "sourcePage": 17
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 93
+      },
+      "parameter": "Third active harmonic group gain",
+      "sourcePage": 17
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 29
+      },
+      "parameter": "Early reflections",
+      "sourcePage": 18
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 31
+      },
+      "parameter": "Early reflections pre-delay",
+      "sourcePage": 18
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 10
+      },
+      "parameter": "Soundstage pan",
+      "sourcePage": 18
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 14
+      },
+      "parameter": "Distance",
+      "sourcePage": 18
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 25
+      },
+      "parameter": "Velocity to dynamics",
+      "sourcePage": 15,
+      "notes": "Velocity above 80 produces a sforzato; below 80 produces a fast crescendo. Effect scales with CC25. Default 127."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 7
+      },
+      "parameter": "Volume",
+      "sourcePage": 18,
+      "notes": "Optional Kontakt volume control; enable acceptance of standard controllers for volume and pan in instrument options."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 2
+      },
+      "parameter": "Expression / dynamics",
+      "sourcePage": 22,
+      "notes": "Used in breath or wind controller mode."
+    },
+    {
+      "input": {
+        "type": "pitchBend"
+      },
+      "parameter": "Pitch bend",
+      "sourcePage": 14,
+      "notes": "Documented range: +/- 3 semitones."
+    }
+  ]
+}

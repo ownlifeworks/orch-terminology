@@ -1,0 +1,43 @@
+{
+  "vendorId": "streamtech-music",
+  "libraryId": "legacy-horn",
+  "instrumentId": "horn",
+  "productVersion": "1.0",
+  "completeness": "partial",
+  "scope": "Documented defaults from the v1.0 interface screenshot and user guide; CCs may be remapped. The manual advises against reassigning CC3, CC89-91 and CC99-105 because they are used internally, but that warning refers to Iconic Violin and may be copied from another product. Verify its applicability to Legacy Horn. The instrument has not been independently tested.",
+  "source": {
+    "title": "Streamtech Music Legacy Horn User Guide",
+    "location": "T:/libmanuals/Legacy Horn - User Guide.pdf",
+    "access": "Local product manual",
+    "pages": "PDF pages 7, 10, 12-16, 19"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics",
+      "sourcePage": 10,
+      "notes": "Crossfades the dynamic layers of sustained articulations; shorts use velocity. Niente can make sustained notes silent at zero."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 11
+      },
+      "parameter": "Expression / volume",
+      "sourcePage": 19,
+      "notes": "Controls overall volume with a linear curve; does not crossfade dynamic layers."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 116
+      },
+      "parameter": "Release tails level",
+      "sourcePage": 19,
+      "notes": "Controls the level of natural release samples."
+    }
+  ]
+}

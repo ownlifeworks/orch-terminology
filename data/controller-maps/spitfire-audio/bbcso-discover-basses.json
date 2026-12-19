@@ -1,0 +1,61 @@
+{
+  "vendorId": "spitfire-audio",
+  "libraryId": "bbcso",
+  "instrumentId": "basses",
+  "productVersion": "Discover (manual v2.0)",
+  "completeness": "partial",
+  "scope": "Discover player-level default CC assignments from the v2.0-named manual; behavior and availability can vary by instrument or technique. Individual factory presets and user remappings have not been tested. The edition and manual version do not identify a plugin or content version.",
+  "source": {
+    "title": "BBC Symphony Orchestra Discover User Manual",
+    "location": "T:/libmanuals/BBCSODiscover_Manual_v2.0.pdf",
+    "access": "Local product manual",
+    "pages": "PDF pages 23, 24"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics",
+      "sourcePage": 24,
+      "notes": "Controls dynamic layers where supported by the selected technique."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 7
+      },
+      "parameter": "Global gain",
+      "sourcePage": 24,
+      "notes": "Global player gain."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 10
+      },
+      "parameter": "Global pan",
+      "sourcePage": 24,
+      "notes": "Global player pan."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 11
+      },
+      "parameter": "Expression",
+      "sourcePage": 24,
+      "notes": "Expression / volume control."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 19
+      },
+      "parameter": "Reverb",
+      "sourcePage": 24,
+      "notes": "Reverb control; applicability may depend on the loaded preset or technique."
+    }
+  ]
+}

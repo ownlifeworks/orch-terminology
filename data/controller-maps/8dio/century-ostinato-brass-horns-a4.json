@@ -1,0 +1,43 @@
+{
+  "vendorId": "8dio",
+  "libraryId": "century-ostinato-brass",
+  "instrumentId": "horns-a4",
+  "productVersion": "unspecified",
+  "completeness": "partial",
+  "scope": "Documented shared controls from the unversioned manual; availability depends on the selected articulation. Individual patches have not been independently tested. Source pages are PDF page numbers.",
+  "source": {
+    "title": "8Dio Century Ostinato User Manual",
+    "location": "T:/libmanuals/8Dio Century Ostinato Brass 1 - User Manual.pdf",
+    "access": "Local product manual",
+    "pages": "PDF pages 4-5, 8-8"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics",
+      "sourcePage": 8,
+      "notes": "Mod wheel controls dynamic crossfade where available."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 11
+      },
+      "parameter": "Expression",
+      "sourcePage": 8,
+      "notes": "Controls overall volume."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 16
+      },
+      "parameter": "Speed / time manipulation",
+      "sourcePage": 8,
+      "notes": "Controls speed or time manipulation of the selected articulation where available."
+    }
+  ]
+}

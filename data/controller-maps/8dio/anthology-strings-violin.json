@@ -1,0 +1,43 @@
+{
+  "vendorId": "8dio",
+  "libraryId": "anthology-strings",
+  "instrumentId": "violin",
+  "productVersion": "unspecified",
+  "completeness": "partial",
+  "scope": "Shared controls described in the unversioned manual; behavior varies by articulation and individual patches have not been independently tested. Source pages are PDF page numbers.",
+  "source": {
+    "title": "8Dio Anthology Strings User Manual",
+    "location": "T:/libmanuals/8Dio Anthology - User Manual.pdf",
+    "access": "Local product manual",
+    "pages": "PDF pages 4, 6-7"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics",
+      "sourcePage": 7,
+      "notes": "Mod wheel; controls dynamic crossfade or a minor volume adjustment depending on the selected articulation."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 11
+      },
+      "parameter": "Expression",
+      "sourcePage": 7,
+      "notes": "Controls the overall volume ramp of the sound set."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 16
+      },
+      "parameter": "Speed / sample start",
+      "sourcePage": 7,
+      "notes": "Controls time manipulation or sample-start adjustment of the selected articulation."
+    }
+  ]
+}

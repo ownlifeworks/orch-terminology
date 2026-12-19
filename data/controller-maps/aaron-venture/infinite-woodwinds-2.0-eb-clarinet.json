@@ -1,0 +1,175 @@
+{
+  "vendorId": "aaron-venture",
+  "libraryId": "infinite-woodwinds",
+  "instrumentId": "eb-clarinet",
+  "productVersion": "2.0",
+  "completeness": "partial",
+  "scope": "Documented defaults from an unversioned manual matching the 2.0 instrument list and features; assignments are remappable. Individual patches have not been tested. Source pages are PDF page numbers.",
+  "source": {
+    "title": "Aaron Venture Infinite Woodwinds User Manual",
+    "location": "T:/libmanuals/Aaron Venture Infinite Woodwinds - User Manual.pdf",
+    "access": "Local product manual",
+    "pages": "PDF pages 3-9"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics",
+      "sourcePage": 3
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 11
+      },
+      "parameter": "Volume",
+      "sourcePage": 3,
+      "notes": "Pre-convolution volume, distinct from dynamics."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 16
+      },
+      "parameter": "Flutter",
+      "sourcePage": 3
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 17
+      },
+      "parameter": "Growl",
+      "sourcePage": 3
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 20
+      },
+      "parameter": "Vibrato rate",
+      "sourcePage": 3
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 21
+      },
+      "parameter": "Vibrato depth",
+      "sourcePage": 3
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 22
+      },
+      "parameter": "Close mic level",
+      "sourcePage": 3
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 23
+      },
+      "parameter": "Main mic level",
+      "sourcePage": 3
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 24
+      },
+      "parameter": "Ambient mic level",
+      "sourcePage": 3
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 27
+      },
+      "parameter": "Dynamic range",
+      "sourcePage": 3
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 28
+      },
+      "parameter": "Attack range",
+      "sourcePage": 3,
+      "notes": "Controls how strongly note velocity affects the initial attack."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 29
+      },
+      "parameter": "Attack time",
+      "sourcePage": 3,
+      "notes": "Controls the duration of the velocity-induced attack."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 30
+      },
+      "parameter": "Space slider",
+      "sourcePage": 3,
+      "notes": "Switching spaces reloads impulse responses and can interrupt playback."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 31
+      },
+      "parameter": "Key noise",
+      "sourcePage": 3
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 32
+      },
+      "parameter": "Mixed mic preset",
+      "sourcePage": 3,
+      "notes": "Selects among five mixed-mic presets."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 33
+      },
+      "parameter": "Attack accuracy",
+      "sourcePage": 3,
+      "notes": "Controls the range of randomized pitch deviation at note attacks."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 63
+      },
+      "parameter": "Mixed mic switch",
+      "sourcePage": 3
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 64
+      },
+      "parameter": "Legato bypass",
+      "sourcePage": 3,
+      "notes": "Bypasses legato and attack scripts for chord/sketch mode."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 65
+      },
+      "parameter": "Humanize switch",
+      "sourcePage": 3
+    }
+  ]
+}

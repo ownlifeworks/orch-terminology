@@ -1,0 +1,52 @@
+{
+  "vendorId": "8dio",
+  "libraryId": "century-solo-brass",
+  "instrumentId": "tenor-trombone",
+  "productVersion": "unspecified",
+  "completeness": "partial",
+  "scope": "Shared controls described in the supplied unversioned Century Solo Brass manual; availability depends on the selected articulation. Individual patches have not been independently tested. Source pages are PDF page numbers.",
+  "source": {
+    "title": "8Dio Century Solo Brass User Manual",
+    "location": "T:/libmanuals/8Dio Century Brass Trombone - User Manual.pdf",
+    "access": "Local product manual",
+    "pages": "PDF pages 8-10"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics",
+      "sourcePage": 9,
+      "notes": "Mod wheel controls overall dynamics."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 11
+      },
+      "parameter": "Expression",
+      "sourcePage": 9,
+      "notes": "Controls the overall volume ramp."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 12
+      },
+      "parameter": "Vibrato",
+      "sourcePage": 10,
+      "notes": "Controls vibrato applied to the selected sound; unavailable controls are greyed out."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 16
+      },
+      "parameter": "Speed / offset",
+      "sourcePage": 9,
+      "notes": "Controls the overall speed and/or offset of the sound."
+    }
+  ]
+}

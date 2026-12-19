@@ -1,0 +1,7 @@
+# 8Dio Century Ostinato MIDI research
+
+Sources: `T:/libmanuals/8Dio Century Ostinato - User Manual.pdf` (Strings, PDF pages 4 and 8); `8Dio Century Ostinato Brass 1 - User Manual.pdf` and `8Dio Century Ostinato Brass 2 - User Manual.pdf` (Brass, pages 4 and 8); and `Winds - 8Dio Ostinato Flutes And Clarinets - User Manual.pdf` and `Winds - 8Dio Ostinato Oboes and Bassoons - User Manual.pdf` (Woodwinds, pages 4-5 and 8-9). All are in `T:/libmanuals/`. The manuals do not state product versions. They document CC1 dynamics, CC11 expression and CC16 speed or time manipulation; the woodwinds manual marks CC1 and CC16 as available only where supported. Maps are partial and individual patches have not been independently tested.
+
+Brass 1 identifies horns a4 and trumpets a2; Brass 2 identifies trombones a2 and tuba. The woodwinds manuals describe the four instrument families. The generic Strings manual is attributed to the first Strings library based on its original product description and is not assumed to describe Strings II. The manual's additional reference to second violins is not represented as a separate catalog identity.
+
+Articulation slots and their activation via keyswitch or MIDI CC can be customized. The manuals do not establish factory note-to-articulation layouts or MIDI note-number conventions. No preset-specific keyswitch maps are published. A missing map indicates unknown assignments, not absence of keyswitching.

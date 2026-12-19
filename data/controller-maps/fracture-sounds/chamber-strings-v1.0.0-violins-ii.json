@@ -1,0 +1,25 @@
+{
+  "vendorId": "fracture-sounds",
+  "libraryId": "fracture-sounds-chamber-strings",
+  "instrumentId": "violins-ii",
+  "productVersion": "1.0.0",
+  "completeness": "partial",
+  "scope": "Documented default for main patches; controls may depend on articulation and mode. Individual patches have not been independently tested. Page numbers refer to the PDF.",
+  "source": {
+    "title": "Fracture Sounds Chamber Strings User Manual v1.0.0",
+    "location": "T:/libmanuals/Fracture Sounds Chamber Strings – User Manual.pdf",
+    "access": "Local product manual",
+    "pages": "PDF pages 8-11"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics / Performance Shorts length",
+      "sourcePage": 10,
+      "notes": "Controls long-articulation dynamics. By default, Performance Shorts uses CC1 for dynamics and velocity for note length; its setting can reverse those roles so CC1 controls length and velocity controls dynamics. Delay CC Data can synchronize CC data with Smart Legato latency (page 11)."
+    }
+  ]
+}
