@@ -1,0 +1,70 @@
+{
+  "vendorId": "spitfire-audio",
+  "libraryId": "abbey-road-orchestra-1st-violins-professional",
+  "instrumentId": "violins-i",
+  "productVersion": "unspecified",
+  "completeness": "partial",
+  "scope": "Player-level defaults documented in the unversioned manual. Availability and behavior depend on the selected technique and loaded signals; controls can be remapped. Factory presets have not been independently tested. Source pages are manual page numbers.",
+  "source": {
+    "title": "Spitfire Audio Abbey Road Orchestra 1st Violins User Manual",
+    "location": "https://d1t3zg51rvnesz.cloudfront.net/p/files/product-manuals/5055/1695312000/ARO_1st%20Violins_User%20Manual.pdf",
+    "access": "Public product manual",
+    "pages": "Page 36"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics",
+      "sourcePage": 36,
+      "notes": "Controls dynamic layers where supported by the selected technique."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 7
+      },
+      "parameter": "Global gain",
+      "sourcePage": 36,
+      "notes": "Global player gain."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 10
+      },
+      "parameter": "Global pan",
+      "sourcePage": 36,
+      "notes": "Global player pan."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 11
+      },
+      "parameter": "Expression",
+      "sourcePage": 36,
+      "notes": "Expression / volume control."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 18
+      },
+      "parameter": "Tightness",
+      "sourcePage": 36,
+      "notes": "Adjusts sample start for tighter short notes."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 19
+      },
+      "parameter": "Reverb",
+      "sourcePage": 36,
+      "notes": "Adds reverb where available."
+    }
+  ]
+}

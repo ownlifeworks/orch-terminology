@@ -1,0 +1,70 @@
+{
+  "vendorId": "spitfire-audio",
+  "libraryId": "abbey-road-orchestra-low-percussion",
+  "instrumentId": "dhol",
+  "productVersion": "unspecified",
+  "completeness": "partial",
+  "scope": "Player-level defaults documented in the unversioned manual. Availability and behavior depend on the selected technique and loaded signals; controls can be remapped. Factory presets have not been independently tested. Source pages are manual page numbers.",
+  "source": {
+    "title": "Spitfire Audio Abbey Road Orchestra Low Percussion User Manual",
+    "location": "https://d1t3zg51rvnesz.cloudfront.net/p/files/product-manuals/4610/1668010475/ARO_Low%20Percussion_User%20Manual.pdf",
+    "access": "Public product manual",
+    "pages": "Page 35"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics",
+      "sourcePage": 35,
+      "notes": "Controls dynamic layers where supported by the selected technique."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 7
+      },
+      "parameter": "Global gain",
+      "sourcePage": 35,
+      "notes": "Global player gain."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 10
+      },
+      "parameter": "Global pan",
+      "sourcePage": 35,
+      "notes": "Global player pan."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 11
+      },
+      "parameter": "Expression",
+      "sourcePage": 35,
+      "notes": "Expression / volume control."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 17
+      },
+      "parameter": "Release",
+      "sourcePage": 35,
+      "notes": "Controls release; the manual associates it with long techniques."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 19
+      },
+      "parameter": "Reverb",
+      "sourcePage": 35,
+      "notes": "Adds reverb where available."
+    }
+  ]
+}

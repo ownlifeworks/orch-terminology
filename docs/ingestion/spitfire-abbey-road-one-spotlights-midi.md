@@ -1,0 +1,5 @@
+# Abbey Road One Spotlight MIDI research
+
+Sources: [Legendary Low Strings manual](https://d1t3zg51rvnesz.cloudfront.net/p/files/product-manuals/3704/1706094745/Abbey%20Road%20ONE%20-%20Legendary%20Low%20Strings%20-%20User%20Manual.pdf), [Thematic Trumpets manual](https://d1t3zg51rvnesz.cloudfront.net/p/files/product-manuals/4234/1707830363/Abbey%20Road%20ONE%20-%20Thematic%20Trumpets%20-%20User%20Manual.pdf), and [Wondrous Flutes manual](https://d1t3zg51rvnesz.cloudfront.net/p/files/product-manuals/3708/1706108223/Abbey%20Road%20ONE%20-%20Wonderous%20Flutes%20-%20User%20Manual.pdf). Each manual's PDF page 32 lists the same player-level default CCs, including microphone signals. Controls can be remapped; applicability depends on the selected technique and loaded signals. Maps are partial, manual product versions are unspecified, and factory presets have not been independently tested.
+
+The manuals describe configurable technique keyswitches but do not establish a complete note-to-technique mapping for each factory preset. No note maps are published on this evidence. An absent keyswitch map means unknown, not that keyswitches are absent.

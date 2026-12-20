@@ -1,0 +1,97 @@
+{
+  "vendorId": "spitfire-audio",
+  "libraryId": "abbey-road-orchestra-bassoons",
+  "instrumentId": "bassoons-a2",
+  "productVersion": "unspecified",
+  "completeness": "partial",
+  "scope": "Player-level defaults documented in the unversioned manual. Availability and behavior depend on the selected technique and loaded signals; controls can be remapped. Factory presets have not been independently tested. Source pages are manual page numbers.",
+  "source": {
+    "title": "Spitfire Audio Abbey Road Orchestra Bassoons User Manual",
+    "location": "https://d1t3zg51rvnesz.cloudfront.net/p/files/product-manuals/5664/1756372832/ARO_Bassoons_User%20Manual.pdf",
+    "access": "Public product manual",
+    "pages": "Page 33"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics",
+      "sourcePage": 33,
+      "notes": "Controls dynamic layers where supported by the selected technique."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 7
+      },
+      "parameter": "Global gain",
+      "sourcePage": 33,
+      "notes": "Global player gain."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 10
+      },
+      "parameter": "Global pan",
+      "sourcePage": 33,
+      "notes": "Global player pan."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 11
+      },
+      "parameter": "Expression",
+      "sourcePage": 33,
+      "notes": "Expression / volume control."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 16
+      },
+      "parameter": "Legato offset",
+      "notes": "Available where the selected technique supports legato offset.",
+      "sourcePage": 33
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 17
+      },
+      "parameter": "Release",
+      "sourcePage": 33,
+      "notes": "Controls release; the manual associates it with long techniques."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 18
+      },
+      "parameter": "Tightness",
+      "sourcePage": 33,
+      "notes": "Adjusts sample start for tighter short notes."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 19
+      },
+      "parameter": "Reverb",
+      "sourcePage": 33,
+      "notes": "Adds reverb where available."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 21
+      },
+      "parameter": "Vibrato",
+      "sourcePage": 33,
+      "notes": "Available only where the selected technique supports vibrato control."
+    }
+  ]
+}

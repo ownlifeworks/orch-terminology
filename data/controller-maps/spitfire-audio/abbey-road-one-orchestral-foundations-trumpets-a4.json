@@ -1,0 +1,124 @@
+{
+  "vendorId": "spitfire-audio",
+  "libraryId": "abbey-road-one-orchestral-foundations",
+  "instrumentId": "trumpets-a4",
+  "productVersion": "unspecified",
+  "completeness": "partial",
+  "scope": "Player-level defaults documented in the unversioned manual. Availability and behavior depend on technique and loaded microphone signals; controls can be remapped. Factory presets have not been independently tested. Source pages are PDF page numbers.",
+  "source": {
+    "title": "Spitfire Audio Abbey Road One Orchestral Foundations User Manual",
+    "location": "https://d1t3zg51rvnesz.cloudfront.net/p/files/product-manuals/4203/1707830320/Abbey%20Road%20ONE%20-%20Orchestral%20Foundations%20-%20User%20Manual.pdf",
+    "access": "Public product manual",
+    "pages": "PDF pages 13-16, 34"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics",
+      "sourcePage": 34,
+      "notes": "Controls dynamic layers where supported by the selected technique."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 7
+      },
+      "parameter": "Global gain",
+      "sourcePage": 34,
+      "notes": "Global player gain."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 10
+      },
+      "parameter": "Global pan",
+      "sourcePage": 34,
+      "notes": "Global player pan."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 11
+      },
+      "parameter": "Expression",
+      "sourcePage": 34,
+      "notes": "Expression / volume control."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 17
+      },
+      "parameter": "Release",
+      "sourcePage": 34,
+      "notes": "Controls release; the manual associates it with long techniques."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 18
+      },
+      "parameter": "Tightness",
+      "sourcePage": 34,
+      "notes": "Adjusts sample start for tighter short notes."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 19
+      },
+      "parameter": "Reverb",
+      "sourcePage": 34,
+      "notes": "Adds reverb where available."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 21
+      },
+      "parameter": "Vibrato",
+      "sourcePage": 34,
+      "notes": "Available only where the selected technique supports vibrato control."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 24
+      },
+      "parameter": "Close microphone level",
+      "sourcePage": 34,
+      "notes": "Controls the Close signal where available."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 25
+      },
+      "parameter": "Tree microphone level",
+      "sourcePage": 34,
+      "notes": "Controls the Tree signal where available."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 26
+      },
+      "parameter": "Outriggers microphone level",
+      "sourcePage": 34,
+      "notes": "Controls the Outriggers signal where available."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 27
+      },
+      "parameter": "Ambient microphone level",
+      "sourcePage": 34,
+      "notes": "Controls the Ambient signal where available."
+    }
+  ]
+}

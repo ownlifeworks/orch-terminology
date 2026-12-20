@@ -1,0 +1,70 @@
+{
+  "vendorId": "spitfire-audio",
+  "libraryId": "abbey-road-orchestra-metal-percussion",
+  "instrumentId": "chain-drops",
+  "productVersion": "unspecified",
+  "completeness": "partial",
+  "scope": "Player-level defaults documented in the unversioned manual. Availability and behavior depend on the selected technique and loaded signals; controls can be remapped. Factory presets have not been independently tested. Source pages are manual page numbers.",
+  "source": {
+    "title": "Spitfire Audio Abbey Road Orchestra Metal Percussion User Manual",
+    "location": "https://www.lootaudio.com/_media/images/loot/spitfire-audio/user-guides/ARO_Metal_Percussion_User_Manual.pdf",
+    "access": "Public product manual",
+    "pages": "Page 39"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics",
+      "sourcePage": 39,
+      "notes": "Controls dynamic layers where supported by the selected technique."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 7
+      },
+      "parameter": "Global gain",
+      "sourcePage": 39,
+      "notes": "Global player gain."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 10
+      },
+      "parameter": "Global pan",
+      "sourcePage": 39,
+      "notes": "Global player pan."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 11
+      },
+      "parameter": "Expression",
+      "sourcePage": 39,
+      "notes": "Expression / volume control."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 18
+      },
+      "parameter": "Tightness",
+      "sourcePage": 39,
+      "notes": "Adjusts sample start for tighter short notes."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 19
+      },
+      "parameter": "Reverb",
+      "sourcePage": 39,
+      "notes": "Adds reverb where available."
+    }
+  ]
+}
