@@ -1,0 +1,124 @@
+{
+  "vendorId": "vienna-symphonic-library",
+  "libraryId": "synchron-duality-strings",
+  "instrumentId": "basses",
+  "productVersion": "Flow presets (version unspecified)",
+  "completeness": "partial",
+  "scope": "Documented full Duality Strings Flow controls; applies where the loaded preset and articulation expose each control. Individual factory presets and exact product/player versions were not tested. Assignments may be changed. Essentials is a separate product.",
+  "source": {
+    "title": "Synchron Duality Strings (regular & sordino) instrument manual",
+    "location": "https://www.vsl.co.at/instruments/synchron/duality-strings",
+    "access": "Public manufacturer online manual",
+    "pages": "Single web page, Flow Presets and Precision Presets; sourcePage 1 denotes the web page."
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics",
+      "sourcePage": 1,
+      "notes": "For applicable long articulations, mod wheel controls dynamics; short notes can use playing-note velocity. The assignment can be changed."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 3
+      },
+      "parameter": "Legato on/off",
+      "sourcePage": 1,
+      "notes": "Switches legato on/off for applicable long notes, trills and other articulations."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 4
+      },
+      "parameter": "Release type",
+      "sourcePage": 1,
+      "notes": "Selects release options, mostly normal, soft and very soft, where available."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 5
+      },
+      "parameter": "Reverb amount",
+      "sourcePage": 1,
+      "notes": "Controls the amount of reverb in the selected mixer preset."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 8
+      },
+      "parameter": "Timbre",
+      "sourcePage": 1,
+      "notes": "Adjusts timbre where the Tone control is available."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 11
+      },
+      "parameter": "Expression",
+      "sourcePage": 1,
+      "notes": "Controls expression where the Tone control is available."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 20
+      },
+      "parameter": "Vibrato crossfade",
+      "sourcePage": 1,
+      "notes": "Where available, crossfades between samples without and with vibrato. Articulation-dependent."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 27
+      },
+      "parameter": "Humanization",
+      "sourcePage": 1,
+      "notes": "Adjusts timing humanization where the Tone control is available."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 61
+      },
+      "parameter": "Microphone balance",
+      "sourcePage": 1,
+      "notes": "Balances intimate and ambient microphones in full Duality Flow presets."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 62
+      },
+      "parameter": "Stage balance",
+      "sourcePage": 1,
+      "notes": "Balances ensembles recorded in Stage A and Stage B in the full Duality Flow interface. The manual text mistakenly refers to Dimension Strings; its Duality interface illustration labels this CC62. Duality Essentials documents stage balance on CC61 instead."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 63
+      },
+      "parameter": "Output volume",
+      "sourcePage": 1,
+      "notes": "Controls the player output volume."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 64
+      },
+      "parameter": "Transition",
+      "sourcePage": 1,
+      "notes": "Where supported, selects legato transition type; with legato off, switches between regular and espressivo long notes. Behavior depends on articulation."
+    }
+  ]
+}

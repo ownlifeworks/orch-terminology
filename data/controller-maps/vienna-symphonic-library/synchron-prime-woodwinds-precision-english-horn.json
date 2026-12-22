@@ -1,0 +1,34 @@
+{
+  "vendorId": "vienna-symphonic-library",
+  "libraryId": "synchron-prime-woodwinds",
+  "instrumentId": "english-horn",
+  "productVersion": "Precision presets (version unspecified)",
+  "completeness": "partial",
+  "scope": "Documented Synchron Prime Precision preset types and woodwind options. Numbered player presets share this catalog identity and have not been individually verified. Controls depend on the selected preset and articulation; assignments are editable.",
+  "source": {
+    "title": "Synchron Prime Orchestra instrument manual",
+    "location": "https://www.vsl.co.at/instruments/starter-editions/prime-orchestra",
+    "access": "Public manufacturer online manual",
+    "pages": "Single web page, About Presets and Woodwinds sections; sourcePage 1 denotes the web page."
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Velocity crossfade dynamics",
+      "sourcePage": 1,
+      "notes": "In VelXF - MOD presets, controls dynamic crossfade for all articulations; in VelXF sus - MOD presets it applies to long notes, while shorts use playing-note velocity. Velocity presets use note velocity for volume. Settings and assignments may be changed."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 20
+      },
+      "parameter": "Vibrato crossfade",
+      "sourcePage": 1,
+      "notes": "Dim.Ctrl/C controls vibrato in the vibrato crossfade option, where available. For bassoon, the manual distinguishes player 1 and player 2 for some articulations; do not assume both provide the same options."
+    }
+  ]
+}

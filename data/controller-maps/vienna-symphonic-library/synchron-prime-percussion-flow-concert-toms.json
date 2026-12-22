@@ -1,0 +1,79 @@
+{
+  "vendorId": "vienna-symphonic-library",
+  "libraryId": "synchron-prime-percussion",
+  "instrumentId": "concert-toms",
+  "productVersion": "Flow presets (version unspecified)",
+  "completeness": "partial",
+  "scope": "Synchron Player Flow guide controls, associated with this Prime instrument. The guide describes the interface generally; the actual controls and behavior depend on the instrument, preset and articulation. Individual factory presets and player versions have not been independently tested. Assignments may be changed.",
+  "source": {
+    "title": "Synchron Player Flow View",
+    "location": "https://www.vsl.co.at/manuals/synchron-player/flow-view",
+    "access": "Public manufacturer online manual",
+    "pages": "Single web page, Instrument/Tone, Articulation/Performance and Sound; sourcePage 1 denotes the web page."
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics",
+      "sourcePage": 1,
+      "notes": "For applicable long articulations, mod wheel controls dynamics; short articulations may use playing-note velocity. The assignment can be changed."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 5
+      },
+      "parameter": "Effect or reverb amount",
+      "sourcePage": 1,
+      "notes": "Controls the amount of the effect assigned to the FX/Reverb control, where present."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 8
+      },
+      "parameter": "Timbre",
+      "sourcePage": 1,
+      "notes": "Adjusts timbre where the Tone control is available."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 11
+      },
+      "parameter": "Expression",
+      "sourcePage": 1,
+      "notes": "Controls overall expression/volume where the control is available."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 27
+      },
+      "parameter": "Humanization",
+      "sourcePage": 1,
+      "notes": "Adjusts timing humanization where the Tone control is available."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 61
+      },
+      "parameter": "Microphone balance",
+      "sourcePage": 1,
+      "notes": "Balances close and ambient microphones where Mic Balance is available."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 63
+      },
+      "parameter": "Output volume",
+      "sourcePage": 1,
+      "notes": "Controls the player output volume where the control is available."
+    }
+  ]
+}

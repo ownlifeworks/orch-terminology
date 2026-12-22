@@ -1,0 +1,43 @@
+{
+  "vendorId": "vienna-symphonic-library",
+  "libraryId": "synchron-prime-strings-2",
+  "instrumentId": "violas",
+  "productVersion": "Precision presets (version unspecified)",
+  "completeness": "partial",
+  "scope": "Documented Synchron Prime Precision preset types and instrument options. Individual factory presets and player versions have not been independently tested. Controls depend on the selected preset and articulation; assignments are editable.",
+  "source": {
+    "title": "Synchron Prime Orchestra instrument manual",
+    "location": "https://www.vsl.co.at/instruments/starter-editions/prime-orchestra",
+    "access": "Public manufacturer online manual",
+    "pages": "Single web page, About Presets and instrument sections; sourcePage 1 denotes the web page."
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Velocity crossfade dynamics",
+      "sourcePage": 1,
+      "notes": "In applicable VelXF - MOD presets, controls dynamic crossfade; in VelXF sus - MOD presets it applies to long notes, while shorts use playing-note velocity. Velocity presets use note velocity for volume. Confirm the selected instrument and articulation; settings and assignments may be changed."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 3
+      },
+      "parameter": "Sustain or sforzato to tremolo crossfade",
+      "sourcePage": 1,
+      "notes": "Dim.Ctrl/A: CC3 crossfades to tremolo in the Long XF tremolo and Sforzato XF tremolo options; other articulations have different behavior."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 4
+      },
+      "parameter": "Tremolo marcato attack",
+      "sourcePage": 1,
+      "notes": "Dim.Ctrl/B: CC4 adjusts marcato attack strength for the applicable tremolo type."
+    }
+  ]
+}

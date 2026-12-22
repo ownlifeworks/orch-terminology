@@ -1,0 +1,120 @@
+{
+  "vendorId": "vienna-symphonic-library",
+  "libraryId": "synchron-duality-strings",
+  "instrumentId": "celli",
+  "productVersion": "Precision presets (version unspecified)",
+  "completeness": "partial",
+  "scope": "Default articulation-category keys for individual section Precision presets, following the regular-library manual and its example matrix. Category order is inferred from the illustrated matrix and the documented section-specific starting octave; individual factory presets have not been independently tested. Does not cover Tutti, Flow or type/attack/release switches.",
+  "noteNaming": "VSL documentation uses middle C = C4 / MIDI 60. The displayed octave convention is configurable.",
+  "generalNotes": [
+    "Factory presets may be edited; articulations may differ by edition and version. The current manual follows expanded regular content from April 2024.",
+    "These select articulation categories; other dimensions may require additional switches or velocity."
+  ],
+  "source": {
+    "title": "Synchron Duality Strings (regular & sordino) instrument manual",
+    "location": "https://www.vsl.co.at/instruments/synchron/duality-strings",
+    "access": "Public manufacturer online manual",
+    "pages": "Single web page, Flow Presets and Precision Presets; sourcePage 1 denotes the web page."
+  },
+  "mappings": [
+    {
+      "notes": [
+        {
+          "number": 24,
+          "name": "C1"
+        }
+      ],
+      "action": "Select Short notes",
+      "group": "articulation category",
+      "sourcePage": 1
+    },
+    {
+      "notes": [
+        {
+          "number": 25,
+          "name": "C#1"
+        }
+      ],
+      "action": "Select Long notes",
+      "group": "articulation category",
+      "sourcePage": 1
+    },
+    {
+      "notes": [
+        {
+          "number": 26,
+          "name": "D1"
+        }
+      ],
+      "action": "Select Performance legato",
+      "group": "articulation category",
+      "sourcePage": 1
+    },
+    {
+      "notes": [
+        {
+          "number": 27,
+          "name": "D#1"
+        }
+      ],
+      "action": "Select Tremolo",
+      "group": "articulation category",
+      "sourcePage": 1
+    },
+    {
+      "notes": [
+        {
+          "number": 28,
+          "name": "E1"
+        }
+      ],
+      "action": "Select Trills",
+      "group": "articulation category",
+      "sourcePage": 1
+    },
+    {
+      "notes": [
+        {
+          "number": 29,
+          "name": "F1"
+        }
+      ],
+      "action": "Select Pizzicato",
+      "group": "articulation category",
+      "sourcePage": 1
+    },
+    {
+      "notes": [
+        {
+          "number": 30,
+          "name": "F#1"
+        }
+      ],
+      "action": "Select Harmonics",
+      "group": "articulation category",
+      "sourcePage": 1
+    },
+    {
+      "notes": [
+        {
+          "number": 31,
+          "name": "G1"
+        }
+      ],
+      "action": "Select Glissandos",
+      "group": "articulation category",
+      "sourcePage": 1
+    },
+    {
+      "notes": [
+        {
+          "number": 32,
+          "name": "G#1"
+        }
+      ],
+      "action": "Select Runs",
+      "group": "articulation category",
+      "sourcePage": 1
+    }
+  ]
+}
