@@ -1,0 +1,88 @@
+{
+  "vendorId": "eastwest-sounds",
+  "libraryId": "hollywood-orchestra-opus-edition",
+  "instrumentId": "violins-i",
+  "productVersion": "Opus Edition (manual revision unspecified)",
+  "completeness": "partial",
+  "scope": "Performance script assignments described in the Opus Edition manual for Hollywood Strings. Each control applies only where the relevant script or feature is available; availability and defaults vary by instrument and articulation. Individual patches and installed software versions have not been independently tested. Source pages are printed manual page numbers.",
+  "source": {
+    "title": "EastWest Hollywood Orchestra Opus Edition User Manual",
+    "location": "https://manuals.plus/m/06d67cfb11c8f5dbe40bc070918b1d89fd560fc5d93e2bd7221d97086aaff8a2",
+    "access": "Public mirror of EastWest manual",
+    "pages": "Printed manual pages 90–91, 135–139; sourcePage refers to printed page numbers."
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 5
+      },
+      "parameter": "Legato or portamento script time",
+      "sourcePage": 136,
+      "notes": "When the emulated legato or portamento script is available and enabled, values 0–127 control its Time setting. These scripts do not use sampled true legato transitions."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 15
+      },
+      "parameter": "Simulated con sordino on/off",
+      "sourcePage": 137,
+      "notes": "When the con sordino performance script is available: 0–63 off, 64–127 on. This is a simulated mute, not a sampled muted articulation."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 22
+      },
+      "parameter": "True legato monophonic mode",
+      "sourcePage": 137,
+      "notes": "For instruments using the Monophonic True Legato script, the performance-script table says 0–63 enables polyphony and 64–127 monophony. The manual’s older Hollywood Strings instrument description gives the opposite polarity; verify the loaded patch and engine."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 36
+      },
+      "parameter": "Round robin reset",
+      "sourcePage": 138,
+      "notes": "For applicable round-robin instruments: any value resets the sequence of sample alternations."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 57
+      },
+      "parameter": "Simulated legato script on/off",
+      "sourcePage": 136,
+      "notes": "When the emulated legato performance script is available: 0–63 off, 64–127 on. The prose calls this portamento in one sentence, but the table and legato section identify CC57 as legato."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 65
+      },
+      "parameter": "Simulated portamento script on/off",
+      "sourcePage": 136,
+      "notes": "When the emulated portamento performance script is available: 0–63 off, 64–127 on."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 69
+      },
+      "parameter": "Repetition script on/off",
+      "sourcePage": 136,
+      "notes": "When the repetition performance script is available: 0–63 off, 64–127 on. This script differs from sampled round robin."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 70
+      },
+      "parameter": "Finger position",
+      "sourcePage": 139,
+      "notes": "For compatible sustained instruments with finger position controls: 0–38 position 1, 39–76 position 2, 77–114 position 3, 115–127 position 4. Selection is a preference subject to available sampled notes and strings; not every articulation supports it."
+    }
+  ]
+}

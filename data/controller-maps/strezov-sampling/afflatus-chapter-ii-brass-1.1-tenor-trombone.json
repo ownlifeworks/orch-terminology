@@ -1,0 +1,61 @@
+{
+  "vendorId": "strezov-sampling",
+  "libraryId": "afflatus-chapter-ii-brass",
+  "instrumentId": "tenor-trombone",
+  "productVersion": "1.1",
+  "completeness": "partial",
+  "scope": "Version 1.1 controls documented for the library interface, associated with the Solo Tenor Trombone instrument family. Patch-by-patch availability and factory assignments have not been independently tested; legato and microphone controls apply only where present. PDF page numbers.",
+  "source": {
+    "title": "Afflatus Chapter II Brass User Manual (1.1 update)",
+    "location": "https://www.strezov-sampling.com/data/uploads/products/85/1eafb34dc6ec521a555208d38bab664b.pdf",
+    "access": "Public manufacturer manual",
+    "pages": "PDF pages 3 and 5"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 14
+      },
+      "parameter": "Sustain and legato mode",
+      "sourcePage": 5,
+      "notes": "Selects sustain, monophonic legato or polyphonic legato where the legato mode control is available. The manual does not specify CC value ranges or establish this control for every patch."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 22
+      },
+      "parameter": "Close microphone volume",
+      "sourcePage": 5,
+      "notes": "Controls the Close microphone level where available."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 23
+      },
+      "parameter": "Decca microphone volume",
+      "sourcePage": 5,
+      "notes": "Controls the Decca microphone level where available."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 24
+      },
+      "parameter": "Section microphone volume",
+      "sourcePage": 5,
+      "notes": "Controls the Section microphone level where available."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 25
+      },
+      "parameter": "Hall microphone volume",
+      "sourcePage": 5,
+      "notes": "Controls the Hall microphone level where available."
+    }
+  ]
+}

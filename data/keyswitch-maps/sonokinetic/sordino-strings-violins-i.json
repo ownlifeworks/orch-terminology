@@ -1,0 +1,194 @@
+{
+  "vendorId": "sonokinetic",
+  "libraryId": "sordino-strings",
+  "instrumentId": "violins-i",
+  "productVersion": "unspecified",
+  "completeness": "partial",
+  "scope": "Documented note-zero velocity selector and divisi / legato switches. Does not enumerate all mode, phrase, block, or option switches; individual patches have not been independently tested.",
+  "noteNaming": "The manual identifies C-2 as MIDI note 0 (middle C is therefore C3 / MIDI 60).",
+  "generalNotes": [
+    "Note C-2 selects different functions according to its note-on velocity; do not treat these entries as simultaneous notes.",
+    "The manual describes three mode switches as the lowest three keys of an 88-key keyboard but separately calls the phrase switch B-2; this inconsistency is not resolved here."
+  ],
+  "source": {
+    "title": "Sonokinetic Sordino Strings Reference Manual",
+    "location": "T:/libmanuals/1.Sonokinetic Sordino Strings Product Manual.pdf",
+    "access": "Local product manual",
+    "pages": "PDF pages 6-12, 20"
+  },
+  "mappings": [
+    {
+      "notes": [
+        {
+          "number": 0,
+          "name": "C-2"
+        }
+      ],
+      "action": "Sustains straight",
+      "group": "velocity selection",
+      "sourcePage": 20,
+      "description": "Send note-on at velocity 1 to select this articulation or dynamic mode."
+    },
+    {
+      "notes": [
+        {
+          "number": 0,
+          "name": "C-2"
+        }
+      ],
+      "action": "Sustains expressive",
+      "group": "velocity selection",
+      "sourcePage": 20,
+      "description": "Send note-on at velocity 2 to select this articulation or dynamic mode."
+    },
+    {
+      "notes": [
+        {
+          "number": 0,
+          "name": "C-2"
+        }
+      ],
+      "action": "Staccato",
+      "group": "velocity selection",
+      "sourcePage": 20,
+      "description": "Send note-on at velocity 13 to select this articulation or dynamic mode."
+    },
+    {
+      "notes": [
+        {
+          "number": 0,
+          "name": "C-2"
+        }
+      ],
+      "action": "Dynamics mod wheel",
+      "group": "velocity selection",
+      "sourcePage": 20,
+      "description": "Send note-on at velocity 16 to select this articulation or dynamic mode."
+    },
+    {
+      "notes": [
+        {
+          "number": 0,
+          "name": "C-2"
+        }
+      ],
+      "action": "Dynamics crescendo",
+      "group": "velocity selection",
+      "sourcePage": 20,
+      "description": "Send note-on at velocity 17 to select this articulation or dynamic mode."
+    },
+    {
+      "notes": [
+        {
+          "number": 0,
+          "name": "C-2"
+        }
+      ],
+      "action": "Dynamics decrescendo",
+      "group": "velocity selection",
+      "sourcePage": 20,
+      "description": "Send note-on at velocity 18 to select this articulation or dynamic mode."
+    },
+    {
+      "notes": [
+        {
+          "number": 0,
+          "name": "C-2"
+        }
+      ],
+      "action": "Dynamics sforzato",
+      "group": "velocity selection",
+      "sourcePage": 20,
+      "description": "Send note-on at velocity 19 to select this articulation or dynamic mode."
+    },
+    {
+      "notes": [
+        {
+          "number": 0,
+          "name": "C-2"
+        }
+      ],
+      "action": "Dynamics fortepiano",
+      "group": "velocity selection",
+      "sourcePage": 20,
+      "description": "Send note-on at velocity 20 to select this articulation or dynamic mode."
+    },
+    {
+      "notes": [
+        {
+          "number": 97,
+          "name": "C#6"
+        }
+      ],
+      "action": "Divisi A",
+      "group": "divisi",
+      "sourcePage": 11
+    },
+    {
+      "notes": [
+        {
+          "number": 98,
+          "name": "D6"
+        }
+      ],
+      "action": "Auto divisi",
+      "group": "divisi",
+      "sourcePage": 11
+    },
+    {
+      "notes": [
+        {
+          "number": 99,
+          "name": "D#6"
+        }
+      ],
+      "action": "Divisi B",
+      "group": "divisi",
+      "sourcePage": 11
+    },
+    {
+      "notes": [
+        {
+          "number": 100,
+          "name": "E6"
+        }
+      ],
+      "action": "Auto legato",
+      "group": "legato",
+      "sourcePage": 12
+    },
+    {
+      "notes": [
+        {
+          "number": 102,
+          "name": "F#6"
+        }
+      ],
+      "action": "Short legato",
+      "group": "legato",
+      "sourcePage": 12
+    },
+    {
+      "notes": [
+        {
+          "number": 104,
+          "name": "G#6"
+        }
+      ],
+      "action": "Slurred legato",
+      "group": "legato",
+      "sourcePage": 12
+    },
+    {
+      "notes": [
+        {
+          "number": 106,
+          "name": "A#6"
+        }
+      ],
+      "action": "Portamento legato",
+      "group": "legato",
+      "sourcePage": 12
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "vendorId": "sonokinetic",
+  "libraryId": "orchestral-strings",
+  "instrumentId": "violas",
+  "productVersion": "unspecified",
+  "completeness": "partial",
+  "scope": "Documented library-wide defaults; behavior depends on mode and selected articulation. Assignments can be changed. Individual patches have not been independently tested.",
+  "source": {
+    "title": "Sonokinetic Orchestral Strings Reference Manual",
+    "location": "T:/libmanuals/1.Sonokinetic Strings Product Manual.pdf",
+    "access": "Local product manual",
+    "pages": "PDF pages 6-12, 20"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics",
+      "sourcePage": 8,
+      "notes": "Mod wheel controls dynamics when Mod Wheel mode is selected; sustained articulations crossfade dynamic layers, while shorts use played velocity."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 11
+      },
+      "parameter": "Articulation morph",
+      "sourcePage": 9,
+      "notes": "Defaults to CC11 and crossfades between two stacked articulations; can be reassigned in Options."
+    }
+  ]
+}

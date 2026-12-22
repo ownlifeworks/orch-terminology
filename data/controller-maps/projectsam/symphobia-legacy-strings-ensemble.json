@@ -1,0 +1,70 @@
+{
+  "vendorId": "projectsam",
+  "libraryId": "symphobia",
+  "instrumentId": "strings-ensemble",
+  "productVersion": "legacy manual (includes 1.1 update)",
+  "completeness": "partial",
+  "scope": "Legacy Symphobia Player controls for applicable String Section ensemble and keyswitch programs as described in the reference manual including the 1.1 bonus update. Availability varies by patch and articulation; individual patches have not been independently tested. These assignments are not established for the redesigned 2.0 interface. PDF page numbers.",
+  "source": {
+    "title": "ProjectSAM Symphobia Reference Manual (includes 1.1 bonus update)",
+    "location": "https://images.thomann.de/pics/prod/216897_manual.pdf",
+    "access": "Public ProjectSAM manual hosted by retailer",
+    "pages": "PDF pages 11–18, 22 and 62"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 20
+      },
+      "parameter": "Simulated legato on/off",
+      "sourcePage": 17,
+      "notes": "Available for sustained articulations and keyswitch programs containing sustains. Enables monophonic, simulated gapless transitions; this is not sampled true legato."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 21
+      },
+      "parameter": "Repetition variation on/off",
+      "sourcePage": 17,
+      "notes": "For short articulations. Adds random neighboring-zone variation to the always-on round robin; default varies by program. Pre-recorded effects do not have repetition."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 22
+      },
+      "parameter": "Octaver on/off",
+      "sourcePage": 16,
+      "notes": "Available for ensemble programs; adds an octave to played pitches."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 23
+      },
+      "parameter": "Cluster generator on/off",
+      "sourcePage": 18,
+      "notes": "Available only in various ensemble programs; not established for every patch. Generates clusters around played notes and cannot be combined with pre-recorded clusters."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 24
+      },
+      "parameter": "Reverb on/off",
+      "sourcePage": 17,
+      "notes": "The on/off switch controls the internal reverb; dry/wet is adjusted separately."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 25
+      },
+      "parameter": "Master EQ on/off",
+      "sourcePage": 17,
+      "notes": "The manual describes this switch for all programs; orchestral programs have EQ enabled by default."
+    }
+  ]
+}

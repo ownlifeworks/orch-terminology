@@ -1,0 +1,42 @@
+{
+  "vendorId": "eastwest-sounds",
+  "libraryId": "hollywood-orchestra-opus-edition",
+  "instrumentId": "violins-i",
+  "productVersion": "Opus Edition (manual revision unspecified)",
+  "completeness": "partial",
+  "scope": "Trill instrument switch assignments as described in the Hollywood Strings instrument reference in the Opus Edition manual. The individual factory patch and its mapping in a specific Opus version have not been independently tested; does not describe KS Master instrument layouts. Printed manual page numbers.",
+  "noteNaming": "EastWest convention: middle C is C3 / MIDI 60, inferred from EastWest Hollywood Strings documentation.",
+  "generalNotes": [
+    "The manual describes these switches for the trill instruments of all string sections except basses. Opus articulation mappings may be editable; confirm the loaded factory patch and version."
+  ],
+  "source": {
+    "title": "EastWest Hollywood Orchestra Opus Edition User Manual",
+    "location": "https://manuals.plus/m/06d67cfb11c8f5dbe40bc070918b1d89fd560fc5d93e2bd7221d97086aaff8a2",
+    "access": "Public mirror of EastWest manual",
+    "pages": "Printed manual pages 90–91, 135–139; sourcePage refers to printed page numbers."
+  },
+  "mappings": [
+    {
+      "notes": [
+        {
+          "number": 24,
+          "name": "C0"
+        }
+      ],
+      "action": "Select semitone trill",
+      "group": "trill interval",
+      "sourcePage": 91
+    },
+    {
+      "notes": [
+        {
+          "number": 25,
+          "name": "C#0"
+        }
+      ],
+      "action": "Select whole-tone trill",
+      "group": "trill interval",
+      "sourcePage": 91
+    }
+  ]
+}

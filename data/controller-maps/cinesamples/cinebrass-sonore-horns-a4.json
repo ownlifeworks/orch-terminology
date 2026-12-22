@@ -1,0 +1,79 @@
+{
+  "vendorId": "cinesamples",
+  "libraryId": "cinebrass-sonore",
+  "instrumentId": "horns-a4",
+  "productVersion": "unspecified",
+  "completeness": "partial",
+  "scope": "Kontakt instrument controller assignments documented on the manufacturer product page. Product version is not specified; the individual factory patch has not been independently tested. Controls and assignments may be changed.",
+  "source": {
+    "title": "CineBrass Sonore product page, Active CC Table",
+    "location": "https://store.cinesamples.com/products/cinebrass-sonore",
+    "access": "Public manufacturer product page",
+    "pages": "Single web page, Active CC Table and instrument sections; sourcePage 1 denotes the web page."
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics",
+      "sourcePage": 1,
+      "notes": "Controls dynamics for legato and sustained sounds; short articulation dynamics use playing-note velocity."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 20
+      },
+      "parameter": "Overlay volume",
+      "sourcePage": 1,
+      "notes": "User-changeable assignment; overlay amount is also affected by playing-note velocity."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 21
+      },
+      "parameter": "Legato transition speed",
+      "sourcePage": 1,
+      "notes": "User-changeable assignment; shortens or lengthens the transition sample."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 22
+      },
+      "parameter": "Legato sample volume",
+      "sourcePage": 1,
+      "notes": "User-changeable assignment."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 23
+      },
+      "parameter": "Release sample volume",
+      "sourcePage": 1,
+      "notes": "User-changeable assignment for the release samples."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 24
+      },
+      "parameter": "Legato reverb compensation volume",
+      "sourcePage": 1,
+      "notes": "User-changeable assignment; controls reverb compensation following a legato transition. The product page says this requires the reverb return to be on."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 64
+      },
+      "parameter": "Legato finger pedaling",
+      "sourcePage": 1,
+      "notes": "Pedal assists legato finger pedaling."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# Sonokinetic Orchestral and Sordino Strings MIDI research
+
+Sources: `T:/libmanuals/1.Sonokinetic Strings Product Manual.pdf` and `T:/libmanuals/1.Sonokinetic Sordino Strings Product Manual.pdf`, PDF pages 6-12 and 20. Both unversioned manuals document mod-wheel dynamics when Mod Wheel mode is selected and CC11 as the default articulation-morph control. CC11 crossfades two stacked articulations; it should not be described as ordinary global expression. Short-note dynamics also use played velocity. Individual patches were not independently tested.
+
+Page 20 explicitly identifies C-2 as MIDI note 0 and assigns functions by its note-on velocity. The maps preserve each velocity in the mapping description, together with the documented divisi and legato switches on pages 11-12. Note names follow the manual's implied C3 = MIDI 60 convention. The maps are partial and omit other block, phrase and mode switches; the manual refers to the lowest three keys of an 88-key keyboard for mode selection but calls the phrase switch B-2, which does not match that physical range under its stated note convention. Do not infer the remaining mode notes without patch verification.

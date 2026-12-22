@@ -1,0 +1,7 @@
+# CineBrass Sonore MIDI research
+
+Cinesamples' [product page](https://store.cinesamples.com/products/cinebrass-sonore), Active CC Table and Trumpets/Horns sections document the Kontakt instrument's controller assignments. The two catalog entries receive partial maps: CC1 for sustained and legato dynamics, CC20–24 for overlay, legato and release controls, and CC64 for legato finger pedaling. CC2 controls principal trumpet vibrato and applies only to the trumpet entry. The page marks CC2 and CC20–24 user-changeable and says note velocity controls short dynamics and overlay amount. Reverb compensation depends on the reverb return being on. Individual patches were not tested.
+
+The product page does not specify the version of its control table. The vendor's [compatibility chart](https://support.cinesamples.com/hc/en-us/articles/4407380353175-Cinesamples-Product-Compatibility-Version-Chart) lists version 1.0.0, but does not independently bind the table to that version; maps therefore use `unspecified`. Source page 1 denotes the single web page, not a PDF page.
+
+The product page describes red latching articulation switches and green non-latching overlay switches, but does not establish numeric note assignments or octave convention. No numeric keyswitch maps are published on this evidence. Missing maps indicate unknown assignments, not absence of keyswitches. Verify the relevant factory patches and version before adding note numbers.

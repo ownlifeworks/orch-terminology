@@ -1,0 +1,34 @@
+{
+  "vendorId": "cinesamples",
+  "libraryId": "cinebrass-pro",
+  "instrumentId": "horns-a12",
+  "productVersion": "1.5",
+  "completeness": "partial",
+  "scope": "Documented main Articulations mapping preset behavior for Twelve Horn Ensemble Articulations. Individual patches and presets have not been independently inspected. Presets and assignments are editable; mappings do not describe separate True Legato, effects, or other patches. PDF page numbers.",
+  "source": {
+    "title": "CineBrass Pro v1.5 User Manual",
+    "location": "https://cinesamples-production-assets.s3.amazonaws.com/uploads/download/file/22/d7f49e9b-f776-4280-bf7d-4423becf634e.pdf",
+    "access": "Public manufacturer manual",
+    "pages": "PDF pages 3–6"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics",
+      "sourcePage": 5,
+      "notes": "Mod wheel controls sustain and short dynamics in Velocity, Velocity Inverse, Keyswitch and MIDI CC mapping presets. In Keyswitch Velocity Dynamics, it controls sustain dynamics while short dynamics use playing-note velocity. Assignments may be changed."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 3
+      },
+      "parameter": "Short articulation selection",
+      "sourcePage": 5,
+      "notes": "Applicable when the MIDI CC Map preset is selected: chooses eighth-, quarter-, or half-note shorts. Playing-note velocity also determines sustain versus short. The manual does not give CC value ranges or establish that this preset is active on load."
+    }
+  ]
+}

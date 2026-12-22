@@ -36308,6 +36308,39 @@
         "articulationId": "tenuto",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.5",
+        "completeness": "partial",
+        "scope": "Documented main Articulations mapping preset behavior for Horn Solo Articulations. Individual patches and presets have not been independently inspected. Presets and assignments are editable; mappings do not describe separate True Legato, effects, or other patches. PDF page numbers.",
+        "source": {
+          "title": "CineBrass Pro v1.5 User Manual",
+          "location": "https://cinesamples-production-assets.s3.amazonaws.com/uploads/download/file/22/d7f49e9b-f776-4280-bf7d-4423becf634e.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF pages 3–6"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 5,
+            "notes": "Mod wheel controls sustain and short dynamics in Velocity, Velocity Inverse, Keyswitch and MIDI CC mapping presets. In Keyswitch Velocity Dynamics, it controls sustain dynamics while short dynamics use playing-note velocity. Assignments may be changed."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 3
+            },
+            "parameter": "Short articulation selection",
+            "sourcePage": 5,
+            "notes": "Applicable when the MIDI CC Map preset is selected: chooses eighth-, quarter-, or half-note shorts. Playing-note velocity also determines sustain versus short. The manual does not give CC value ranges or establish that this preset is active on load."
+          }
+        ]
+      }
     ]
   },
   {
@@ -36336,6 +36369,39 @@
       {
         "articulationId": "tenuto",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.5",
+        "completeness": "partial",
+        "scope": "Documented main Articulations mapping preset behavior for Twelve Horn Ensemble Articulations. Individual patches and presets have not been independently inspected. Presets and assignments are editable; mappings do not describe separate True Legato, effects, or other patches. PDF page numbers.",
+        "source": {
+          "title": "CineBrass Pro v1.5 User Manual",
+          "location": "https://cinesamples-production-assets.s3.amazonaws.com/uploads/download/file/22/d7f49e9b-f776-4280-bf7d-4423becf634e.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF pages 3–6"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 5,
+            "notes": "Mod wheel controls sustain and short dynamics in Velocity, Velocity Inverse, Keyswitch and MIDI CC mapping presets. In Keyswitch Velocity Dynamics, it controls sustain dynamics while short dynamics use playing-note velocity. Assignments may be changed."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 3
+            },
+            "parameter": "Short articulation selection",
+            "sourcePage": 5,
+            "notes": "Applicable when the MIDI CC Map preset is selected: chooses eighth-, quarter-, or half-note shorts. Playing-note velocity also determines sustain versus short. The manual does not give CC value ranges or establish that this preset is active on load."
+          }
+        ]
       }
     ]
   },
@@ -36389,6 +36455,39 @@
         "articulationId": "tenuto",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.5",
+        "completeness": "partial",
+        "scope": "Documented main Articulations mapping preset behavior for Trombone Solo Articulations. Individual patches and presets have not been independently inspected. Presets and assignments are editable; mappings do not describe separate True Legato, effects, or other patches. PDF page numbers.",
+        "source": {
+          "title": "CineBrass Pro v1.5 User Manual",
+          "location": "https://cinesamples-production-assets.s3.amazonaws.com/uploads/download/file/22/d7f49e9b-f776-4280-bf7d-4423becf634e.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF pages 3–6"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 5,
+            "notes": "Mod wheel controls sustain and short dynamics in Velocity, Velocity Inverse, Keyswitch and MIDI CC mapping presets. In Keyswitch Velocity Dynamics, it controls sustain dynamics while short dynamics use playing-note velocity. Assignments may be changed."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 3
+            },
+            "parameter": "Short articulation selection",
+            "sourcePage": 5,
+            "notes": "Applicable when the MIDI CC Map preset is selected: chooses eighth-, quarter-, or half-note shorts. Playing-note velocity also determines sustain versus short. The manual does not give CC value ranges or establish that this preset is active on load."
+          }
+        ]
+      }
     ]
   },
   {
@@ -36428,6 +36527,39 @@
           "muted"
         ]
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.5",
+        "completeness": "partial",
+        "scope": "Documented main Articulations mapping preset behavior for Trombones Ensemble Muted and Harmon Mute Articulations. Individual patches and presets have not been independently inspected. Presets and assignments are editable; mappings do not describe separate True Legato, effects, or other patches. PDF page numbers.",
+        "source": {
+          "title": "CineBrass Pro v1.5 User Manual",
+          "location": "https://cinesamples-production-assets.s3.amazonaws.com/uploads/download/file/22/d7f49e9b-f776-4280-bf7d-4423becf634e.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF pages 3–6"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 5,
+            "notes": "Mod wheel controls sustain and short dynamics in Velocity, Velocity Inverse, Keyswitch and MIDI CC mapping presets. In Keyswitch Velocity Dynamics, it controls sustain dynamics while short dynamics use playing-note velocity. Assignments may be changed."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 3
+            },
+            "parameter": "Short articulation selection",
+            "sourcePage": 5,
+            "notes": "Applicable when the MIDI CC Map preset is selected: chooses eighth-, quarter-, or half-note shorts. Playing-note velocity also determines sustain versus short. The manual does not give CC value ranges or establish that this preset is active on load."
+          }
+        ]
+      }
     ]
   },
   {
@@ -36454,6 +36586,39 @@
       {
         "articulationId": "tenuto",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.5",
+        "completeness": "partial",
+        "scope": "Documented main Articulations mapping preset behavior for Trumpet Solo Articulations. Individual patches and presets have not been independently inspected. Presets and assignments are editable; mappings do not describe separate True Legato, effects, or other patches. PDF page numbers.",
+        "source": {
+          "title": "CineBrass Pro v1.5 User Manual",
+          "location": "https://cinesamples-production-assets.s3.amazonaws.com/uploads/download/file/22/d7f49e9b-f776-4280-bf7d-4423becf634e.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF pages 3–6"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 5,
+            "notes": "Mod wheel controls sustain and short dynamics in Velocity, Velocity Inverse, Keyswitch and MIDI CC mapping presets. In Keyswitch Velocity Dynamics, it controls sustain dynamics while short dynamics use playing-note velocity. Assignments may be changed."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 3
+            },
+            "parameter": "Short articulation selection",
+            "sourcePage": 5,
+            "notes": "Applicable when the MIDI CC Map preset is selected: chooses eighth-, quarter-, or half-note shorts. Playing-note velocity also determines sustain versus short. The manual does not give CC value ranges or establish that this preset is active on load."
+          }
+        ]
       }
     ]
   },
@@ -36490,6 +36655,39 @@
           "muted"
         ]
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.5",
+        "completeness": "partial",
+        "scope": "Documented main Articulations mapping preset behavior for Trumpets Ensemble Muted and Harmon Mute Articulations. Individual patches and presets have not been independently inspected. Presets and assignments are editable; mappings do not describe separate True Legato, effects, or other patches. PDF page numbers.",
+        "source": {
+          "title": "CineBrass Pro v1.5 User Manual",
+          "location": "https://cinesamples-production-assets.s3.amazonaws.com/uploads/download/file/22/d7f49e9b-f776-4280-bf7d-4423becf634e.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF pages 3–6"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 5,
+            "notes": "Mod wheel controls sustain and short dynamics in Velocity, Velocity Inverse, Keyswitch and MIDI CC mapping presets. In Keyswitch Velocity Dynamics, it controls sustain dynamics while short dynamics use playing-note velocity. Assignments may be changed."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 3
+            },
+            "parameter": "Short articulation selection",
+            "sourcePage": 5,
+            "notes": "Applicable when the MIDI CC Map preset is selected: chooses eighth-, quarter-, or half-note shorts. Playing-note velocity also determines sustain versus short. The manual does not give CC value ranges or establish that this preset is active on load."
+          }
+        ]
+      }
     ]
   },
   {
@@ -36517,6 +36715,39 @@
         "articulationId": "tenuto",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.5",
+        "completeness": "partial",
+        "scope": "Documented main Articulations mapping preset behavior for Tuba Solo Articulations. Individual patches and presets have not been independently inspected. Presets and assignments are editable; mappings do not describe separate True Legato, effects, or other patches. PDF page numbers.",
+        "source": {
+          "title": "CineBrass Pro v1.5 User Manual",
+          "location": "https://cinesamples-production-assets.s3.amazonaws.com/uploads/download/file/22/d7f49e9b-f776-4280-bf7d-4423becf634e.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF pages 3–6"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 5,
+            "notes": "Mod wheel controls sustain and short dynamics in Velocity, Velocity Inverse, Keyswitch and MIDI CC mapping presets. In Keyswitch Velocity Dynamics, it controls sustain dynamics while short dynamics use playing-note velocity. Assignments may be changed."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 3
+            },
+            "parameter": "Short articulation selection",
+            "sourcePage": 5,
+            "notes": "Applicable when the MIDI CC Map preset is selected: chooses eighth-, quarter-, or half-note shorts. Playing-note velocity also determines sustain versus short. The manual does not give CC value ranges or establish that this preset is active on load."
+          }
+        ]
+      }
     ]
   },
   {
@@ -36539,6 +36770,84 @@
       {
         "articulationId": "sustains",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Kontakt instrument controller assignments documented on the manufacturer product page. Product version is not specified; the individual factory patch has not been independently tested. Controls and assignments may be changed.",
+        "source": {
+          "title": "CineBrass Sonore product page, Active CC Table",
+          "location": "https://store.cinesamples.com/products/cinebrass-sonore",
+          "access": "Public manufacturer product page",
+          "pages": "Single web page, Active CC Table and instrument sections; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 1,
+            "notes": "Controls dynamics for legato and sustained sounds; short articulation dynamics use playing-note velocity."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Overlay volume",
+            "sourcePage": 1,
+            "notes": "User-changeable assignment; overlay amount is also affected by playing-note velocity."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 21
+            },
+            "parameter": "Legato transition speed",
+            "sourcePage": 1,
+            "notes": "User-changeable assignment; shortens or lengthens the transition sample."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "Legato sample volume",
+            "sourcePage": 1,
+            "notes": "User-changeable assignment."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 23
+            },
+            "parameter": "Release sample volume",
+            "sourcePage": 1,
+            "notes": "User-changeable assignment for the release samples."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 24
+            },
+            "parameter": "Legato reverb compensation volume",
+            "sourcePage": 1,
+            "notes": "User-changeable assignment; controls reverb compensation following a legato transition. The product page says this requires the reverb return to be on."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 64
+            },
+            "parameter": "Legato finger pedaling",
+            "sourcePage": 1,
+            "notes": "Pedal assists legato finger pedaling."
+          }
+        ]
       }
     ]
   },
@@ -36578,6 +36887,93 @@
       {
         "articulationId": "swells",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Kontakt instrument controller assignments documented on the manufacturer product page. Product version is not specified; the individual factory patch has not been independently tested. Controls and assignments may be changed.",
+        "source": {
+          "title": "CineBrass Sonore product page, Active CC Table",
+          "location": "https://store.cinesamples.com/products/cinebrass-sonore",
+          "access": "Public manufacturer product page",
+          "pages": "Single web page, Active CC Table and instrument sections; sourcePage 1 denotes the web page."
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 1,
+            "notes": "Controls dynamics for legato and sustained sounds; short articulation dynamics use playing-note velocity."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 2
+            },
+            "parameter": "Principal trumpet vibrato",
+            "sourcePage": 1,
+            "notes": "Trumpet only; user-changeable assignment controls the amount of vibrato from Trumpet 1."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Overlay volume",
+            "sourcePage": 1,
+            "notes": "User-changeable assignment; overlay amount is also affected by playing-note velocity."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 21
+            },
+            "parameter": "Legato transition speed",
+            "sourcePage": 1,
+            "notes": "User-changeable assignment; shortens or lengthens the transition sample."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "Legato sample volume",
+            "sourcePage": 1,
+            "notes": "User-changeable assignment."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 23
+            },
+            "parameter": "Release sample volume",
+            "sourcePage": 1,
+            "notes": "User-changeable assignment for the release samples."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 24
+            },
+            "parameter": "Legato reverb compensation volume",
+            "sourcePage": 1,
+            "notes": "User-changeable assignment; controls reverb compensation following a legato transition. The product page says this requires the reverb return to be on."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 64
+            },
+            "parameter": "Legato finger pedaling",
+            "sourcePage": 1,
+            "notes": "Pedal assists legato finger pedaling."
+          }
+        ]
       }
     ]
   },
@@ -36899,6 +37295,84 @@
         "articulationId": "trills",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "Opus Edition (manual revision unspecified)",
+        "completeness": "partial",
+        "scope": "Performance script assignments described in the Opus Edition manual for Hollywood Strings. Each control applies only where the relevant script or feature is available; availability and defaults vary by instrument and articulation. Individual patches and installed software versions have not been independently tested. Source pages are printed manual page numbers.",
+        "source": {
+          "title": "EastWest Hollywood Orchestra Opus Edition User Manual",
+          "location": "https://manuals.plus/m/06d67cfb11c8f5dbe40bc070918b1d89fd560fc5d93e2bd7221d97086aaff8a2",
+          "access": "Public mirror of EastWest manual",
+          "pages": "Printed manual pages 90–91, 135–139; sourcePage refers to printed page numbers."
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 5
+            },
+            "parameter": "Legato or portamento script time",
+            "sourcePage": 136,
+            "notes": "When the emulated legato or portamento script is available and enabled, values 0–127 control its Time setting. These scripts do not use sampled true legato transitions."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 15
+            },
+            "parameter": "Simulated con sordino on/off",
+            "sourcePage": 137,
+            "notes": "When the con sordino performance script is available: 0–63 off, 64–127 on. This is a simulated mute, not a sampled muted articulation."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "True legato monophonic mode",
+            "sourcePage": 137,
+            "notes": "For instruments using the Monophonic True Legato script, the performance-script table says 0–63 enables polyphony and 64–127 monophony. The manual’s older Hollywood Strings instrument description gives the opposite polarity; verify the loaded patch and engine."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 36
+            },
+            "parameter": "Round robin reset",
+            "sourcePage": 138,
+            "notes": "For applicable round-robin instruments: any value resets the sequence of sample alternations."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 57
+            },
+            "parameter": "Simulated legato script on/off",
+            "sourcePage": 136,
+            "notes": "When the emulated legato performance script is available: 0–63 off, 64–127 on. The prose calls this portamento in one sentence, but the table and legato section identify CC57 as legato."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 65
+            },
+            "parameter": "Simulated portamento script on/off",
+            "sourcePage": 136,
+            "notes": "When the emulated portamento performance script is available: 0–63 off, 64–127 on."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 69
+            },
+            "parameter": "Repetition script on/off",
+            "sourcePage": 136,
+            "notes": "When the repetition performance script is available: 0–63 off, 64–127 on. This script differs from sampled round robin."
+          }
+        ]
+      }
     ]
   },
   {
@@ -37080,6 +37554,134 @@
       {
         "articulationId": "trills",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "Opus Edition (manual revision unspecified)",
+        "completeness": "partial",
+        "scope": "Performance script assignments described in the Opus Edition manual for Hollywood Strings. Each control applies only where the relevant script or feature is available; availability and defaults vary by instrument and articulation. Individual patches and installed software versions have not been independently tested. Source pages are printed manual page numbers.",
+        "source": {
+          "title": "EastWest Hollywood Orchestra Opus Edition User Manual",
+          "location": "https://manuals.plus/m/06d67cfb11c8f5dbe40bc070918b1d89fd560fc5d93e2bd7221d97086aaff8a2",
+          "access": "Public mirror of EastWest manual",
+          "pages": "Printed manual pages 90–91, 135–139; sourcePage refers to printed page numbers."
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 5
+            },
+            "parameter": "Legato or portamento script time",
+            "sourcePage": 136,
+            "notes": "When the emulated legato or portamento script is available and enabled, values 0–127 control its Time setting. These scripts do not use sampled true legato transitions."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 15
+            },
+            "parameter": "Simulated con sordino on/off",
+            "sourcePage": 137,
+            "notes": "When the con sordino performance script is available: 0–63 off, 64–127 on. This is a simulated mute, not a sampled muted articulation."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "True legato monophonic mode",
+            "sourcePage": 137,
+            "notes": "For instruments using the Monophonic True Legato script, the performance-script table says 0–63 enables polyphony and 64–127 monophony. The manual’s older Hollywood Strings instrument description gives the opposite polarity; verify the loaded patch and engine."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 36
+            },
+            "parameter": "Round robin reset",
+            "sourcePage": 138,
+            "notes": "For applicable round-robin instruments: any value resets the sequence of sample alternations."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 57
+            },
+            "parameter": "Simulated legato script on/off",
+            "sourcePage": 136,
+            "notes": "When the emulated legato performance script is available: 0–63 off, 64–127 on. The prose calls this portamento in one sentence, but the table and legato section identify CC57 as legato."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 65
+            },
+            "parameter": "Simulated portamento script on/off",
+            "sourcePage": 136,
+            "notes": "When the emulated portamento performance script is available: 0–63 off, 64–127 on."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 69
+            },
+            "parameter": "Repetition script on/off",
+            "sourcePage": 136,
+            "notes": "When the repetition performance script is available: 0–63 off, 64–127 on. This script differs from sampled round robin."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 70
+            },
+            "parameter": "Finger position",
+            "sourcePage": 139,
+            "notes": "For compatible sustained instruments with finger position controls: 0–38 position 1, 39–76 position 2, 77–114 position 3, 115–127 position 4. Selection is a preference subject to available sampled notes and strings; not every articulation supports it."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "Opus Edition (manual revision unspecified)",
+        "completeness": "partial",
+        "scope": "Trill instrument switch assignments as described in the Hollywood Strings instrument reference in the Opus Edition manual. The individual factory patch and its mapping in a specific Opus version have not been independently tested; does not describe KS Master instrument layouts. Printed manual page numbers.",
+        "noteNaming": "EastWest convention: middle C is C3 / MIDI 60, inferred from EastWest Hollywood Strings documentation.",
+        "generalNotes": [
+          "The manual describes these switches for the trill instruments of all string sections except basses. Opus articulation mappings may be editable; confirm the loaded factory patch and version."
+        ],
+        "source": {
+          "title": "EastWest Hollywood Orchestra Opus Edition User Manual",
+          "location": "https://manuals.plus/m/06d67cfb11c8f5dbe40bc070918b1d89fd560fc5d93e2bd7221d97086aaff8a2",
+          "access": "Public mirror of EastWest manual",
+          "pages": "Printed manual pages 90–91, 135–139; sourcePage refers to printed page numbers."
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 24,
+                "name": "C0"
+              }
+            ],
+            "action": "Select semitone trill",
+            "group": "trill interval",
+            "sourcePage": 91
+          },
+          {
+            "notes": [
+              {
+                "number": 25,
+                "name": "C#0"
+              }
+            ],
+            "action": "Select whole-tone trill",
+            "group": "trill interval",
+            "sourcePage": 91
+          }
+        ]
       }
     ]
   },
@@ -38356,6 +38958,134 @@
         "articulationId": "trills",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "Opus Edition (manual revision unspecified)",
+        "completeness": "partial",
+        "scope": "Performance script assignments described in the Opus Edition manual for Hollywood Strings. Each control applies only where the relevant script or feature is available; availability and defaults vary by instrument and articulation. Individual patches and installed software versions have not been independently tested. Source pages are printed manual page numbers.",
+        "source": {
+          "title": "EastWest Hollywood Orchestra Opus Edition User Manual",
+          "location": "https://manuals.plus/m/06d67cfb11c8f5dbe40bc070918b1d89fd560fc5d93e2bd7221d97086aaff8a2",
+          "access": "Public mirror of EastWest manual",
+          "pages": "Printed manual pages 90–91, 135–139; sourcePage refers to printed page numbers."
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 5
+            },
+            "parameter": "Legato or portamento script time",
+            "sourcePage": 136,
+            "notes": "When the emulated legato or portamento script is available and enabled, values 0–127 control its Time setting. These scripts do not use sampled true legato transitions."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 15
+            },
+            "parameter": "Simulated con sordino on/off",
+            "sourcePage": 137,
+            "notes": "When the con sordino performance script is available: 0–63 off, 64–127 on. This is a simulated mute, not a sampled muted articulation."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "True legato monophonic mode",
+            "sourcePage": 137,
+            "notes": "For instruments using the Monophonic True Legato script, the performance-script table says 0–63 enables polyphony and 64–127 monophony. The manual’s older Hollywood Strings instrument description gives the opposite polarity; verify the loaded patch and engine."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 36
+            },
+            "parameter": "Round robin reset",
+            "sourcePage": 138,
+            "notes": "For applicable round-robin instruments: any value resets the sequence of sample alternations."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 57
+            },
+            "parameter": "Simulated legato script on/off",
+            "sourcePage": 136,
+            "notes": "When the emulated legato performance script is available: 0–63 off, 64–127 on. The prose calls this portamento in one sentence, but the table and legato section identify CC57 as legato."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 65
+            },
+            "parameter": "Simulated portamento script on/off",
+            "sourcePage": 136,
+            "notes": "When the emulated portamento performance script is available: 0–63 off, 64–127 on."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 69
+            },
+            "parameter": "Repetition script on/off",
+            "sourcePage": 136,
+            "notes": "When the repetition performance script is available: 0–63 off, 64–127 on. This script differs from sampled round robin."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 70
+            },
+            "parameter": "Finger position",
+            "sourcePage": 139,
+            "notes": "For compatible sustained instruments with finger position controls: 0–38 position 1, 39–76 position 2, 77–114 position 3, 115–127 position 4. Selection is a preference subject to available sampled notes and strings; not every articulation supports it."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "Opus Edition (manual revision unspecified)",
+        "completeness": "partial",
+        "scope": "Trill instrument switch assignments as described in the Hollywood Strings instrument reference in the Opus Edition manual. The individual factory patch and its mapping in a specific Opus version have not been independently tested; does not describe KS Master instrument layouts. Printed manual page numbers.",
+        "noteNaming": "EastWest convention: middle C is C3 / MIDI 60, inferred from EastWest Hollywood Strings documentation.",
+        "generalNotes": [
+          "The manual describes these switches for the trill instruments of all string sections except basses. Opus articulation mappings may be editable; confirm the loaded factory patch and version."
+        ],
+        "source": {
+          "title": "EastWest Hollywood Orchestra Opus Edition User Manual",
+          "location": "https://manuals.plus/m/06d67cfb11c8f5dbe40bc070918b1d89fd560fc5d93e2bd7221d97086aaff8a2",
+          "access": "Public mirror of EastWest manual",
+          "pages": "Printed manual pages 90–91, 135–139; sourcePage refers to printed page numbers."
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 24,
+                "name": "C0"
+              }
+            ],
+            "action": "Select semitone trill",
+            "group": "trill interval",
+            "sourcePage": 91
+          },
+          {
+            "notes": [
+              {
+                "number": 25,
+                "name": "C#0"
+              }
+            ],
+            "action": "Select whole-tone trill",
+            "group": "trill interval",
+            "sourcePage": 91
+          }
+        ]
+      }
     ]
   },
   {
@@ -38449,6 +39179,134 @@
         "articulationId": "trills",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "Opus Edition (manual revision unspecified)",
+        "completeness": "partial",
+        "scope": "Performance script assignments described in the Opus Edition manual for Hollywood Strings. Each control applies only where the relevant script or feature is available; availability and defaults vary by instrument and articulation. Individual patches and installed software versions have not been independently tested. Source pages are printed manual page numbers.",
+        "source": {
+          "title": "EastWest Hollywood Orchestra Opus Edition User Manual",
+          "location": "https://manuals.plus/m/06d67cfb11c8f5dbe40bc070918b1d89fd560fc5d93e2bd7221d97086aaff8a2",
+          "access": "Public mirror of EastWest manual",
+          "pages": "Printed manual pages 90–91, 135–139; sourcePage refers to printed page numbers."
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 5
+            },
+            "parameter": "Legato or portamento script time",
+            "sourcePage": 136,
+            "notes": "When the emulated legato or portamento script is available and enabled, values 0–127 control its Time setting. These scripts do not use sampled true legato transitions."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 15
+            },
+            "parameter": "Simulated con sordino on/off",
+            "sourcePage": 137,
+            "notes": "When the con sordino performance script is available: 0–63 off, 64–127 on. This is a simulated mute, not a sampled muted articulation."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "True legato monophonic mode",
+            "sourcePage": 137,
+            "notes": "For instruments using the Monophonic True Legato script, the performance-script table says 0–63 enables polyphony and 64–127 monophony. The manual’s older Hollywood Strings instrument description gives the opposite polarity; verify the loaded patch and engine."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 36
+            },
+            "parameter": "Round robin reset",
+            "sourcePage": 138,
+            "notes": "For applicable round-robin instruments: any value resets the sequence of sample alternations."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 57
+            },
+            "parameter": "Simulated legato script on/off",
+            "sourcePage": 136,
+            "notes": "When the emulated legato performance script is available: 0–63 off, 64–127 on. The prose calls this portamento in one sentence, but the table and legato section identify CC57 as legato."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 65
+            },
+            "parameter": "Simulated portamento script on/off",
+            "sourcePage": 136,
+            "notes": "When the emulated portamento performance script is available: 0–63 off, 64–127 on."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 69
+            },
+            "parameter": "Repetition script on/off",
+            "sourcePage": 136,
+            "notes": "When the repetition performance script is available: 0–63 off, 64–127 on. This script differs from sampled round robin."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 70
+            },
+            "parameter": "Finger position",
+            "sourcePage": 139,
+            "notes": "For compatible sustained instruments with finger position controls: 0–38 position 1, 39–76 position 2, 77–114 position 3, 115–127 position 4. Selection is a preference subject to available sampled notes and strings; not every articulation supports it."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "Opus Edition (manual revision unspecified)",
+        "completeness": "partial",
+        "scope": "Trill instrument switch assignments as described in the Hollywood Strings instrument reference in the Opus Edition manual. The individual factory patch and its mapping in a specific Opus version have not been independently tested; does not describe KS Master instrument layouts. Printed manual page numbers.",
+        "noteNaming": "EastWest convention: middle C is C3 / MIDI 60, inferred from EastWest Hollywood Strings documentation.",
+        "generalNotes": [
+          "The manual describes these switches for the trill instruments of all string sections except basses. Opus articulation mappings may be editable; confirm the loaded factory patch and version."
+        ],
+        "source": {
+          "title": "EastWest Hollywood Orchestra Opus Edition User Manual",
+          "location": "https://manuals.plus/m/06d67cfb11c8f5dbe40bc070918b1d89fd560fc5d93e2bd7221d97086aaff8a2",
+          "access": "Public mirror of EastWest manual",
+          "pages": "Printed manual pages 90–91, 135–139; sourcePage refers to printed page numbers."
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 24,
+                "name": "C0"
+              }
+            ],
+            "action": "Select semitone trill",
+            "group": "trill interval",
+            "sourcePage": 91
+          },
+          {
+            "notes": [
+              {
+                "number": 25,
+                "name": "C#0"
+              }
+            ],
+            "action": "Select whole-tone trill",
+            "group": "trill interval",
+            "sourcePage": 91
+          }
+        ]
+      }
     ]
   },
   {
@@ -38525,6 +39383,134 @@
       {
         "articulationId": "trills",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "Opus Edition (manual revision unspecified)",
+        "completeness": "partial",
+        "scope": "Performance script assignments described in the Opus Edition manual for Hollywood Strings. Each control applies only where the relevant script or feature is available; availability and defaults vary by instrument and articulation. Individual patches and installed software versions have not been independently tested. Source pages are printed manual page numbers.",
+        "source": {
+          "title": "EastWest Hollywood Orchestra Opus Edition User Manual",
+          "location": "https://manuals.plus/m/06d67cfb11c8f5dbe40bc070918b1d89fd560fc5d93e2bd7221d97086aaff8a2",
+          "access": "Public mirror of EastWest manual",
+          "pages": "Printed manual pages 90–91, 135–139; sourcePage refers to printed page numbers."
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 5
+            },
+            "parameter": "Legato or portamento script time",
+            "sourcePage": 136,
+            "notes": "When the emulated legato or portamento script is available and enabled, values 0–127 control its Time setting. These scripts do not use sampled true legato transitions."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 15
+            },
+            "parameter": "Simulated con sordino on/off",
+            "sourcePage": 137,
+            "notes": "When the con sordino performance script is available: 0–63 off, 64–127 on. This is a simulated mute, not a sampled muted articulation."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "True legato monophonic mode",
+            "sourcePage": 137,
+            "notes": "For instruments using the Monophonic True Legato script, the performance-script table says 0–63 enables polyphony and 64–127 monophony. The manual’s older Hollywood Strings instrument description gives the opposite polarity; verify the loaded patch and engine."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 36
+            },
+            "parameter": "Round robin reset",
+            "sourcePage": 138,
+            "notes": "For applicable round-robin instruments: any value resets the sequence of sample alternations."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 57
+            },
+            "parameter": "Simulated legato script on/off",
+            "sourcePage": 136,
+            "notes": "When the emulated legato performance script is available: 0–63 off, 64–127 on. The prose calls this portamento in one sentence, but the table and legato section identify CC57 as legato."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 65
+            },
+            "parameter": "Simulated portamento script on/off",
+            "sourcePage": 136,
+            "notes": "When the emulated portamento performance script is available: 0–63 off, 64–127 on."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 69
+            },
+            "parameter": "Repetition script on/off",
+            "sourcePage": 136,
+            "notes": "When the repetition performance script is available: 0–63 off, 64–127 on. This script differs from sampled round robin."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 70
+            },
+            "parameter": "Finger position",
+            "sourcePage": 139,
+            "notes": "For compatible sustained instruments with finger position controls: 0–38 position 1, 39–76 position 2, 77–114 position 3, 115–127 position 4. Selection is a preference subject to available sampled notes and strings; not every articulation supports it."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "Opus Edition (manual revision unspecified)",
+        "completeness": "partial",
+        "scope": "Trill instrument switch assignments as described in the Hollywood Strings instrument reference in the Opus Edition manual. The individual factory patch and its mapping in a specific Opus version have not been independently tested; does not describe KS Master instrument layouts. Printed manual page numbers.",
+        "noteNaming": "EastWest convention: middle C is C3 / MIDI 60, inferred from EastWest Hollywood Strings documentation.",
+        "generalNotes": [
+          "The manual describes these switches for the trill instruments of all string sections except basses. Opus articulation mappings may be editable; confirm the loaded factory patch and version."
+        ],
+        "source": {
+          "title": "EastWest Hollywood Orchestra Opus Edition User Manual",
+          "location": "https://manuals.plus/m/06d67cfb11c8f5dbe40bc070918b1d89fd560fc5d93e2bd7221d97086aaff8a2",
+          "access": "Public mirror of EastWest manual",
+          "pages": "Printed manual pages 90–91, 135–139; sourcePage refers to printed page numbers."
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 24,
+                "name": "C0"
+              }
+            ],
+            "action": "Select semitone trill",
+            "group": "trill interval",
+            "sourcePage": 91
+          },
+          {
+            "notes": [
+              {
+                "number": 25,
+                "name": "C#0"
+              }
+            ],
+            "action": "Select whole-tone trill",
+            "group": "trill interval",
+            "sourcePage": 91
+          }
+        ]
       }
     ]
   },
@@ -52198,6 +53184,75 @@
         "articulationId": "sustains",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "legacy manual (includes 1.1 update)",
+        "completeness": "partial",
+        "scope": "Legacy Symphobia Player controls for applicable Brass Section ensemble and keyswitch programs as described in the reference manual including the 1.1 bonus update. Availability varies by patch and articulation; individual patches have not been independently tested. These assignments are not established for the redesigned 2.0 interface. PDF page numbers.",
+        "source": {
+          "title": "ProjectSAM Symphobia Reference Manual (includes 1.1 bonus update)",
+          "location": "https://images.thomann.de/pics/prod/216897_manual.pdf",
+          "access": "Public ProjectSAM manual hosted by retailer",
+          "pages": "PDF pages 11–18, 22 and 62"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Simulated legato on/off",
+            "sourcePage": 17,
+            "notes": "Available for sustained articulations and keyswitch programs containing sustains. Enables monophonic, simulated gapless transitions; this is not sampled true legato."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 21
+            },
+            "parameter": "Repetition variation on/off",
+            "sourcePage": 17,
+            "notes": "For short articulations. Adds random neighboring-zone variation to the always-on round robin; default varies by program. Pre-recorded effects do not have repetition."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "Octaver on/off",
+            "sourcePage": 16,
+            "notes": "Available for ensemble programs; adds an octave to played pitches."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 23
+            },
+            "parameter": "Cluster generator on/off",
+            "sourcePage": 18,
+            "notes": "Available only in various ensemble programs; not established for every patch. Generates clusters around played notes and cannot be combined with pre-recorded clusters."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 24
+            },
+            "parameter": "Reverb on/off",
+            "sourcePage": 17,
+            "notes": "The on/off switch controls the internal reverb; dry/wet is adjusted separately."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 25
+            },
+            "parameter": "Master EQ on/off",
+            "sourcePage": 17,
+            "notes": "The manual describes this switch for all programs; orchestral programs have EQ enabled by default."
+          }
+        ]
+      }
     ]
   },
   {
@@ -52404,6 +53459,84 @@
         "articulationId": "trills",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "legacy manual (includes 1.1 update)",
+        "completeness": "partial",
+        "scope": "Legacy Symphobia Player controls for applicable Strings and Brass Section ensemble and keyswitch programs as described in the reference manual including the 1.1 bonus update. Availability varies by patch and articulation; individual patches have not been independently tested. These assignments are not established for the redesigned 2.0 interface. PDF page numbers.",
+        "source": {
+          "title": "ProjectSAM Symphobia Reference Manual (includes 1.1 bonus update)",
+          "location": "https://images.thomann.de/pics/prod/216897_manual.pdf",
+          "access": "Public ProjectSAM manual hosted by retailer",
+          "pages": "PDF pages 11–18, 22 and 62"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Trill articulation selection",
+            "sourcePage": 62,
+            "notes": "Only the 1.1 bonus STRBRS ENS TRILL patch: mod wheel selects crescendo at the bottom, marcato in the middle and staccato at the top. Exact CC value boundaries are not specified."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Simulated legato on/off",
+            "sourcePage": 17,
+            "notes": "Available for sustained articulations and keyswitch programs containing sustains. Enables monophonic, simulated gapless transitions; this is not sampled true legato."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 21
+            },
+            "parameter": "Repetition variation on/off",
+            "sourcePage": 17,
+            "notes": "For short articulations. Adds random neighboring-zone variation to the always-on round robin; default varies by program. Pre-recorded effects do not have repetition."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "Octaver on/off",
+            "sourcePage": 16,
+            "notes": "Available for ensemble programs; adds an octave to played pitches."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 23
+            },
+            "parameter": "Cluster generator on/off",
+            "sourcePage": 18,
+            "notes": "Available only in various ensemble programs; not established for every patch. Generates clusters around played notes and cannot be combined with pre-recorded clusters."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 24
+            },
+            "parameter": "Reverb on/off",
+            "sourcePage": 17,
+            "notes": "The on/off switch controls the internal reverb; dry/wet is adjusted separately."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 25
+            },
+            "parameter": "Master EQ on/off",
+            "sourcePage": 17,
+            "notes": "The manual describes this switch for all programs; orchestral programs have EQ enabled by default."
+          }
+        ]
+      }
     ]
   },
   {
@@ -52452,6 +53585,75 @@
       {
         "articulationId": "tremolo",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "legacy manual (includes 1.1 update)",
+        "completeness": "partial",
+        "scope": "Legacy Symphobia Player controls for applicable String Section ensemble and keyswitch programs as described in the reference manual including the 1.1 bonus update. Availability varies by patch and articulation; individual patches have not been independently tested. These assignments are not established for the redesigned 2.0 interface. PDF page numbers.",
+        "source": {
+          "title": "ProjectSAM Symphobia Reference Manual (includes 1.1 bonus update)",
+          "location": "https://images.thomann.de/pics/prod/216897_manual.pdf",
+          "access": "Public ProjectSAM manual hosted by retailer",
+          "pages": "PDF pages 11–18, 22 and 62"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Simulated legato on/off",
+            "sourcePage": 17,
+            "notes": "Available for sustained articulations and keyswitch programs containing sustains. Enables monophonic, simulated gapless transitions; this is not sampled true legato."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 21
+            },
+            "parameter": "Repetition variation on/off",
+            "sourcePage": 17,
+            "notes": "For short articulations. Adds random neighboring-zone variation to the always-on round robin; default varies by program. Pre-recorded effects do not have repetition."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "Octaver on/off",
+            "sourcePage": 16,
+            "notes": "Available for ensemble programs; adds an octave to played pitches."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 23
+            },
+            "parameter": "Cluster generator on/off",
+            "sourcePage": 18,
+            "notes": "Available only in various ensemble programs; not established for every patch. Generates clusters around played notes and cannot be combined with pre-recorded clusters."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 24
+            },
+            "parameter": "Reverb on/off",
+            "sourcePage": 17,
+            "notes": "The on/off switch controls the internal reverb; dry/wet is adjusted separately."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 25
+            },
+            "parameter": "Master EQ on/off",
+            "sourcePage": 17,
+            "notes": "The manual describes this switch for all programs; orchestral programs have EQ enabled by default."
+          }
+        ]
       }
     ]
   },
@@ -52538,6 +53740,75 @@
       {
         "articulationId": "sustains",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "legacy manual (includes 1.1 update)",
+        "completeness": "partial",
+        "scope": "Legacy Symphobia Player controls for applicable Woodwind Section ensemble and keyswitch programs as described in the reference manual including the 1.1 bonus update. Availability varies by patch and articulation; individual patches have not been independently tested. These assignments are not established for the redesigned 2.0 interface. PDF page numbers.",
+        "source": {
+          "title": "ProjectSAM Symphobia Reference Manual (includes 1.1 bonus update)",
+          "location": "https://images.thomann.de/pics/prod/216897_manual.pdf",
+          "access": "Public ProjectSAM manual hosted by retailer",
+          "pages": "PDF pages 11–18, 22 and 62"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Simulated legato on/off",
+            "sourcePage": 17,
+            "notes": "Available for sustained articulations and keyswitch programs containing sustains. Enables monophonic, simulated gapless transitions; this is not sampled true legato."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 21
+            },
+            "parameter": "Repetition variation on/off",
+            "sourcePage": 17,
+            "notes": "For short articulations. Adds random neighboring-zone variation to the always-on round robin; default varies by program. Pre-recorded effects do not have repetition."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "Octaver on/off",
+            "sourcePage": 16,
+            "notes": "Available for ensemble programs; adds an octave to played pitches."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 23
+            },
+            "parameter": "Cluster generator on/off",
+            "sourcePage": 18,
+            "notes": "Available only in various ensemble programs; not established for every patch. Generates clusters around played notes and cannot be combined with pre-recorded clusters."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 24
+            },
+            "parameter": "Reverb on/off",
+            "sourcePage": 17,
+            "notes": "The on/off switch controls the internal reverb; dry/wet is adjusted separately."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 25
+            },
+            "parameter": "Master EQ on/off",
+            "sourcePage": 17,
+            "notes": "The manual describes this switch for all programs; orchestral programs have EQ enabled by default."
+          }
+        ]
       }
     ]
   },
@@ -71726,6 +72997,436 @@
           "minor-2nd"
         ]
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Documented library-wide defaults; behavior depends on mode and selected articulation. Assignments can be changed. Individual patches have not been independently tested.",
+        "source": {
+          "title": "Sonokinetic Orchestral Strings Reference Manual",
+          "location": "T:/libmanuals/1.Sonokinetic Strings Product Manual.pdf",
+          "access": "Local product manual",
+          "pages": "PDF pages 6-12, 20"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 8,
+            "notes": "Mod wheel controls dynamics when Mod Wheel mode is selected; sustained articulations crossfade dynamic layers, while shorts use played velocity."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Articulation morph",
+            "sourcePage": 9,
+            "notes": "Defaults to CC11 and crossfades between two stacked articulations; can be reassigned in Options."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Documented note-zero velocity selector and divisi / legato switches. Does not enumerate all mode, phrase, block, or option switches; individual patches have not been independently tested.",
+        "noteNaming": "The manual identifies C-2 as MIDI note 0 (middle C is therefore C3 / MIDI 60).",
+        "generalNotes": [
+          "Note C-2 selects different functions according to its note-on velocity; do not treat these entries as simultaneous notes.",
+          "The manual describes three mode switches as the lowest three keys of an 88-key keyboard but separately calls the phrase switch B-2; this inconsistency is not resolved here."
+        ],
+        "source": {
+          "title": "Sonokinetic Orchestral Strings Reference Manual",
+          "location": "T:/libmanuals/1.Sonokinetic Strings Product Manual.pdf",
+          "access": "Local product manual",
+          "pages": "PDF pages 6-12, 20"
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Sustains straight",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 1 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Sustains expressive",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 2 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Sustains sul tasto",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 3 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Sustains ponticello",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 4 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Sustains harmonics",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 5 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Marcato straight",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 6 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Marcato expressive",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 7 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Marcato short",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 8 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Marcato mid",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 9 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Marcato long",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 10 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Spiccato",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 11 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Staccatissimo",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 12 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Staccato",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 13 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Pizzicato",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 14 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics mod wheel",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 16 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics crescendo",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 17 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics decrescendo",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 18 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics sforzato",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 19 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics fortepiano",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 20 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Tremolo",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 21 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Tremolo sul ponticello",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 22 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Minor trill",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 23 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Major trill",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 24 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Bartok pizzicato",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 26 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Col legno",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 27 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 97,
+                "name": "C#6"
+              }
+            ],
+            "action": "Divisi A",
+            "group": "divisi",
+            "sourcePage": 11
+          },
+          {
+            "notes": [
+              {
+                "number": 98,
+                "name": "D6"
+              }
+            ],
+            "action": "Auto divisi",
+            "group": "divisi",
+            "sourcePage": 11
+          },
+          {
+            "notes": [
+              {
+                "number": 99,
+                "name": "D#6"
+              }
+            ],
+            "action": "Divisi B",
+            "group": "divisi",
+            "sourcePage": 11
+          },
+          {
+            "notes": [
+              {
+                "number": 100,
+                "name": "E6"
+              }
+            ],
+            "action": "Auto legato",
+            "group": "legato",
+            "sourcePage": 12
+          },
+          {
+            "notes": [
+              {
+                "number": 102,
+                "name": "F#6"
+              }
+            ],
+            "action": "Short legato",
+            "group": "legato",
+            "sourcePage": 12
+          },
+          {
+            "notes": [
+              {
+                "number": 104,
+                "name": "G#6"
+              }
+            ],
+            "action": "Slurred legato",
+            "group": "legato",
+            "sourcePage": 12
+          },
+          {
+            "notes": [
+              {
+                "number": 106,
+                "name": "A#6"
+              }
+            ],
+            "action": "Portamento legato",
+            "group": "legato",
+            "sourcePage": 12
+          }
+        ]
+      }
     ]
   },
   {
@@ -71821,6 +73522,436 @@
         "variantIds": [
           "major-2nd",
           "minor-2nd"
+        ]
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Documented library-wide defaults; behavior depends on mode and selected articulation. Assignments can be changed. Individual patches have not been independently tested.",
+        "source": {
+          "title": "Sonokinetic Orchestral Strings Reference Manual",
+          "location": "T:/libmanuals/1.Sonokinetic Strings Product Manual.pdf",
+          "access": "Local product manual",
+          "pages": "PDF pages 6-12, 20"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 8,
+            "notes": "Mod wheel controls dynamics when Mod Wheel mode is selected; sustained articulations crossfade dynamic layers, while shorts use played velocity."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Articulation morph",
+            "sourcePage": 9,
+            "notes": "Defaults to CC11 and crossfades between two stacked articulations; can be reassigned in Options."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Documented note-zero velocity selector and divisi / legato switches. Does not enumerate all mode, phrase, block, or option switches; individual patches have not been independently tested.",
+        "noteNaming": "The manual identifies C-2 as MIDI note 0 (middle C is therefore C3 / MIDI 60).",
+        "generalNotes": [
+          "Note C-2 selects different functions according to its note-on velocity; do not treat these entries as simultaneous notes.",
+          "The manual describes three mode switches as the lowest three keys of an 88-key keyboard but separately calls the phrase switch B-2; this inconsistency is not resolved here."
+        ],
+        "source": {
+          "title": "Sonokinetic Orchestral Strings Reference Manual",
+          "location": "T:/libmanuals/1.Sonokinetic Strings Product Manual.pdf",
+          "access": "Local product manual",
+          "pages": "PDF pages 6-12, 20"
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Sustains straight",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 1 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Sustains expressive",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 2 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Sustains sul tasto",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 3 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Sustains ponticello",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 4 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Sustains harmonics",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 5 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Marcato straight",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 6 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Marcato expressive",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 7 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Marcato short",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 8 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Marcato mid",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 9 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Marcato long",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 10 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Spiccato",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 11 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Staccatissimo",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 12 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Staccato",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 13 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Pizzicato",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 14 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics mod wheel",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 16 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics crescendo",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 17 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics decrescendo",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 18 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics sforzato",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 19 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics fortepiano",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 20 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Tremolo",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 21 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Tremolo sul ponticello",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 22 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Minor trill",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 23 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Major trill",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 24 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Bartok pizzicato",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 26 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Col legno",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 27 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 97,
+                "name": "C#6"
+              }
+            ],
+            "action": "Divisi A",
+            "group": "divisi",
+            "sourcePage": 11
+          },
+          {
+            "notes": [
+              {
+                "number": 98,
+                "name": "D6"
+              }
+            ],
+            "action": "Auto divisi",
+            "group": "divisi",
+            "sourcePage": 11
+          },
+          {
+            "notes": [
+              {
+                "number": 99,
+                "name": "D#6"
+              }
+            ],
+            "action": "Divisi B",
+            "group": "divisi",
+            "sourcePage": 11
+          },
+          {
+            "notes": [
+              {
+                "number": 100,
+                "name": "E6"
+              }
+            ],
+            "action": "Auto legato",
+            "group": "legato",
+            "sourcePage": 12
+          },
+          {
+            "notes": [
+              {
+                "number": 102,
+                "name": "F#6"
+              }
+            ],
+            "action": "Short legato",
+            "group": "legato",
+            "sourcePage": 12
+          },
+          {
+            "notes": [
+              {
+                "number": 104,
+                "name": "G#6"
+              }
+            ],
+            "action": "Slurred legato",
+            "group": "legato",
+            "sourcePage": 12
+          },
+          {
+            "notes": [
+              {
+                "number": 106,
+                "name": "A#6"
+              }
+            ],
+            "action": "Portamento legato",
+            "group": "legato",
+            "sourcePage": 12
+          }
         ]
       }
     ]
@@ -71920,6 +74051,436 @@
           "minor-2nd"
         ]
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Documented library-wide defaults; behavior depends on mode and selected articulation. Assignments can be changed. Individual patches have not been independently tested.",
+        "source": {
+          "title": "Sonokinetic Orchestral Strings Reference Manual",
+          "location": "T:/libmanuals/1.Sonokinetic Strings Product Manual.pdf",
+          "access": "Local product manual",
+          "pages": "PDF pages 6-12, 20"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 8,
+            "notes": "Mod wheel controls dynamics when Mod Wheel mode is selected; sustained articulations crossfade dynamic layers, while shorts use played velocity."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Articulation morph",
+            "sourcePage": 9,
+            "notes": "Defaults to CC11 and crossfades between two stacked articulations; can be reassigned in Options."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Documented note-zero velocity selector and divisi / legato switches. Does not enumerate all mode, phrase, block, or option switches; individual patches have not been independently tested.",
+        "noteNaming": "The manual identifies C-2 as MIDI note 0 (middle C is therefore C3 / MIDI 60).",
+        "generalNotes": [
+          "Note C-2 selects different functions according to its note-on velocity; do not treat these entries as simultaneous notes.",
+          "The manual describes three mode switches as the lowest three keys of an 88-key keyboard but separately calls the phrase switch B-2; this inconsistency is not resolved here."
+        ],
+        "source": {
+          "title": "Sonokinetic Orchestral Strings Reference Manual",
+          "location": "T:/libmanuals/1.Sonokinetic Strings Product Manual.pdf",
+          "access": "Local product manual",
+          "pages": "PDF pages 6-12, 20"
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Sustains straight",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 1 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Sustains expressive",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 2 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Sustains sul tasto",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 3 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Sustains ponticello",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 4 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Sustains harmonics",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 5 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Marcato straight",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 6 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Marcato expressive",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 7 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Marcato short",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 8 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Marcato mid",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 9 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Marcato long",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 10 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Spiccato",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 11 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Staccatissimo",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 12 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Staccato",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 13 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Pizzicato",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 14 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics mod wheel",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 16 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics crescendo",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 17 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics decrescendo",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 18 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics sforzato",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 19 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics fortepiano",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 20 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Tremolo",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 21 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Tremolo sul ponticello",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 22 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Minor trill",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 23 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Major trill",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 24 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Bartok pizzicato",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 26 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Col legno",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 27 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 97,
+                "name": "C#6"
+              }
+            ],
+            "action": "Divisi A",
+            "group": "divisi",
+            "sourcePage": 11
+          },
+          {
+            "notes": [
+              {
+                "number": 98,
+                "name": "D6"
+              }
+            ],
+            "action": "Auto divisi",
+            "group": "divisi",
+            "sourcePage": 11
+          },
+          {
+            "notes": [
+              {
+                "number": 99,
+                "name": "D#6"
+              }
+            ],
+            "action": "Divisi B",
+            "group": "divisi",
+            "sourcePage": 11
+          },
+          {
+            "notes": [
+              {
+                "number": 100,
+                "name": "E6"
+              }
+            ],
+            "action": "Auto legato",
+            "group": "legato",
+            "sourcePage": 12
+          },
+          {
+            "notes": [
+              {
+                "number": 102,
+                "name": "F#6"
+              }
+            ],
+            "action": "Short legato",
+            "group": "legato",
+            "sourcePage": 12
+          },
+          {
+            "notes": [
+              {
+                "number": 104,
+                "name": "G#6"
+              }
+            ],
+            "action": "Slurred legato",
+            "group": "legato",
+            "sourcePage": 12
+          },
+          {
+            "notes": [
+              {
+                "number": 106,
+                "name": "A#6"
+              }
+            ],
+            "action": "Portamento legato",
+            "group": "legato",
+            "sourcePage": 12
+          }
+        ]
+      }
     ]
   },
   {
@@ -72017,6 +74578,436 @@
           "minor-2nd"
         ]
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Documented library-wide defaults; behavior depends on mode and selected articulation. Assignments can be changed. Individual patches have not been independently tested.",
+        "source": {
+          "title": "Sonokinetic Orchestral Strings Reference Manual",
+          "location": "T:/libmanuals/1.Sonokinetic Strings Product Manual.pdf",
+          "access": "Local product manual",
+          "pages": "PDF pages 6-12, 20"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 8,
+            "notes": "Mod wheel controls dynamics when Mod Wheel mode is selected; sustained articulations crossfade dynamic layers, while shorts use played velocity."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Articulation morph",
+            "sourcePage": 9,
+            "notes": "Defaults to CC11 and crossfades between two stacked articulations; can be reassigned in Options."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Documented note-zero velocity selector and divisi / legato switches. Does not enumerate all mode, phrase, block, or option switches; individual patches have not been independently tested.",
+        "noteNaming": "The manual identifies C-2 as MIDI note 0 (middle C is therefore C3 / MIDI 60).",
+        "generalNotes": [
+          "Note C-2 selects different functions according to its note-on velocity; do not treat these entries as simultaneous notes.",
+          "The manual describes three mode switches as the lowest three keys of an 88-key keyboard but separately calls the phrase switch B-2; this inconsistency is not resolved here."
+        ],
+        "source": {
+          "title": "Sonokinetic Orchestral Strings Reference Manual",
+          "location": "T:/libmanuals/1.Sonokinetic Strings Product Manual.pdf",
+          "access": "Local product manual",
+          "pages": "PDF pages 6-12, 20"
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Sustains straight",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 1 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Sustains expressive",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 2 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Sustains sul tasto",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 3 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Sustains ponticello",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 4 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Sustains harmonics",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 5 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Marcato straight",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 6 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Marcato expressive",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 7 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Marcato short",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 8 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Marcato mid",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 9 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Marcato long",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 10 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Spiccato",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 11 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Staccatissimo",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 12 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Staccato",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 13 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Pizzicato",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 14 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics mod wheel",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 16 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics crescendo",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 17 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics decrescendo",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 18 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics sforzato",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 19 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics fortepiano",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 20 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Tremolo",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 21 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Tremolo sul ponticello",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 22 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Minor trill",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 23 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Major trill",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 24 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Bartok pizzicato",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 26 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Col legno",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 27 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 97,
+                "name": "C#6"
+              }
+            ],
+            "action": "Divisi A",
+            "group": "divisi",
+            "sourcePage": 11
+          },
+          {
+            "notes": [
+              {
+                "number": 98,
+                "name": "D6"
+              }
+            ],
+            "action": "Auto divisi",
+            "group": "divisi",
+            "sourcePage": 11
+          },
+          {
+            "notes": [
+              {
+                "number": 99,
+                "name": "D#6"
+              }
+            ],
+            "action": "Divisi B",
+            "group": "divisi",
+            "sourcePage": 11
+          },
+          {
+            "notes": [
+              {
+                "number": 100,
+                "name": "E6"
+              }
+            ],
+            "action": "Auto legato",
+            "group": "legato",
+            "sourcePage": 12
+          },
+          {
+            "notes": [
+              {
+                "number": 102,
+                "name": "F#6"
+              }
+            ],
+            "action": "Short legato",
+            "group": "legato",
+            "sourcePage": 12
+          },
+          {
+            "notes": [
+              {
+                "number": 104,
+                "name": "G#6"
+              }
+            ],
+            "action": "Slurred legato",
+            "group": "legato",
+            "sourcePage": 12
+          },
+          {
+            "notes": [
+              {
+                "number": 106,
+                "name": "A#6"
+              }
+            ],
+            "action": "Portamento legato",
+            "group": "legato",
+            "sourcePage": 12
+          }
+        ]
+      }
     ]
   },
   {
@@ -72112,6 +75103,436 @@
         "variantIds": [
           "major-2nd",
           "minor-2nd"
+        ]
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Documented library-wide defaults; behavior depends on mode and selected articulation. Assignments can be changed. Individual patches have not been independently tested.",
+        "source": {
+          "title": "Sonokinetic Orchestral Strings Reference Manual",
+          "location": "T:/libmanuals/1.Sonokinetic Strings Product Manual.pdf",
+          "access": "Local product manual",
+          "pages": "PDF pages 6-12, 20"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 8,
+            "notes": "Mod wheel controls dynamics when Mod Wheel mode is selected; sustained articulations crossfade dynamic layers, while shorts use played velocity."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Articulation morph",
+            "sourcePage": 9,
+            "notes": "Defaults to CC11 and crossfades between two stacked articulations; can be reassigned in Options."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Documented note-zero velocity selector and divisi / legato switches. Does not enumerate all mode, phrase, block, or option switches; individual patches have not been independently tested.",
+        "noteNaming": "The manual identifies C-2 as MIDI note 0 (middle C is therefore C3 / MIDI 60).",
+        "generalNotes": [
+          "Note C-2 selects different functions according to its note-on velocity; do not treat these entries as simultaneous notes.",
+          "The manual describes three mode switches as the lowest three keys of an 88-key keyboard but separately calls the phrase switch B-2; this inconsistency is not resolved here."
+        ],
+        "source": {
+          "title": "Sonokinetic Orchestral Strings Reference Manual",
+          "location": "T:/libmanuals/1.Sonokinetic Strings Product Manual.pdf",
+          "access": "Local product manual",
+          "pages": "PDF pages 6-12, 20"
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Sustains straight",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 1 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Sustains expressive",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 2 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Sustains sul tasto",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 3 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Sustains ponticello",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 4 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Sustains harmonics",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 5 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Marcato straight",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 6 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Marcato expressive",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 7 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Marcato short",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 8 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Marcato mid",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 9 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Marcato long",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 10 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Spiccato",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 11 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Staccatissimo",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 12 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Staccato",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 13 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Pizzicato",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 14 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics mod wheel",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 16 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics crescendo",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 17 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics decrescendo",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 18 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics sforzato",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 19 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics fortepiano",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 20 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Tremolo",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 21 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Tremolo sul ponticello",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 22 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Minor trill",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 23 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Major trill",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 24 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Bartok pizzicato",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 26 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Col legno",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 27 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 97,
+                "name": "C#6"
+              }
+            ],
+            "action": "Divisi A",
+            "group": "divisi",
+            "sourcePage": 11
+          },
+          {
+            "notes": [
+              {
+                "number": 98,
+                "name": "D6"
+              }
+            ],
+            "action": "Auto divisi",
+            "group": "divisi",
+            "sourcePage": 11
+          },
+          {
+            "notes": [
+              {
+                "number": 99,
+                "name": "D#6"
+              }
+            ],
+            "action": "Divisi B",
+            "group": "divisi",
+            "sourcePage": 11
+          },
+          {
+            "notes": [
+              {
+                "number": 100,
+                "name": "E6"
+              }
+            ],
+            "action": "Auto legato",
+            "group": "legato",
+            "sourcePage": 12
+          },
+          {
+            "notes": [
+              {
+                "number": 102,
+                "name": "F#6"
+              }
+            ],
+            "action": "Short legato",
+            "group": "legato",
+            "sourcePage": 12
+          },
+          {
+            "notes": [
+              {
+                "number": 104,
+                "name": "G#6"
+              }
+            ],
+            "action": "Slurred legato",
+            "group": "legato",
+            "sourcePage": 12
+          },
+          {
+            "notes": [
+              {
+                "number": 106,
+                "name": "A#6"
+              }
+            ],
+            "action": "Portamento legato",
+            "group": "legato",
+            "sourcePage": 12
+          }
         ]
       }
     ]
@@ -72161,6 +75582,232 @@
           "expressive"
         ]
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Documented library-wide defaults; behavior depends on mode and selected articulation. Assignments can be changed. Individual patches have not been independently tested.",
+        "source": {
+          "title": "Sonokinetic Sordino Strings Reference Manual",
+          "location": "T:/libmanuals/1.Sonokinetic Sordino Strings Product Manual.pdf",
+          "access": "Local product manual",
+          "pages": "PDF pages 6-12, 20"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 8,
+            "notes": "Mod wheel controls dynamics when Mod Wheel mode is selected; sustained articulations crossfade dynamic layers, while shorts use played velocity."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Articulation morph",
+            "sourcePage": 9,
+            "notes": "Defaults to CC11 and crossfades between two stacked articulations; can be reassigned in Options."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Documented note-zero velocity selector and divisi / legato switches. Does not enumerate all mode, phrase, block, or option switches; individual patches have not been independently tested.",
+        "noteNaming": "The manual identifies C-2 as MIDI note 0 (middle C is therefore C3 / MIDI 60).",
+        "generalNotes": [
+          "Note C-2 selects different functions according to its note-on velocity; do not treat these entries as simultaneous notes.",
+          "The manual describes three mode switches as the lowest three keys of an 88-key keyboard but separately calls the phrase switch B-2; this inconsistency is not resolved here."
+        ],
+        "source": {
+          "title": "Sonokinetic Sordino Strings Reference Manual",
+          "location": "T:/libmanuals/1.Sonokinetic Sordino Strings Product Manual.pdf",
+          "access": "Local product manual",
+          "pages": "PDF pages 6-12, 20"
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Sustains straight",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 1 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Sustains expressive",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 2 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Staccato",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 13 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics mod wheel",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 16 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics crescendo",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 17 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics decrescendo",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 18 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics sforzato",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 19 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics fortepiano",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 20 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 97,
+                "name": "C#6"
+              }
+            ],
+            "action": "Divisi A",
+            "group": "divisi",
+            "sourcePage": 11
+          },
+          {
+            "notes": [
+              {
+                "number": 98,
+                "name": "D6"
+              }
+            ],
+            "action": "Auto divisi",
+            "group": "divisi",
+            "sourcePage": 11
+          },
+          {
+            "notes": [
+              {
+                "number": 99,
+                "name": "D#6"
+              }
+            ],
+            "action": "Divisi B",
+            "group": "divisi",
+            "sourcePage": 11
+          },
+          {
+            "notes": [
+              {
+                "number": 100,
+                "name": "E6"
+              }
+            ],
+            "action": "Auto legato",
+            "group": "legato",
+            "sourcePage": 12
+          },
+          {
+            "notes": [
+              {
+                "number": 102,
+                "name": "F#6"
+              }
+            ],
+            "action": "Short legato",
+            "group": "legato",
+            "sourcePage": 12
+          },
+          {
+            "notes": [
+              {
+                "number": 104,
+                "name": "G#6"
+              }
+            ],
+            "action": "Slurred legato",
+            "group": "legato",
+            "sourcePage": 12
+          },
+          {
+            "notes": [
+              {
+                "number": 106,
+                "name": "A#6"
+              }
+            ],
+            "action": "Portamento legato",
+            "group": "legato",
+            "sourcePage": 12
+          }
+        ]
+      }
     ]
   },
   {
@@ -72206,6 +75853,232 @@
         "articulationId": "sustains",
         "variantIds": [
           "expressive"
+        ]
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Documented library-wide defaults; behavior depends on mode and selected articulation. Assignments can be changed. Individual patches have not been independently tested.",
+        "source": {
+          "title": "Sonokinetic Sordino Strings Reference Manual",
+          "location": "T:/libmanuals/1.Sonokinetic Sordino Strings Product Manual.pdf",
+          "access": "Local product manual",
+          "pages": "PDF pages 6-12, 20"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 8,
+            "notes": "Mod wheel controls dynamics when Mod Wheel mode is selected; sustained articulations crossfade dynamic layers, while shorts use played velocity."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Articulation morph",
+            "sourcePage": 9,
+            "notes": "Defaults to CC11 and crossfades between two stacked articulations; can be reassigned in Options."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Documented note-zero velocity selector and divisi / legato switches. Does not enumerate all mode, phrase, block, or option switches; individual patches have not been independently tested.",
+        "noteNaming": "The manual identifies C-2 as MIDI note 0 (middle C is therefore C3 / MIDI 60).",
+        "generalNotes": [
+          "Note C-2 selects different functions according to its note-on velocity; do not treat these entries as simultaneous notes.",
+          "The manual describes three mode switches as the lowest three keys of an 88-key keyboard but separately calls the phrase switch B-2; this inconsistency is not resolved here."
+        ],
+        "source": {
+          "title": "Sonokinetic Sordino Strings Reference Manual",
+          "location": "T:/libmanuals/1.Sonokinetic Sordino Strings Product Manual.pdf",
+          "access": "Local product manual",
+          "pages": "PDF pages 6-12, 20"
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Sustains straight",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 1 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Sustains expressive",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 2 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Staccato",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 13 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics mod wheel",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 16 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics crescendo",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 17 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics decrescendo",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 18 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics sforzato",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 19 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics fortepiano",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 20 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 97,
+                "name": "C#6"
+              }
+            ],
+            "action": "Divisi A",
+            "group": "divisi",
+            "sourcePage": 11
+          },
+          {
+            "notes": [
+              {
+                "number": 98,
+                "name": "D6"
+              }
+            ],
+            "action": "Auto divisi",
+            "group": "divisi",
+            "sourcePage": 11
+          },
+          {
+            "notes": [
+              {
+                "number": 99,
+                "name": "D#6"
+              }
+            ],
+            "action": "Divisi B",
+            "group": "divisi",
+            "sourcePage": 11
+          },
+          {
+            "notes": [
+              {
+                "number": 100,
+                "name": "E6"
+              }
+            ],
+            "action": "Auto legato",
+            "group": "legato",
+            "sourcePage": 12
+          },
+          {
+            "notes": [
+              {
+                "number": 102,
+                "name": "F#6"
+              }
+            ],
+            "action": "Short legato",
+            "group": "legato",
+            "sourcePage": 12
+          },
+          {
+            "notes": [
+              {
+                "number": 104,
+                "name": "G#6"
+              }
+            ],
+            "action": "Slurred legato",
+            "group": "legato",
+            "sourcePage": 12
+          },
+          {
+            "notes": [
+              {
+                "number": 106,
+                "name": "A#6"
+              }
+            ],
+            "action": "Portamento legato",
+            "group": "legato",
+            "sourcePage": 12
+          }
         ]
       }
     ]
@@ -72255,6 +76128,232 @@
           "expressive"
         ]
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Documented library-wide defaults; behavior depends on mode and selected articulation. Assignments can be changed. Individual patches have not been independently tested.",
+        "source": {
+          "title": "Sonokinetic Sordino Strings Reference Manual",
+          "location": "T:/libmanuals/1.Sonokinetic Sordino Strings Product Manual.pdf",
+          "access": "Local product manual",
+          "pages": "PDF pages 6-12, 20"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 8,
+            "notes": "Mod wheel controls dynamics when Mod Wheel mode is selected; sustained articulations crossfade dynamic layers, while shorts use played velocity."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Articulation morph",
+            "sourcePage": 9,
+            "notes": "Defaults to CC11 and crossfades between two stacked articulations; can be reassigned in Options."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Documented note-zero velocity selector and divisi / legato switches. Does not enumerate all mode, phrase, block, or option switches; individual patches have not been independently tested.",
+        "noteNaming": "The manual identifies C-2 as MIDI note 0 (middle C is therefore C3 / MIDI 60).",
+        "generalNotes": [
+          "Note C-2 selects different functions according to its note-on velocity; do not treat these entries as simultaneous notes.",
+          "The manual describes three mode switches as the lowest three keys of an 88-key keyboard but separately calls the phrase switch B-2; this inconsistency is not resolved here."
+        ],
+        "source": {
+          "title": "Sonokinetic Sordino Strings Reference Manual",
+          "location": "T:/libmanuals/1.Sonokinetic Sordino Strings Product Manual.pdf",
+          "access": "Local product manual",
+          "pages": "PDF pages 6-12, 20"
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Sustains straight",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 1 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Sustains expressive",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 2 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Staccato",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 13 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics mod wheel",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 16 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics crescendo",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 17 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics decrescendo",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 18 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics sforzato",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 19 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics fortepiano",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 20 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 97,
+                "name": "C#6"
+              }
+            ],
+            "action": "Divisi A",
+            "group": "divisi",
+            "sourcePage": 11
+          },
+          {
+            "notes": [
+              {
+                "number": 98,
+                "name": "D6"
+              }
+            ],
+            "action": "Auto divisi",
+            "group": "divisi",
+            "sourcePage": 11
+          },
+          {
+            "notes": [
+              {
+                "number": 99,
+                "name": "D#6"
+              }
+            ],
+            "action": "Divisi B",
+            "group": "divisi",
+            "sourcePage": 11
+          },
+          {
+            "notes": [
+              {
+                "number": 100,
+                "name": "E6"
+              }
+            ],
+            "action": "Auto legato",
+            "group": "legato",
+            "sourcePage": 12
+          },
+          {
+            "notes": [
+              {
+                "number": 102,
+                "name": "F#6"
+              }
+            ],
+            "action": "Short legato",
+            "group": "legato",
+            "sourcePage": 12
+          },
+          {
+            "notes": [
+              {
+                "number": 104,
+                "name": "G#6"
+              }
+            ],
+            "action": "Slurred legato",
+            "group": "legato",
+            "sourcePage": 12
+          },
+          {
+            "notes": [
+              {
+                "number": 106,
+                "name": "A#6"
+              }
+            ],
+            "action": "Portamento legato",
+            "group": "legato",
+            "sourcePage": 12
+          }
+        ]
+      }
     ]
   },
   {
@@ -72302,6 +76401,232 @@
           "expressive"
         ]
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Documented library-wide defaults; behavior depends on mode and selected articulation. Assignments can be changed. Individual patches have not been independently tested.",
+        "source": {
+          "title": "Sonokinetic Sordino Strings Reference Manual",
+          "location": "T:/libmanuals/1.Sonokinetic Sordino Strings Product Manual.pdf",
+          "access": "Local product manual",
+          "pages": "PDF pages 6-12, 20"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 8,
+            "notes": "Mod wheel controls dynamics when Mod Wheel mode is selected; sustained articulations crossfade dynamic layers, while shorts use played velocity."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Articulation morph",
+            "sourcePage": 9,
+            "notes": "Defaults to CC11 and crossfades between two stacked articulations; can be reassigned in Options."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Documented note-zero velocity selector and divisi / legato switches. Does not enumerate all mode, phrase, block, or option switches; individual patches have not been independently tested.",
+        "noteNaming": "The manual identifies C-2 as MIDI note 0 (middle C is therefore C3 / MIDI 60).",
+        "generalNotes": [
+          "Note C-2 selects different functions according to its note-on velocity; do not treat these entries as simultaneous notes.",
+          "The manual describes three mode switches as the lowest three keys of an 88-key keyboard but separately calls the phrase switch B-2; this inconsistency is not resolved here."
+        ],
+        "source": {
+          "title": "Sonokinetic Sordino Strings Reference Manual",
+          "location": "T:/libmanuals/1.Sonokinetic Sordino Strings Product Manual.pdf",
+          "access": "Local product manual",
+          "pages": "PDF pages 6-12, 20"
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Sustains straight",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 1 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Sustains expressive",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 2 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Staccato",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 13 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics mod wheel",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 16 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics crescendo",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 17 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics decrescendo",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 18 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics sforzato",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 19 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics fortepiano",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 20 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 97,
+                "name": "C#6"
+              }
+            ],
+            "action": "Divisi A",
+            "group": "divisi",
+            "sourcePage": 11
+          },
+          {
+            "notes": [
+              {
+                "number": 98,
+                "name": "D6"
+              }
+            ],
+            "action": "Auto divisi",
+            "group": "divisi",
+            "sourcePage": 11
+          },
+          {
+            "notes": [
+              {
+                "number": 99,
+                "name": "D#6"
+              }
+            ],
+            "action": "Divisi B",
+            "group": "divisi",
+            "sourcePage": 11
+          },
+          {
+            "notes": [
+              {
+                "number": 100,
+                "name": "E6"
+              }
+            ],
+            "action": "Auto legato",
+            "group": "legato",
+            "sourcePage": 12
+          },
+          {
+            "notes": [
+              {
+                "number": 102,
+                "name": "F#6"
+              }
+            ],
+            "action": "Short legato",
+            "group": "legato",
+            "sourcePage": 12
+          },
+          {
+            "notes": [
+              {
+                "number": 104,
+                "name": "G#6"
+              }
+            ],
+            "action": "Slurred legato",
+            "group": "legato",
+            "sourcePage": 12
+          },
+          {
+            "notes": [
+              {
+                "number": 106,
+                "name": "A#6"
+              }
+            ],
+            "action": "Portamento legato",
+            "group": "legato",
+            "sourcePage": 12
+          }
+        ]
+      }
     ]
   },
   {
@@ -72347,6 +76672,232 @@
         "articulationId": "sustains",
         "variantIds": [
           "expressive"
+        ]
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Documented library-wide defaults; behavior depends on mode and selected articulation. Assignments can be changed. Individual patches have not been independently tested.",
+        "source": {
+          "title": "Sonokinetic Sordino Strings Reference Manual",
+          "location": "T:/libmanuals/1.Sonokinetic Sordino Strings Product Manual.pdf",
+          "access": "Local product manual",
+          "pages": "PDF pages 6-12, 20"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 8,
+            "notes": "Mod wheel controls dynamics when Mod Wheel mode is selected; sustained articulations crossfade dynamic layers, while shorts use played velocity."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Articulation morph",
+            "sourcePage": 9,
+            "notes": "Defaults to CC11 and crossfades between two stacked articulations; can be reassigned in Options."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Documented note-zero velocity selector and divisi / legato switches. Does not enumerate all mode, phrase, block, or option switches; individual patches have not been independently tested.",
+        "noteNaming": "The manual identifies C-2 as MIDI note 0 (middle C is therefore C3 / MIDI 60).",
+        "generalNotes": [
+          "Note C-2 selects different functions according to its note-on velocity; do not treat these entries as simultaneous notes.",
+          "The manual describes three mode switches as the lowest three keys of an 88-key keyboard but separately calls the phrase switch B-2; this inconsistency is not resolved here."
+        ],
+        "source": {
+          "title": "Sonokinetic Sordino Strings Reference Manual",
+          "location": "T:/libmanuals/1.Sonokinetic Sordino Strings Product Manual.pdf",
+          "access": "Local product manual",
+          "pages": "PDF pages 6-12, 20"
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Sustains straight",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 1 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Sustains expressive",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 2 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Staccato",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 13 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics mod wheel",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 16 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics crescendo",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 17 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics decrescendo",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 18 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics sforzato",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 19 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 0,
+                "name": "C-2"
+              }
+            ],
+            "action": "Dynamics fortepiano",
+            "group": "velocity selection",
+            "sourcePage": 20,
+            "description": "Send note-on at velocity 20 to select this articulation or dynamic mode."
+          },
+          {
+            "notes": [
+              {
+                "number": 97,
+                "name": "C#6"
+              }
+            ],
+            "action": "Divisi A",
+            "group": "divisi",
+            "sourcePage": 11
+          },
+          {
+            "notes": [
+              {
+                "number": 98,
+                "name": "D6"
+              }
+            ],
+            "action": "Auto divisi",
+            "group": "divisi",
+            "sourcePage": 11
+          },
+          {
+            "notes": [
+              {
+                "number": 99,
+                "name": "D#6"
+              }
+            ],
+            "action": "Divisi B",
+            "group": "divisi",
+            "sourcePage": 11
+          },
+          {
+            "notes": [
+              {
+                "number": 100,
+                "name": "E6"
+              }
+            ],
+            "action": "Auto legato",
+            "group": "legato",
+            "sourcePage": 12
+          },
+          {
+            "notes": [
+              {
+                "number": 102,
+                "name": "F#6"
+              }
+            ],
+            "action": "Short legato",
+            "group": "legato",
+            "sourcePage": 12
+          },
+          {
+            "notes": [
+              {
+                "number": 104,
+                "name": "G#6"
+              }
+            ],
+            "action": "Slurred legato",
+            "group": "legato",
+            "sourcePage": 12
+          },
+          {
+            "notes": [
+              {
+                "number": 106,
+                "name": "A#6"
+              }
+            ],
+            "action": "Portamento legato",
+            "group": "legato",
+            "sourcePage": 12
+          }
         ]
       }
     ]
@@ -101058,6 +105609,66 @@
           "muted"
         ]
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.1",
+        "completeness": "partial",
+        "scope": "Version 1.1 controls documented for the library interface, associated with the Solo Bass Trombone instrument family. Patch-by-patch availability and factory assignments have not been independently tested; legato and microphone controls apply only where present. PDF page numbers.",
+        "source": {
+          "title": "Afflatus Chapter II Brass User Manual (1.1 update)",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/85/1eafb34dc6ec521a555208d38bab664b.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF pages 3 and 5"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 14
+            },
+            "parameter": "Sustain and legato mode",
+            "sourcePage": 5,
+            "notes": "Selects sustain, monophonic legato or polyphonic legato where the legato mode control is available. The manual does not specify CC value ranges or establish this control for every patch."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "Close microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Close microphone level where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 23
+            },
+            "parameter": "Decca microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Decca microphone level where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 24
+            },
+            "parameter": "Section microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Section microphone level where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 25
+            },
+            "parameter": "Hall microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Hall microphone level where available."
+          }
+        ]
+      }
     ]
   },
   {
@@ -101152,6 +105763,66 @@
           "muted"
         ]
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.1",
+        "completeness": "partial",
+        "scope": "Version 1.1 controls documented for the library interface, associated with the Solo Cimbasso instrument family. Patch-by-patch availability and factory assignments have not been independently tested; legato and microphone controls apply only where present. PDF page numbers.",
+        "source": {
+          "title": "Afflatus Chapter II Brass User Manual (1.1 update)",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/85/1eafb34dc6ec521a555208d38bab664b.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF pages 3 and 5"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 14
+            },
+            "parameter": "Sustain and legato mode",
+            "sourcePage": 5,
+            "notes": "Selects sustain, monophonic legato or polyphonic legato where the legato mode control is available. The manual does not specify CC value ranges or establish this control for every patch."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "Close microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Close microphone level where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 23
+            },
+            "parameter": "Decca microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Decca microphone level where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 24
+            },
+            "parameter": "Section microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Section microphone level where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 25
+            },
+            "parameter": "Hall microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Hall microphone level where available."
+          }
+        ]
+      }
     ]
   },
   {
@@ -101233,6 +105904,66 @@
           "muted"
         ]
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.1",
+        "completeness": "partial",
+        "scope": "Version 1.1 controls documented for the library interface, associated with the Solo French Horn instrument family. Patch-by-patch availability and factory assignments have not been independently tested; legato and microphone controls apply only where present. PDF page numbers.",
+        "source": {
+          "title": "Afflatus Chapter II Brass User Manual (1.1 update)",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/85/1eafb34dc6ec521a555208d38bab664b.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF pages 3 and 5"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 14
+            },
+            "parameter": "Sustain and legato mode",
+            "sourcePage": 5,
+            "notes": "Selects sustain, monophonic legato or polyphonic legato where the legato mode control is available. The manual does not specify CC value ranges or establish this control for every patch."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "Close microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Close microphone level where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 23
+            },
+            "parameter": "Decca microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Decca microphone level where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 24
+            },
+            "parameter": "Section microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Section microphone level where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 25
+            },
+            "parameter": "Hall microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Hall microphone level where available."
+          }
+        ]
+      }
     ]
   },
   {
@@ -101312,6 +106043,66 @@
         "variantIds": [
           "hand-muted",
           "muted"
+        ]
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.1",
+        "completeness": "partial",
+        "scope": "Version 1.1 controls documented for the library interface, associated with the 2 Horns instrument family. Patch-by-patch availability and factory assignments have not been independently tested; legato and microphone controls apply only where present. PDF page numbers.",
+        "source": {
+          "title": "Afflatus Chapter II Brass User Manual (1.1 update)",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/85/1eafb34dc6ec521a555208d38bab664b.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF pages 3 and 5"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 14
+            },
+            "parameter": "Sustain and legato mode",
+            "sourcePage": 5,
+            "notes": "Selects sustain, monophonic legato or polyphonic legato where the legato mode control is available. The manual does not specify CC value ranges or establish this control for every patch."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "Close microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Close microphone level where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 23
+            },
+            "parameter": "Decca microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Decca microphone level where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 24
+            },
+            "parameter": "Section microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Section microphone level where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 25
+            },
+            "parameter": "Hall microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Hall microphone level where available."
+          }
         ]
       }
     ]
@@ -101399,6 +106190,66 @@
           "muted"
         ]
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.1",
+        "completeness": "partial",
+        "scope": "Version 1.1 controls documented for the library interface, associated with the 4 Horns instrument family. Patch-by-patch availability and factory assignments have not been independently tested; legato and microphone controls apply only where present. PDF page numbers.",
+        "source": {
+          "title": "Afflatus Chapter II Brass User Manual (1.1 update)",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/85/1eafb34dc6ec521a555208d38bab664b.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF pages 3 and 5"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 14
+            },
+            "parameter": "Sustain and legato mode",
+            "sourcePage": 5,
+            "notes": "Selects sustain, monophonic legato or polyphonic legato where the legato mode control is available. The manual does not specify CC value ranges or establish this control for every patch."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "Close microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Close microphone level where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 23
+            },
+            "parameter": "Decca microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Decca microphone level where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 24
+            },
+            "parameter": "Section microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Section microphone level where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 25
+            },
+            "parameter": "Hall microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Hall microphone level where available."
+          }
+        ]
+      }
     ]
   },
   {
@@ -101460,6 +106311,66 @@
       {
         "articulationId": "tenuto",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.1",
+        "completeness": "partial",
+        "scope": "Version 1.1 controls documented for the library interface, associated with the Bass Trombone Cimbasso Tuba instrument family. Patch-by-patch availability and factory assignments have not been independently tested; legato and microphone controls apply only where present. PDF page numbers.",
+        "source": {
+          "title": "Afflatus Chapter II Brass User Manual (1.1 update)",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/85/1eafb34dc6ec521a555208d38bab664b.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF pages 3 and 5"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 14
+            },
+            "parameter": "Sustain and legato mode",
+            "sourcePage": 5,
+            "notes": "Selects sustain, monophonic legato or polyphonic legato where the legato mode control is available. The manual does not specify CC value ranges or establish this control for every patch."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "Close microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Close microphone level where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 23
+            },
+            "parameter": "Decca microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Decca microphone level where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 24
+            },
+            "parameter": "Section microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Section microphone level where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 25
+            },
+            "parameter": "Hall microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Hall microphone level where available."
+          }
+        ]
       }
     ]
   },
@@ -101524,6 +106435,66 @@
         "articulationId": "tenuto",
         "variantIds": [
           "muted"
+        ]
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.1",
+        "completeness": "partial",
+        "scope": "Version 1.1 controls documented for the library interface, associated with the Solo Tenor Trombone instrument family. Patch-by-patch availability and factory assignments have not been independently tested; legato and microphone controls apply only where present. PDF page numbers.",
+        "source": {
+          "title": "Afflatus Chapter II Brass User Manual (1.1 update)",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/85/1eafb34dc6ec521a555208d38bab664b.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF pages 3 and 5"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 14
+            },
+            "parameter": "Sustain and legato mode",
+            "sourcePage": 5,
+            "notes": "Selects sustain, monophonic legato or polyphonic legato where the legato mode control is available. The manual does not specify CC value ranges or establish this control for every patch."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "Close microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Close microphone level where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 23
+            },
+            "parameter": "Decca microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Decca microphone level where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 24
+            },
+            "parameter": "Section microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Section microphone level where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 25
+            },
+            "parameter": "Hall microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Hall microphone level where available."
+          }
         ]
       }
     ]
@@ -101595,6 +106566,66 @@
           "muted"
         ]
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.1",
+        "completeness": "partial",
+        "scope": "Version 1.1 controls documented for the library interface, associated with the 3 Trombones instrument family. Patch-by-patch availability and factory assignments have not been independently tested; legato and microphone controls apply only where present. PDF page numbers.",
+        "source": {
+          "title": "Afflatus Chapter II Brass User Manual (1.1 update)",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/85/1eafb34dc6ec521a555208d38bab664b.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF pages 3 and 5"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 14
+            },
+            "parameter": "Sustain and legato mode",
+            "sourcePage": 5,
+            "notes": "Selects sustain, monophonic legato or polyphonic legato where the legato mode control is available. The manual does not specify CC value ranges or establish this control for every patch."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "Close microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Close microphone level where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 23
+            },
+            "parameter": "Decca microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Decca microphone level where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 24
+            },
+            "parameter": "Section microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Section microphone level where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 25
+            },
+            "parameter": "Hall microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Hall microphone level where available."
+          }
+        ]
+      }
     ]
   },
   {
@@ -101658,6 +106689,66 @@
         "articulationId": "trills",
         "variantIds": [
           "muted"
+        ]
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.1",
+        "completeness": "partial",
+        "scope": "Version 1.1 controls documented for the library interface, associated with the Solo Trumpet instrument family. Patch-by-patch availability and factory assignments have not been independently tested; legato and microphone controls apply only where present. PDF page numbers.",
+        "source": {
+          "title": "Afflatus Chapter II Brass User Manual (1.1 update)",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/85/1eafb34dc6ec521a555208d38bab664b.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF pages 3 and 5"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 14
+            },
+            "parameter": "Sustain and legato mode",
+            "sourcePage": 5,
+            "notes": "Selects sustain, monophonic legato or polyphonic legato where the legato mode control is available. The manual does not specify CC value ranges or establish this control for every patch."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "Close microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Close microphone level where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 23
+            },
+            "parameter": "Decca microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Decca microphone level where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 24
+            },
+            "parameter": "Section microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Section microphone level where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 25
+            },
+            "parameter": "Hall microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Hall microphone level where available."
+          }
         ]
       }
     ]
@@ -101727,6 +106818,66 @@
         "articulationId": "trills",
         "variantIds": [
           "muted"
+        ]
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.1",
+        "completeness": "partial",
+        "scope": "Version 1.1 controls documented for the library interface, associated with the 3 Trumpets instrument family. Patch-by-patch availability and factory assignments have not been independently tested; legato and microphone controls apply only where present. PDF page numbers.",
+        "source": {
+          "title": "Afflatus Chapter II Brass User Manual (1.1 update)",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/85/1eafb34dc6ec521a555208d38bab664b.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF pages 3 and 5"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 14
+            },
+            "parameter": "Sustain and legato mode",
+            "sourcePage": 5,
+            "notes": "Selects sustain, monophonic legato or polyphonic legato where the legato mode control is available. The manual does not specify CC value ranges or establish this control for every patch."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "Close microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Close microphone level where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 23
+            },
+            "parameter": "Decca microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Decca microphone level where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 24
+            },
+            "parameter": "Section microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Section microphone level where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 25
+            },
+            "parameter": "Hall microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Hall microphone level where available."
+          }
         ]
       }
     ]
@@ -101850,6 +107001,66 @@
           "muted"
         ]
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.1",
+        "completeness": "partial",
+        "scope": "Version 1.1 controls documented for the library interface, associated with the Solo Tuba instrument family. Patch-by-patch availability and factory assignments have not been independently tested; legato and microphone controls apply only where present. PDF page numbers.",
+        "source": {
+          "title": "Afflatus Chapter II Brass User Manual (1.1 update)",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/85/1eafb34dc6ec521a555208d38bab664b.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF pages 3 and 5"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 14
+            },
+            "parameter": "Sustain and legato mode",
+            "sourcePage": 5,
+            "notes": "Selects sustain, monophonic legato or polyphonic legato where the legato mode control is available. The manual does not specify CC value ranges or establish this control for every patch."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "Close microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Close microphone level where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 23
+            },
+            "parameter": "Decca microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Decca microphone level where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 24
+            },
+            "parameter": "Section microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Section microphone level where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 25
+            },
+            "parameter": "Hall microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Hall microphone level where available."
+          }
+        ]
+      }
     ]
   },
   {
@@ -101896,6 +107107,66 @@
       {
         "articulationId": "tenuto",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.1",
+        "completeness": "partial",
+        "scope": "Version 1.1 controls documented for the library interface, associated with the 2 Tubas instrument family. Patch-by-patch availability and factory assignments have not been independently tested; legato and microphone controls apply only where present. PDF page numbers.",
+        "source": {
+          "title": "Afflatus Chapter II Brass User Manual (1.1 update)",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/85/1eafb34dc6ec521a555208d38bab664b.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF pages 3 and 5"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 14
+            },
+            "parameter": "Sustain and legato mode",
+            "sourcePage": 5,
+            "notes": "Selects sustain, monophonic legato or polyphonic legato where the legato mode control is available. The manual does not specify CC value ranges or establish this control for every patch."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "Close microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Close microphone level where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 23
+            },
+            "parameter": "Decca microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Decca microphone level where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 24
+            },
+            "parameter": "Section microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Section microphone level where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 25
+            },
+            "parameter": "Hall microphone volume",
+            "sourcePage": 5,
+            "notes": "Controls the Hall microphone level where available."
+          }
+        ]
       }
     ]
   },

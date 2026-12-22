@@ -1,0 +1,7 @@
+# Afflatus Chapter II: Brass MIDI research
+
+Strezov's [manual](https://www.strezov-sampling.com/data/uploads/products/85/1eafb34dc6ec521a555208d38bab664b.pdf) describes the version 1.1 additions on PDF page 5: CC14 switches among sustain, monophonic legato and polyphonic legato modes; CC22, 23, 24 and 25 control Close, Decca, Section and Hall microphone volumes. The [1.1 update notes](https://www.strezov-sampling.com/data/uploads/editor/files/Afflatus%20Chapter%20II%20Brass%20Update%201_1%281%29.pdf) corroborate these assignments. The manual does not give CC14 value ranges or enumerate the individual patches offering each control.
+
+Twelve partial controller maps associate these documented interface controls with corresponding solo and ensemble catalog identities, using the [manufacturer patch list](https://www.strezov-sampling.com/data/uploads/products/85/d419197f40d0cce5c405e6d2d5a5ec7a.pdf) and product page. Availability is conditional on a patch having the relevant legato or microphone control; the individual factory patches have not been tested. The four broader combined-brass identities are not extrapolated from named curated ensembles without confirming their correspondence and controls.
+
+The manual describes movable and individually disableable keyswitches in KS patches but does not establish a numeric factory note-to-articulation layout. No keyswitch maps or CC14 value boundaries are asserted. Missing maps indicate unknown assignments rather than an absence of controls. Check the version 1.1 factory patches before expanding coverage.
