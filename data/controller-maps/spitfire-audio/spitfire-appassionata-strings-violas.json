@@ -1,0 +1,97 @@
+{
+  "vendorId": "spitfire-audio",
+  "libraryId": "spitfire-appassionata-strings",
+  "instrumentId": "violas",
+  "productVersion": "manual v1.0.3",
+  "completeness": "partial",
+  "scope": "Documented library-level defaults; behavior and availability depend on instrument, selected technique and mode. Assignments may be remapped. Individual factory patches were not independently tested. Source pages are PDF page numbers.",
+  "source": {
+    "title": "Spitfire Appassionata Strings User Manual v1.0.3",
+    "location": "https://www.spitfireaudio.com/cdn/shop/files/Appassionata_Strings_User_Manual_v1.0.3.pdf?v=13630210685579863075",
+    "access": "Public product manual",
+    "pages": "PDF pages 11, 16, 28-29"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics",
+      "sourcePage": 29,
+      "notes": "Controls dynamic layers where supported."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 7
+      },
+      "parameter": "Global gain",
+      "sourcePage": 29,
+      "notes": "Global player gain."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 10
+      },
+      "parameter": "Global pan",
+      "sourcePage": 29,
+      "notes": "Global player pan."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 11
+      },
+      "parameter": "Expression",
+      "sourcePage": 29,
+      "notes": "Expression / volume control."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 15
+      },
+      "parameter": "Noise floor",
+      "sourcePage": 29,
+      "notes": "Adjusts noise from the recording signal path."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 16
+      },
+      "parameter": "Legato offset",
+      "sourcePage": 29,
+      "notes": "Adjusts the legato interval offset where legato is available."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 17
+      },
+      "parameter": "Release",
+      "sourcePage": 29,
+      "notes": "Controls release; the manual associates this with long techniques."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 18
+      },
+      "parameter": "Tightness",
+      "sourcePage": 29,
+      "notes": "Adjusts sample start for tighter short notes."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 19
+      },
+      "parameter": "Reverb",
+      "sourcePage": 29,
+      "notes": "Adds reverb where available."
+    }
+  ]
+}

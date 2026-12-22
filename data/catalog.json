@@ -96343,6 +96343,102 @@
         "articulationId": "sustains",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "manual v1.0.3",
+        "completeness": "partial",
+        "scope": "Documented library-level defaults; behavior and availability depend on instrument, selected technique and mode. Assignments may be remapped. Individual factory patches were not independently tested. Source pages are PDF page numbers.",
+        "source": {
+          "title": "Spitfire Appassionata Strings User Manual v1.0.3",
+          "location": "https://www.spitfireaudio.com/cdn/shop/files/Appassionata_Strings_User_Manual_v1.0.3.pdf?v=13630210685579863075",
+          "access": "Public product manual",
+          "pages": "PDF pages 11, 16, 28-29"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 29,
+            "notes": "Controls dynamic layers where supported."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 7
+            },
+            "parameter": "Global gain",
+            "sourcePage": 29,
+            "notes": "Global player gain."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 10
+            },
+            "parameter": "Global pan",
+            "sourcePage": 29,
+            "notes": "Global player pan."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Expression",
+            "sourcePage": 29,
+            "notes": "Expression / volume control."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 15
+            },
+            "parameter": "Noise floor",
+            "sourcePage": 29,
+            "notes": "Adjusts noise from the recording signal path."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 16
+            },
+            "parameter": "Legato offset",
+            "sourcePage": 29,
+            "notes": "Adjusts the legato interval offset where legato is available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 17
+            },
+            "parameter": "Release",
+            "sourcePage": 29,
+            "notes": "Controls release; the manual associates this with long techniques."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 18
+            },
+            "parameter": "Tightness",
+            "sourcePage": 29,
+            "notes": "Adjusts sample start for tighter short notes."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 19
+            },
+            "parameter": "Reverb",
+            "sourcePage": 29,
+            "notes": "Adds reverb where available."
+          }
+        ]
+      }
     ]
   },
   {
@@ -96372,6 +96468,102 @@
       {
         "articulationId": "sustains",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "manual v1.0.3",
+        "completeness": "partial",
+        "scope": "Documented library-level defaults; behavior and availability depend on instrument, selected technique and mode. Assignments may be remapped. Individual factory patches were not independently tested. Source pages are PDF page numbers.",
+        "source": {
+          "title": "Spitfire Appassionata Strings User Manual v1.0.3",
+          "location": "https://www.spitfireaudio.com/cdn/shop/files/Appassionata_Strings_User_Manual_v1.0.3.pdf?v=13630210685579863075",
+          "access": "Public product manual",
+          "pages": "PDF pages 11, 16, 28-29"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 29,
+            "notes": "Controls dynamic layers where supported."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 7
+            },
+            "parameter": "Global gain",
+            "sourcePage": 29,
+            "notes": "Global player gain."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 10
+            },
+            "parameter": "Global pan",
+            "sourcePage": 29,
+            "notes": "Global player pan."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Expression",
+            "sourcePage": 29,
+            "notes": "Expression / volume control."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 15
+            },
+            "parameter": "Noise floor",
+            "sourcePage": 29,
+            "notes": "Adjusts noise from the recording signal path."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 16
+            },
+            "parameter": "Legato offset",
+            "sourcePage": 29,
+            "notes": "Adjusts the legato interval offset where legato is available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 17
+            },
+            "parameter": "Release",
+            "sourcePage": 29,
+            "notes": "Controls release; the manual associates this with long techniques."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 18
+            },
+            "parameter": "Tightness",
+            "sourcePage": 29,
+            "notes": "Adjusts sample start for tighter short notes."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 19
+            },
+            "parameter": "Reverb",
+            "sourcePage": 29,
+            "notes": "Adds reverb where available."
+          }
+        ]
       }
     ]
   },
@@ -96403,6 +96595,102 @@
         "articulationId": "sustains",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "manual v1.0.3",
+        "completeness": "partial",
+        "scope": "Documented library-level defaults; behavior and availability depend on instrument, selected technique and mode. Assignments may be remapped. Individual factory patches were not independently tested. Source pages are PDF page numbers.",
+        "source": {
+          "title": "Spitfire Appassionata Strings User Manual v1.0.3",
+          "location": "https://www.spitfireaudio.com/cdn/shop/files/Appassionata_Strings_User_Manual_v1.0.3.pdf?v=13630210685579863075",
+          "access": "Public product manual",
+          "pages": "PDF pages 11, 16, 28-29"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 29,
+            "notes": "Controls dynamic layers where supported."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 7
+            },
+            "parameter": "Global gain",
+            "sourcePage": 29,
+            "notes": "Global player gain."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 10
+            },
+            "parameter": "Global pan",
+            "sourcePage": 29,
+            "notes": "Global player pan."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Expression",
+            "sourcePage": 29,
+            "notes": "Expression / volume control."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 15
+            },
+            "parameter": "Noise floor",
+            "sourcePage": 29,
+            "notes": "Adjusts noise from the recording signal path."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 16
+            },
+            "parameter": "Legato offset",
+            "sourcePage": 29,
+            "notes": "Adjusts the legato interval offset where legato is available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 17
+            },
+            "parameter": "Release",
+            "sourcePage": 29,
+            "notes": "Controls release; the manual associates this with long techniques."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 18
+            },
+            "parameter": "Tightness",
+            "sourcePage": 29,
+            "notes": "Adjusts sample start for tighter short notes."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 19
+            },
+            "parameter": "Reverb",
+            "sourcePage": 29,
+            "notes": "Adds reverb where available."
+          }
+        ]
+      }
     ]
   },
   {
@@ -96433,6 +96721,102 @@
         "articulationId": "sustains",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "manual v1.0.3",
+        "completeness": "partial",
+        "scope": "Documented library-level defaults; behavior and availability depend on instrument, selected technique and mode. Assignments may be remapped. Individual factory patches were not independently tested. Source pages are PDF page numbers.",
+        "source": {
+          "title": "Spitfire Appassionata Strings User Manual v1.0.3",
+          "location": "https://www.spitfireaudio.com/cdn/shop/files/Appassionata_Strings_User_Manual_v1.0.3.pdf?v=13630210685579863075",
+          "access": "Public product manual",
+          "pages": "PDF pages 11, 16, 28-29"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 29,
+            "notes": "Controls dynamic layers where supported."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 7
+            },
+            "parameter": "Global gain",
+            "sourcePage": 29,
+            "notes": "Global player gain."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 10
+            },
+            "parameter": "Global pan",
+            "sourcePage": 29,
+            "notes": "Global player pan."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Expression",
+            "sourcePage": 29,
+            "notes": "Expression / volume control."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 15
+            },
+            "parameter": "Noise floor",
+            "sourcePage": 29,
+            "notes": "Adjusts noise from the recording signal path."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 16
+            },
+            "parameter": "Legato offset",
+            "sourcePage": 29,
+            "notes": "Adjusts the legato interval offset where legato is available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 17
+            },
+            "parameter": "Release",
+            "sourcePage": 29,
+            "notes": "Controls release; the manual associates this with long techniques."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 18
+            },
+            "parameter": "Tightness",
+            "sourcePage": 29,
+            "notes": "Adjusts sample start for tighter short notes."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 19
+            },
+            "parameter": "Reverb",
+            "sourcePage": 29,
+            "notes": "Adds reverb where available."
+          }
+        ]
+      }
     ]
   },
   {
@@ -96462,6 +96846,102 @@
       {
         "articulationId": "sustains",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "manual v1.0.3",
+        "completeness": "partial",
+        "scope": "Documented library-level defaults; behavior and availability depend on instrument, selected technique and mode. Assignments may be remapped. Individual factory patches were not independently tested. Source pages are PDF page numbers.",
+        "source": {
+          "title": "Spitfire Appassionata Strings User Manual v1.0.3",
+          "location": "https://www.spitfireaudio.com/cdn/shop/files/Appassionata_Strings_User_Manual_v1.0.3.pdf?v=13630210685579863075",
+          "access": "Public product manual",
+          "pages": "PDF pages 11, 16, 28-29"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 29,
+            "notes": "Controls dynamic layers where supported."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 7
+            },
+            "parameter": "Global gain",
+            "sourcePage": 29,
+            "notes": "Global player gain."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 10
+            },
+            "parameter": "Global pan",
+            "sourcePage": 29,
+            "notes": "Global player pan."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Expression",
+            "sourcePage": 29,
+            "notes": "Expression / volume control."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 15
+            },
+            "parameter": "Noise floor",
+            "sourcePage": 29,
+            "notes": "Adjusts noise from the recording signal path."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 16
+            },
+            "parameter": "Legato offset",
+            "sourcePage": 29,
+            "notes": "Adjusts the legato interval offset where legato is available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 17
+            },
+            "parameter": "Release",
+            "sourcePage": 29,
+            "notes": "Controls release; the manual associates this with long techniques."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 18
+            },
+            "parameter": "Tightness",
+            "sourcePage": 29,
+            "notes": "Adjusts sample start for tighter short notes."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 19
+            },
+            "parameter": "Reverb",
+            "sourcePage": 29,
+            "notes": "Adds reverb where available."
+          }
+        ]
       }
     ]
   },
@@ -96503,6 +96983,93 @@
           "minor-2nd"
         ]
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Documented library-level defaults; behavior and availability depend on instrument, selected technique and mode. Assignments may be remapped. Individual factory patches were not independently tested. Source pages are PDF page numbers.",
+        "source": {
+          "title": "Spitfire Chamber Strings Essentials User Manual",
+          "location": "https://www.lootaudio.com/_media/images/loot/spitfire-audio/chamber-strings-essentials/Spitfire%20Chamber%20Strings%20Essentials%20Manual.pdf",
+          "access": "Public product manual",
+          "pages": "PDF pages 8, 13-15, 25-26"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 26,
+            "notes": "Controls dynamic layers where supported."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Expression",
+            "sourcePage": 26,
+            "notes": "Expression / volume control."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 15
+            },
+            "parameter": "Intensity",
+            "sourcePage": 26,
+            "notes": "Controls intensity where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 16
+            },
+            "parameter": "Speed",
+            "sourcePage": 26,
+            "notes": "Controls speed where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 17
+            },
+            "parameter": "Release",
+            "sourcePage": 26,
+            "notes": "Controls release where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 18
+            },
+            "parameter": "Tightness",
+            "sourcePage": 26,
+            "notes": "Adjusts timing / sample start where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 21
+            },
+            "parameter": "Vibrato",
+            "sourcePage": 26,
+            "notes": "Controls vibrato where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 32
+            },
+            "parameter": "UACC articulation selection",
+            "sourcePage": 13,
+            "notes": "Default UACC controller only when the optional Locked to UACC mode is enabled; can be reassigned. Manual PDF page 13."
+          }
+        ]
+      }
     ]
   },
   {
@@ -96543,6 +97110,93 @@
           "minor-2nd"
         ]
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Documented library-level defaults; behavior and availability depend on instrument, selected technique and mode. Assignments may be remapped. Individual factory patches were not independently tested. Source pages are PDF page numbers.",
+        "source": {
+          "title": "Spitfire Chamber Strings Essentials User Manual",
+          "location": "https://www.lootaudio.com/_media/images/loot/spitfire-audio/chamber-strings-essentials/Spitfire%20Chamber%20Strings%20Essentials%20Manual.pdf",
+          "access": "Public product manual",
+          "pages": "PDF pages 8, 13-15, 25-26"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 26,
+            "notes": "Controls dynamic layers where supported."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Expression",
+            "sourcePage": 26,
+            "notes": "Expression / volume control."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 15
+            },
+            "parameter": "Intensity",
+            "sourcePage": 26,
+            "notes": "Controls intensity where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 16
+            },
+            "parameter": "Speed",
+            "sourcePage": 26,
+            "notes": "Controls speed where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 17
+            },
+            "parameter": "Release",
+            "sourcePage": 26,
+            "notes": "Controls release where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 18
+            },
+            "parameter": "Tightness",
+            "sourcePage": 26,
+            "notes": "Adjusts timing / sample start where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 21
+            },
+            "parameter": "Vibrato",
+            "sourcePage": 26,
+            "notes": "Controls vibrato where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 32
+            },
+            "parameter": "UACC articulation selection",
+            "sourcePage": 13,
+            "notes": "Default UACC controller only when the optional Locked to UACC mode is enabled; can be reassigned. Manual PDF page 13."
+          }
+        ]
+      }
     ]
   },
   {
@@ -96577,6 +97231,93 @@
         "variantIds": [
           "major-2nd",
           "minor-2nd"
+        ]
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Documented library-level defaults; behavior and availability depend on instrument, selected technique and mode. Assignments may be remapped. Individual factory patches were not independently tested. Source pages are PDF page numbers.",
+        "source": {
+          "title": "Spitfire Chamber Strings Essentials User Manual",
+          "location": "https://www.lootaudio.com/_media/images/loot/spitfire-audio/chamber-strings-essentials/Spitfire%20Chamber%20Strings%20Essentials%20Manual.pdf",
+          "access": "Public product manual",
+          "pages": "PDF pages 8, 13-15, 25-26"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 26,
+            "notes": "Controls dynamic layers where supported."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Expression",
+            "sourcePage": 26,
+            "notes": "Expression / volume control."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 15
+            },
+            "parameter": "Intensity",
+            "sourcePage": 26,
+            "notes": "Controls intensity where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 16
+            },
+            "parameter": "Speed",
+            "sourcePage": 26,
+            "notes": "Controls speed where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 17
+            },
+            "parameter": "Release",
+            "sourcePage": 26,
+            "notes": "Controls release where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 18
+            },
+            "parameter": "Tightness",
+            "sourcePage": 26,
+            "notes": "Adjusts timing / sample start where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 21
+            },
+            "parameter": "Vibrato",
+            "sourcePage": 26,
+            "notes": "Controls vibrato where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 32
+            },
+            "parameter": "UACC articulation selection",
+            "sourcePage": 13,
+            "notes": "Default UACC controller only when the optional Locked to UACC mode is enabled; can be reassigned. Manual PDF page 13."
+          }
         ]
       }
     ]
@@ -96619,6 +97360,93 @@
           "minor-2nd"
         ]
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Documented library-level defaults; behavior and availability depend on instrument, selected technique and mode. Assignments may be remapped. Individual factory patches were not independently tested. Source pages are PDF page numbers.",
+        "source": {
+          "title": "Spitfire Chamber Strings Essentials User Manual",
+          "location": "https://www.lootaudio.com/_media/images/loot/spitfire-audio/chamber-strings-essentials/Spitfire%20Chamber%20Strings%20Essentials%20Manual.pdf",
+          "access": "Public product manual",
+          "pages": "PDF pages 8, 13-15, 25-26"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 26,
+            "notes": "Controls dynamic layers where supported."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Expression",
+            "sourcePage": 26,
+            "notes": "Expression / volume control."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 15
+            },
+            "parameter": "Intensity",
+            "sourcePage": 26,
+            "notes": "Controls intensity where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 16
+            },
+            "parameter": "Speed",
+            "sourcePage": 26,
+            "notes": "Controls speed where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 17
+            },
+            "parameter": "Release",
+            "sourcePage": 26,
+            "notes": "Controls release where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 18
+            },
+            "parameter": "Tightness",
+            "sourcePage": 26,
+            "notes": "Adjusts timing / sample start where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 21
+            },
+            "parameter": "Vibrato",
+            "sourcePage": 26,
+            "notes": "Controls vibrato where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 32
+            },
+            "parameter": "UACC articulation selection",
+            "sourcePage": 13,
+            "notes": "Default UACC controller only when the optional Locked to UACC mode is enabled; can be reassigned. Manual PDF page 13."
+          }
+        ]
+      }
     ]
   },
   {
@@ -96659,6 +97487,93 @@
           "minor-2nd"
         ]
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Documented library-level defaults; behavior and availability depend on instrument, selected technique and mode. Assignments may be remapped. Individual factory patches were not independently tested. Source pages are PDF page numbers.",
+        "source": {
+          "title": "Spitfire Chamber Strings Essentials User Manual",
+          "location": "https://www.lootaudio.com/_media/images/loot/spitfire-audio/chamber-strings-essentials/Spitfire%20Chamber%20Strings%20Essentials%20Manual.pdf",
+          "access": "Public product manual",
+          "pages": "PDF pages 8, 13-15, 25-26"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 26,
+            "notes": "Controls dynamic layers where supported."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Expression",
+            "sourcePage": 26,
+            "notes": "Expression / volume control."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 15
+            },
+            "parameter": "Intensity",
+            "sourcePage": 26,
+            "notes": "Controls intensity where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 16
+            },
+            "parameter": "Speed",
+            "sourcePage": 26,
+            "notes": "Controls speed where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 17
+            },
+            "parameter": "Release",
+            "sourcePage": 26,
+            "notes": "Controls release where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 18
+            },
+            "parameter": "Tightness",
+            "sourcePage": 26,
+            "notes": "Adjusts timing / sample start where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 21
+            },
+            "parameter": "Vibrato",
+            "sourcePage": 26,
+            "notes": "Controls vibrato where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 32
+            },
+            "parameter": "UACC articulation selection",
+            "sourcePage": 13,
+            "notes": "Default UACC controller only when the optional Locked to UACC mode is enabled; can be reassigned. Manual PDF page 13."
+          }
+        ]
+      }
     ]
   },
   {
@@ -96697,6 +97612,93 @@
         "variantIds": [
           "major-2nd",
           "minor-2nd"
+        ]
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Documented library-level defaults; behavior and availability depend on instrument, selected technique and mode. Assignments may be remapped. Individual factory patches were not independently tested. Source pages are PDF page numbers.",
+        "source": {
+          "title": "Spitfire Chamber Strings Essentials User Manual",
+          "location": "https://www.lootaudio.com/_media/images/loot/spitfire-audio/chamber-strings-essentials/Spitfire%20Chamber%20Strings%20Essentials%20Manual.pdf",
+          "access": "Public product manual",
+          "pages": "PDF pages 8, 13-15, 25-26"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 26,
+            "notes": "Controls dynamic layers where supported."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Expression",
+            "sourcePage": 26,
+            "notes": "Expression / volume control."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 15
+            },
+            "parameter": "Intensity",
+            "sourcePage": 26,
+            "notes": "Controls intensity where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 16
+            },
+            "parameter": "Speed",
+            "sourcePage": 26,
+            "notes": "Controls speed where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 17
+            },
+            "parameter": "Release",
+            "sourcePage": 26,
+            "notes": "Controls release where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 18
+            },
+            "parameter": "Tightness",
+            "sourcePage": 26,
+            "notes": "Adjusts timing / sample start where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 21
+            },
+            "parameter": "Vibrato",
+            "sourcePage": 26,
+            "notes": "Controls vibrato where available."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 32
+            },
+            "parameter": "UACC articulation selection",
+            "sourcePage": 13,
+            "notes": "Default UACC controller only when the optional Locked to UACC mode is enabled; can be reassigned. Manual PDF page 13."
+          }
         ]
       }
     ]

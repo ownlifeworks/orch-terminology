@@ -1,0 +1,88 @@
+{
+  "vendorId": "spitfire-audio",
+  "libraryId": "spitfire-chamber-strings-essentials",
+  "instrumentId": "basses",
+  "productVersion": "unspecified",
+  "completeness": "partial",
+  "scope": "Documented library-level defaults; behavior and availability depend on instrument, selected technique and mode. Assignments may be remapped. Individual factory patches were not independently tested. Source pages are PDF page numbers.",
+  "source": {
+    "title": "Spitfire Chamber Strings Essentials User Manual",
+    "location": "https://www.lootaudio.com/_media/images/loot/spitfire-audio/chamber-strings-essentials/Spitfire%20Chamber%20Strings%20Essentials%20Manual.pdf",
+    "access": "Public product manual",
+    "pages": "PDF pages 8, 13-15, 25-26"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics",
+      "sourcePage": 26,
+      "notes": "Controls dynamic layers where supported."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 11
+      },
+      "parameter": "Expression",
+      "sourcePage": 26,
+      "notes": "Expression / volume control."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 15
+      },
+      "parameter": "Intensity",
+      "sourcePage": 26,
+      "notes": "Controls intensity where available."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 16
+      },
+      "parameter": "Speed",
+      "sourcePage": 26,
+      "notes": "Controls speed where available."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 17
+      },
+      "parameter": "Release",
+      "sourcePage": 26,
+      "notes": "Controls release where available."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 18
+      },
+      "parameter": "Tightness",
+      "sourcePage": 26,
+      "notes": "Adjusts timing / sample start where available."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 21
+      },
+      "parameter": "Vibrato",
+      "sourcePage": 26,
+      "notes": "Controls vibrato where available."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 32
+      },
+      "parameter": "UACC articulation selection",
+      "sourcePage": 13,
+      "notes": "Default UACC controller only when the optional Locked to UACC mode is enabled; can be reassigned. Manual PDF page 13."
+    }
+  ]
+}
