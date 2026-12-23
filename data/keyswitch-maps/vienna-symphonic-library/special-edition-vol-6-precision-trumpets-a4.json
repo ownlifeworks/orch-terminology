@@ -1,0 +1,56 @@
+{
+  "vendorId": "vienna-symphonic-library",
+  "libraryId": "special-edition-vol-6",
+  "instrumentId": "trumpets-a4",
+  "productVersion": "Studio Precision presets (version unspecified)",
+  "completeness": "partial",
+  "scope": "Studio/SYNCHRON-ized Special Edition Precision preset behavior only, for the named instrument and applicable type; general manual descriptions are associated with the corresponding catalog identity. Individual presets and exact product/player versions were not tested. Assignments may be edited. Does not describe the older Vienna Instruments edition or Flow presets.",
+  "noteNaming": "VSL documentation uses middle C = C4 / MIDI 60; displayed octave convention is configurable.",
+  "generalNotes": [
+    "These are documented default assignments for the described factory preset and can be modified. Other switches are not enumerated."
+  ],
+  "source": {
+    "title": "Studio Special Editions 6 instrument manual",
+    "location": "https://www.vsl.co.at/instruments/special-editions/special-edition-6",
+    "access": "Public manufacturer online manual",
+    "pages": "Single web page, Special Edition Precision Presets; sourcePage 1 denotes the web page."
+  },
+  "mappings": [
+    {
+      "notes": [
+        {
+          "number": 12,
+          "name": "C0"
+        }
+      ],
+      "action": "Select full ensemble",
+      "group": "players",
+      "sourcePage": 1,
+      "description": "For the All Players Precision preset, selects the full ensemble. Other player/group switches are not enumerated here."
+    },
+    {
+      "notes": [
+        {
+          "number": 21,
+          "name": "A0"
+        }
+      ],
+      "action": "Select unmuted",
+      "group": "mute",
+      "sourcePage": 1,
+      "description": "Documented default for the applicable Precision preset."
+    },
+    {
+      "notes": [
+        {
+          "number": 22,
+          "name": "A#0"
+        }
+      ],
+      "action": "Select muted",
+      "group": "mute",
+      "sourcePage": 1,
+      "description": "Documented default for the applicable Precision preset."
+    }
+  ]
+}

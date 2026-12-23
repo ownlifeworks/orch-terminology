@@ -1,0 +1,25 @@
+{
+  "vendorId": "vienna-symphonic-library",
+  "libraryId": "special-edition-vol-4",
+  "instrumentId": "bassoon-2",
+  "productVersion": "Studio Precision presets (version unspecified)",
+  "completeness": "partial",
+  "scope": "Studio/SYNCHRON-ized Special Edition Precision preset behavior only, for the named instrument and applicable type; general manual descriptions are associated with the corresponding catalog identity. Individual presets and exact product/player versions were not tested. Assignments may be edited. Does not describe the older Vienna Instruments edition or Flow presets.",
+  "source": {
+    "title": "Studio Special Editions 4 instrument manual",
+    "location": "https://www.vsl.co.at/instruments/special-editions/special-edition-4",
+    "access": "Public manufacturer online manual",
+    "pages": "Single web page, Special Edition Precision Presets; sourcePage 1 denotes the web page."
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Marcato attack crossfade",
+      "sourcePage": 1,
+      "notes": "Dim.Ctrl/A adds marcato attack only in the applicable long-notes marcato type; availability can vary by instrument and preset."
+    }
+  ]
+}
