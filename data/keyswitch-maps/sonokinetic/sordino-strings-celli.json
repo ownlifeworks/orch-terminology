@@ -4,19 +4,116 @@
   "instrumentId": "celli",
   "productVersion": "unspecified",
   "completeness": "partial",
-  "scope": "Documented note-zero velocity selector and divisi / legato switches. Does not enumerate all mode, phrase, block, or option switches; individual patches have not been independently tested.",
+  "scope": "Documented block and option selectors, note-zero velocity selector, and divisi / legato switches. Mode and other option switches are not fully enumerated; individual patches have not been independently tested.",
   "noteNaming": "The manual identifies C-2 as MIDI note 0 (middle C is therefore C3 / MIDI 60).",
   "generalNotes": [
     "Note C-2 selects different functions according to its note-on velocity; do not treat these entries as simultaneous notes.",
-    "The manual describes three mode switches as the lowest three keys of an 88-key keyboard but separately calls the phrase switch B-2; this inconsistency is not resolved here."
+    "The manual describes three mode switches as the lowest three keys of an 88-key keyboard but separately calls the phrase switch B-2; this inconsistency is not resolved here.",
+    "In Play mode select a populated white-key block, then a black-key option. The black key depends on the selected block; hold switches to stack articulations. Sordino populates only C, E and F blocks."
   ],
   "source": {
     "title": "Sonokinetic Sordino Strings Reference Manual",
-    "location": "T:/libmanuals/1.Sonokinetic Sordino Strings Product Manual.pdf",
-    "access": "Local product manual",
+    "location": "https://www.sonokinetic.net/manual/sordino-strings/SordinoStrings-Reference-Manual.pdf",
+    "access": "Manufacturer reference manual",
     "pages": "PDF pages 6-12, 20"
   },
   "mappings": [
+    {
+      "notes": [
+        {
+          "number": 12,
+          "name": "C-1"
+        }
+      ],
+      "action": "Select Sustains block",
+      "group": "block selection",
+      "sourcePage": 8,
+      "description": "Selects the corresponding block; articulation blocks recall the last selected articulation. Use a black key to choose an option."
+    },
+    {
+      "notes": [
+        {
+          "number": 16,
+          "name": "E-1"
+        }
+      ],
+      "action": "Select articulation or dynamics block",
+      "group": "block selection",
+      "sourcePage": 8,
+      "description": "Selects the corresponding block; articulation blocks recall the last selected articulation. Use a black key to choose an option."
+    },
+    {
+      "notes": [
+        {
+          "number": 17,
+          "name": "F-1"
+        }
+      ],
+      "action": "Select articulation or dynamics block",
+      "group": "block selection",
+      "sourcePage": 8,
+      "description": "Selects the corresponding block; articulation blocks recall the last selected articulation. Use a black key to choose an option."
+    },
+    {
+      "notes": [
+        {
+          "number": 13,
+          "name": "C#-1"
+        }
+      ],
+      "action": "Select option in current block",
+      "group": "block option selection",
+      "sourcePage": 7,
+      "description": "The selected articulation or dynamics option depends on the active block."
+    },
+    {
+      "notes": [
+        {
+          "number": 15,
+          "name": "D#-1"
+        }
+      ],
+      "action": "Select option in current block",
+      "group": "block option selection",
+      "sourcePage": 7,
+      "description": "The selected articulation or dynamics option depends on the active block."
+    },
+    {
+      "notes": [
+        {
+          "number": 18,
+          "name": "F#-1"
+        }
+      ],
+      "action": "Select option in current block",
+      "group": "block option selection",
+      "sourcePage": 7,
+      "description": "The selected articulation or dynamics option depends on the active block."
+    },
+    {
+      "notes": [
+        {
+          "number": 20,
+          "name": "G#-1"
+        }
+      ],
+      "action": "Select option in current block",
+      "group": "block option selection",
+      "sourcePage": 7,
+      "description": "The selected articulation or dynamics option depends on the active block."
+    },
+    {
+      "notes": [
+        {
+          "number": 22,
+          "name": "A#-1"
+        }
+      ],
+      "action": "Select option in current block",
+      "group": "block option selection",
+      "sourcePage": 7,
+      "description": "The selected articulation or dynamics option depends on the active block."
+    },
     {
       "notes": [
         {

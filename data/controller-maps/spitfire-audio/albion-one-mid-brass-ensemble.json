@@ -1,0 +1,97 @@
+{
+  "vendorId": "spitfire-audio",
+  "libraryId": "albion-one",
+  "instrumentId": "mid-brass-ensemble",
+  "productVersion": "manual v3",
+  "completeness": "partial",
+  "scope": "Documented library-level defaults; actual availability depends on patch, articulation and mode. Controls may be remapped. Factory patches have not been independently tested; manual version is not a verified installed product version. Source pages are PDF page numbers. Applies to orchestral section/XL patches, not other Albion engines; XL patches require v2.0.1 or later.",
+  "source": {
+    "title": "Spitfire Audio Albion One User Manual v3",
+    "location": "https://d1t3zg51rvnesz.cloudfront.net/p/files/product-manuals/5311/1723131376/ALBION%20ONE%20USER%20MANUAL%20v3.pdf",
+    "access": "Public product manual",
+    "pages": "PDF pages 11, 15, 17, 41"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics",
+      "sourcePage": 15,
+      "notes": "Controls dynamic layers where available."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 7
+      },
+      "parameter": "Volume",
+      "sourcePage": 15,
+      "notes": "Instrument volume trim."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 11
+      },
+      "parameter": "Expression",
+      "sourcePage": 15,
+      "notes": "Overall instrument volume."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 15
+      },
+      "parameter": "Intensity",
+      "sourcePage": 15,
+      "notes": "Legato transition intensity where available."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 16
+      },
+      "parameter": "Speed",
+      "sourcePage": 15,
+      "notes": "Legato interval speed where available."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 17
+      },
+      "parameter": "Release",
+      "sourcePage": 15,
+      "notes": "Where available; useful on long articulations."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 18
+      },
+      "parameter": "Tightness",
+      "sourcePage": 15,
+      "notes": "Where available; adjusts sample attack timing."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 21
+      },
+      "parameter": "Vibrato",
+      "sourcePage": 15,
+      "notes": "Where available."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 32
+      },
+      "parameter": "Articulation selection (UACC)",
+      "sourcePage": 11,
+      "notes": "Only when Locked to UACC is selected; CC32 is configurable and keyswitch triggering is the standard mode."
+    }
+  ]
+}

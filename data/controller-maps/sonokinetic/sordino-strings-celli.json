@@ -7,8 +7,8 @@
   "scope": "Documented library-wide defaults; behavior depends on mode and selected articulation. Assignments can be changed. Individual patches have not been independently tested.",
   "source": {
     "title": "Sonokinetic Sordino Strings Reference Manual",
-    "location": "T:/libmanuals/1.Sonokinetic Sordino Strings Product Manual.pdf",
-    "access": "Local product manual",
+    "location": "https://www.sonokinetic.net/manual/sordino-strings/SordinoStrings-Reference-Manual.pdf",
+    "access": "Manufacturer reference manual",
     "pages": "PDF pages 6-12, 20"
   },
   "mappings": [

@@ -1,0 +1,34 @@
+{
+  "vendorId": "strezov-sampling",
+  "libraryId": "storm-choir-ultimate",
+  "instrumentId": "mixed-choir",
+  "productVersion": "unspecified",
+  "completeness": "partial",
+  "scope": "Documented library-level or illustrated patch behavior; controls depend on patch and mode and may be changed. Individual presets and installed product version were not independently tested.",
+  "source": {
+    "title": "Strezov Sampling Storm Choir Ultimate User Manual (Syllabuilder 3.6)",
+    "location": "https://www.strezov-sampling.com/data/uploads/products/62/6601e7995bfc9ae6d5a854081f5735af.pdf",
+    "access": "Public manufacturer manual",
+    "pages": "PDF pages 3 and 6"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics",
+      "sourcePage": 3,
+      "notes": "Controls syllable dynamic layers; scope is syllable and performance patches, not a claim about all other patch types."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 64
+      },
+      "parameter": "Hold last syllable",
+      "sourcePage": 6,
+      "notes": "Default sustain-pedal behavior in Syllabuilder hold-last-syllable mode; holds the word or syllable rather than sustaining notes. Can be reassigned. Other patches may behave differently."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "vendorId": "soundiron",
+  "libraryId": "hyperion-strings-elements",
+  "instrumentId": "violins",
+  "productVersion": "Kontakt (manual v1.0)",
+  "completeness": "partial",
+  "scope": "Library-level Kontakt interface control; behavior depends on loaded articulation, dynamic mode, and user settings. Manual version is not a verified installation version. Individual presets have not been independently tested.",
+  "source": {
+    "title": "Soundiron Hyperion Strings Elements User Manual v1.0 (Kontakt)",
+    "location": "https://dist.soundiron.com/SND/Manuals/Soundiron%20-%20Hyperion%20Strings%20Elements%20-%20User%20Manual%20-%20v1.0.pdf",
+    "access": "Public product manual",
+    "pages": "PDF page 8"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Swell",
+      "sourcePage": 8,
+      "notes": "Mod wheel controls Swell by default. In standard multi-dynamic articulations it crossfades recorded dynamic layers; for single-layer articulations or velocity mode it controls volume and tone attenuation."
+    }
+  ]
+}

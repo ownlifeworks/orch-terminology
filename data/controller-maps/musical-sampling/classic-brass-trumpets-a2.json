@@ -1,0 +1,25 @@
+{
+  "vendorId": "musical-sampling",
+  "libraryId": "classic-brass",
+  "instrumentId": "trumpets-a2",
+  "productVersion": "unspecified",
+  "completeness": "partial",
+  "scope": "Only the guide’s illustrated two-trumpets example is mapped; the screenshot does not establish a factory default or all other patches. Product version and patches have not been independently tested.",
+  "source": {
+    "title": "Classic Brass Quick Guide",
+    "location": "T:/libmanuals/Classic Brass - Quick Guide.pdf",
+    "access": "Local product quick guide",
+    "pages": "PDF page 1"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics",
+      "sourcePage": 1,
+      "notes": "The guide’s two-trumpets screenshot shows Dyn CC set to 1. The guide says this assignment is user-selectable; the screenshot alone does not establish that CC1 is the factory default."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "vendorId": "strezov-sampling",
+  "libraryId": "choir-essentials",
+  "instrumentId": "childrens-choir",
+  "productVersion": "unspecified",
+  "completeness": "partial",
+  "scope": "Documented library-level or illustrated patch behavior; controls depend on patch and mode and may be changed. Individual presets and installed product version were not independently tested.",
+  "source": {
+    "title": "Strezov Sampling Choir Essentials User Manual",
+    "location": "https://www.strezov-sampling.com/data/uploads/products/69/7386855a5e63142a84d5e63e15657548.pdf",
+    "access": "Public manufacturer manual",
+    "pages": "PDF page 5"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics",
+      "sourcePage": 5,
+      "notes": "Mod wheel controls dynamic layers. An additional controller can be learned, but CC1 remains active; available behavior depends on patch."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 64
+      },
+      "parameter": "Sustained notes",
+      "sourcePage": 5,
+      "notes": "Default assignment for sustain/legato patches without divisi; can be reassigned. Childrens choir contains separate alto and soprano legato patches."
+    }
+  ]
+}

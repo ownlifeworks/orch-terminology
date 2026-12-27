@@ -1,0 +1,25 @@
+{
+  "vendorId": "musical-sampling",
+  "libraryId": "soaring-strings",
+  "instrumentId": "strings-ensemble",
+  "productVersion": "unspecified",
+  "completeness": "partial",
+  "scope": "Library-level dynamic control described in published product quick guide; patch behavior and availability may vary. Product version and individual patches have not been independently tested.",
+  "source": {
+    "title": "Soaring Strings product quick guide",
+    "location": "https://producersources.com/product/soaring-strings/",
+    "access": "Public product description and quick guide; retailer mirror",
+    "pages": "Single web page"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics",
+      "sourcePage": 1,
+      "notes": "Default Dynamic CC is the mod wheel and is assignable. With To Silence enabled it can fade the softest dynamic to silence; otherwise the softest layer remains audible at minimum."
+    }
+  ]
+}
