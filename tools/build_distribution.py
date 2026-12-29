@@ -79,6 +79,7 @@ CONSUMER_TARGETS = {
         db_targets=(WORKSPACE_ROOT / "SymphonicBalance" / "Resources" / "orch.db",),
         manifest_targets=(),
         icon_targets=(WORKSPACE_ROOT / "SymphonicBalance" / "Resources" / "instrument-icons",),
+        icon_max_size=240,
     ),
 }
 
