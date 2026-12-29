@@ -1,0 +1,34 @@
+{
+  "vendorId": "projectsam",
+  "libraryId": "symphobia-2",
+  "instrumentId": "horn",
+  "productVersion": "legacy reference manual",
+  "completeness": "partial",
+  "scope": "Legacy Symphobia 2 Legato Ensembles only, including solo patches from that bank. Do not send, assign, or automate CC30 or CC31: the manual reserves them internally for the legato script. The newer 2.x instruments have not been verified. Individual patches were not independently tested.",
+  "source": {
+    "title": "ProjectSAM Symphobia 2 Reference Manual (legacy edition)",
+    "location": "https://images.thomann.de/pics/atg/atgdata/document/manual/252951_manual.pdf",
+    "access": "Public manufacturer manual hosted by retailer",
+    "pages": "PDF pages 20–23"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Legato filter / dynamics",
+      "sourcePage": 21,
+      "notes": "Mod wheel controls filter and dynamics when DXF Control is enabled; otherwise note velocity controls them. This is not a claim of recorded dynamic crossfade."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 64
+      },
+      "parameter": "Legato sticky mode",
+      "sourcePage": 22,
+      "notes": "Holding the sustain pedal enables sticky legato for Legato Ensembles. Main instruments in multis use the pedal differently, sustaining notes."
+    }
+  ]
+}

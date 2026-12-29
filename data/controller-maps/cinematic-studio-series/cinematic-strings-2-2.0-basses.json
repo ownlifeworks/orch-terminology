@@ -4,12 +4,12 @@
   "instrumentId": "basses",
   "productVersion": "2.0",
   "completeness": "partial",
-  "scope": "Quickstart describes the five section patches; individual factory patches have not been independently tested. Assignments are configurable.",
+  "scope": "Quickstart describes the five version 2.0 section patches; factory patches have not been independently tested. Assignments are configurable. In the Advanced menu, select Keyswitch and choose a CC for articulation and function selection; the guide does not establish a default CC number. CC values: 0–10 arco low, 11–20 arco high, 21–30 tremolo, 31–40 half trill, 41–50 whole trill, 51–60 run mode, 61–70 staccato, 71–80 marcato, 81–90 pizzicato; 110/111 live mode on/off, 112/113 legato on/off, 114/115 staccato overlay on/off, 116/117 vibrato on/off, 118/119 releases on/off. Default keyswitches are described in the C0–B0 octave: C#0 tremolo, F0 staccato, G#0 and A0 legato on/off (the guide does not specify which is which). The guide does not establish its MIDI note-number convention. Shift-click an articulation button and play a note to reassign it. These details do not establish assignments for the later ensemble patches.",
   "source": {
     "title": "Cinematic Strings 2.0 Quickstart Guide (third-party copy)",
     "location": "https://id.scribd.com/document/164008664/Cinematic-Strings-Quick-Star-00004611",
     "access": "Public third-party copy",
-    "pages": "Single web page, Legato, chords and vibrato control section"
+    "pages": "Single web page, Selecting Articulations and Legato, chords and vibrato control sections"
   },
   "mappings": [
     {

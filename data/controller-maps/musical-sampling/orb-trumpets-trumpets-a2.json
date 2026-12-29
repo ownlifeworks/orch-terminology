@@ -1,0 +1,25 @@
+{
+  "vendorId": "musical-sampling",
+  "libraryId": "orb-trumpets",
+  "instrumentId": "trumpets-a2",
+  "productVersion": "unspecified",
+  "completeness": "partial",
+  "scope": "Manufacturer-described performance patch behavior; assignments and behavior depend on loaded patch and configuration. Installed product version and individual patches have not been independently tested.",
+  "source": {
+    "title": "Musical Sampling Orb Trumpets product manual",
+    "location": "https://musicalsampling.com/orb-trumpets/",
+    "access": "Public manufacturer product manual",
+    "pages": "Single web page"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics / articulation selection",
+      "sourcePage": 1,
+      "notes": "In Stac & Stacmo VEL Switching, the mod wheel controls dynamics and note velocity selects articulation. In MW Switching, the mod wheel selects staccatissimo down or staccato up while velocity controls dynamics. Thresholds for the wheel are not specified; the dynamics controller can be assigned."
+    }
+  ]
+}

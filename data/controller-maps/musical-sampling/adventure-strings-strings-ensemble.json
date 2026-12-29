@@ -1,0 +1,25 @@
+{
+  "vendorId": "musical-sampling",
+  "libraryId": "adventure-strings",
+  "instrumentId": "strings-ensemble",
+  "productVersion": "unspecified",
+  "completeness": "partial",
+  "scope": "Product-level To Silence behavior only; availability depends on loaded patch and setting. Instrument-specific factory assignments and installed version have not been independently tested.",
+  "source": {
+    "title": "Musical Sampling Adventure Strings product description",
+    "location": "https://www.bhphotovideo.com/c/product/1433392-REG/musicalsampling_76458_adventure_strings.html/overview",
+    "access": "Public retailer product description",
+    "pages": "Single web page"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics / To Silence",
+      "sourcePage": 1,
+      "notes": "The product description states that To Silence uses the modulation wheel to fade sound to silence. Applies where the feature is present and enabled; it does not establish exact patch defaults or other controller assignments."
+    }
+  ]
+}

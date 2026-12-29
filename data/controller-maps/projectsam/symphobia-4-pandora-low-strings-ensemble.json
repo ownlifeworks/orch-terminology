@@ -1,0 +1,25 @@
+{
+  "vendorId": "projectsam",
+  "libraryId": "symphobia-4-pandora",
+  "instrumentId": "low-strings-ensemble",
+  "productVersion": "manual v1.0",
+  "completeness": "partial",
+  "scope": "Only the manual illustration for Low Strings: Tonal Pulses is represented; the displayed assignment is not proof of a universal factory default. Controller and keyswitch assignments are editable; installed version and presets were not independently tested.",
+  "source": {
+    "title": "ProjectSAM Symphobia 4: Pandora Reference Manual v1.0",
+    "location": "https://docs.native-instruments.com/pdf-guides/projectsam/symphobia-4-manual.pdf",
+    "access": "Public manufacturer manual hosted by Native Instruments",
+    "pages": "PDF pages 20–21"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Pulse dynamics crossfade",
+      "sourcePage": 21,
+      "notes": "The manual illustration shows dynamic control set to crossfade using CC1. Configuration and behavior may differ in other patches."
+    }
+  ]
+}

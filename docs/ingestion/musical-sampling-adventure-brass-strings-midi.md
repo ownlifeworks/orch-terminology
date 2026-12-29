@@ -1,0 +1,5 @@
+# Musical Sampling Adventure Brass and Strings MIDI research
+
+- [Adventure Brass product description](https://www.bhphotovideo.com/c/product/1433395-REG/musicalsampling_76461_adventure_brass.html/overview) identifies the four sections and describes To Silence using the modulation wheel to fade to silence. Four partial catalog maps record that product-level behavior.
+- [Adventure Strings product description](https://www.bhphotovideo.com/c/product/1433392-REG/musicalsampling_76458_adventure_strings.html/overview) describes the same To Silence behavior, switchable crossfade/velocity control for several shorts, the four sections and full strings. Five partial catalog maps record the To Silence behavior.
+- The cited retailer descriptions do not establish which individual patches expose the feature, whether it is enabled by default, full CC assignments, or reliable keyswitch MIDI numbers. Those remain open research items. Modulation wheel is MIDI CC1; individual instruments and installed product versions were not tested.
