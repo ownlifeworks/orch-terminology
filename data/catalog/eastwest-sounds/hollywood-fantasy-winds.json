@@ -1,0 +1,117 @@
+[
+  {
+    "vendorId": "eastwest-sounds",
+    "libraryId": "hollywood-fantasy-winds",
+    "instrumentId": "irish-whistles-high-a2",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "glissando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "eastwest-sounds",
+    "libraryId": "hollywood-fantasy-winds",
+    "instrumentId": "irish-whistles-low-a2",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "glissando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "eastwest-sounds",
+    "libraryId": "hollywood-fantasy-winds",
+    "instrumentId": "renaissance-flutes-a2",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "eastwest-sounds",
+    "libraryId": "hollywood-fantasy-winds",
+    "instrumentId": "uilleann-pipes-a3",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pitch-bend",
+        "variantIds": []
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "eastwest-sounds",
+    "libraryId": "hollywood-fantasy-winds",
+    "instrumentId": "ocarinas-a4",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "glissando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      }
+    ]
+  }
+]

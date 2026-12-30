@@ -1,0 +1,106 @@
+[
+  {
+    "vendorId": "eastwest-sounds",
+    "libraryId": "hollywood-fantasy-brass",
+    "instrumentId": "alpenhorns-a3",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "eastwest-sounds",
+    "libraryId": "hollywood-fantasy-brass",
+    "instrumentId": "flugelhorns-a3",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "eastwest-sounds",
+    "libraryId": "hollywood-fantasy-brass",
+    "instrumentId": "wagner-tubas-a3",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "rips",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "eastwest-sounds",
+    "libraryId": "hollywood-fantasy-brass",
+    "instrumentId": "low-brass-ensemble",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "falls",
+        "variantIds": []
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "clusters",
+        "variantIds": []
+      }
+    ]
+  }
+]

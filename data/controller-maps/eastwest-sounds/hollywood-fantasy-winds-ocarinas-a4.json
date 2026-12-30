@@ -1,0 +1,34 @@
+{
+  "vendorId": "eastwest-sounds",
+  "libraryId": "hollywood-fantasy-winds",
+  "instrumentId": "ocarinas-a4",
+  "productVersion": "unspecified",
+  "completeness": "partial",
+  "scope": "Official manual describes general Opus instrument programming. Actual assignments and available controls vary by loaded patch; mappings are conditional and individual instruments were not independently tested. Percussion note layouts are playable sounds, not articulation keyswitches.",
+  "source": {
+    "title": "EastWest Hollywood Fantasy Orchestra User Manual",
+    "location": "https://media.soundsonline.com/manuals/EW-Hollywood-Fantasy-Orchestra-User-Manual.pdf",
+    "access": "Public manufacturer manual",
+    "pages": "Manual page 59"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Mod wheel / patch-dependent control",
+      "notes": "Vibrato where available; in MOD instruments also selects articulations or performances. Function depends on the loaded patch.",
+      "sourcePage": 59
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 11
+      },
+      "parameter": "Expression / dynamic crossfade",
+      "notes": "Controls overall volume and crossfades dynamics where multiple dynamic layers exist. Behavior depends on the loaded patch.",
+      "sourcePage": 59
+    }
+  ]
+}

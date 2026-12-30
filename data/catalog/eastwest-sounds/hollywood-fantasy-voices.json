@@ -1,0 +1,47 @@
+[
+  {
+    "vendorId": "eastwest-sounds",
+    "libraryId": "hollywood-fantasy-voices",
+    "instrumentId": "solo-female-voice",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": []
+      },
+      {
+        "articulationId": "phrase",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "eastwest-sounds",
+    "libraryId": "hollywood-fantasy-voices",
+    "instrumentId": "mens-choir",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "eastwest-sounds",
+    "libraryId": "hollywood-fantasy-voices",
+    "instrumentId": "womens-choir",
+    "articulations": [
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ]
+  }
+]

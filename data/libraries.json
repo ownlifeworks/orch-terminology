@@ -1,6 +1,12 @@
 {
   "schemaVersion": 1,
   "libraries": [
+    {"id": "hollywood-fantasy-strings", "name": "Hollywood Fantasy Strings", "vendorId": "eastwest-sounds", "weblink": "https://www.soundsonline.com/orchestras/hollywood-fantasy-orchestra", "aliases": ["hfostrings"]},
+    {"id": "hollywood-fantasy-brass", "name": "Hollywood Fantasy Brass", "vendorId": "eastwest-sounds", "weblink": "https://www.soundsonline.com/orchestras/hollywood-fantasy-orchestra", "aliases": ["hfobrass"]},
+    {"id": "hollywood-fantasy-winds", "name": "Hollywood Fantasy Winds", "vendorId": "eastwest-sounds", "weblink": "https://www.soundsonline.com/orchestras/hollywood-fantasy-orchestra", "aliases": ["hfowinds"]},
+    {"id": "hollywood-fantasy-percussion", "name": "Hollywood Fantasy Percussion", "vendorId": "eastwest-sounds", "weblink": "https://www.soundsonline.com/orchestras/hollywood-fantasy-orchestra", "aliases": ["hfopercussion"]},
+    {"id": "hollywood-fantasy-voices", "name": "Hollywood Fantasy Voices", "vendorId": "eastwest-sounds", "weblink": "https://www.soundsonline.com/orchestras/hollywood-fantasy-orchestra", "aliases": ["hfovoices"]},
+    {"id": "hollywood-fantasy-orchestrator", "name": "Hollywood Fantasy Orchestrator", "vendorId": "eastwest-sounds", "weblink": "https://www.soundsonline.com/orchestras/hollywood-fantasy-orchestra", "aliases": ["hfoorchestrator"]},
     {"id": "vsl-studio-woodwinds", "name": "VSL Studio Woodwinds", "vendorId": "vienna-symphonic-library", "weblink": "https://www.vsl.co.at/products/studio/woodwinds", "aliases": ["vslstudiowoodwinds", "synchronizedwoodwinds"]},
     {"id": "vsl-studio-special-woodwinds", "name": "VSL Studio Special Woodwinds", "vendorId": "vienna-symphonic-library", "weblink": "https://www.vsl.co.at/products/studio/special-woodwinds", "aliases": ["vslstudiospecialwoodwinds", "synchronizedsinglewoodwinds"]},
     {"id": "synchron-world-winds", "name": "Synchron World Winds", "vendorId": "vienna-symphonic-library", "weblink": "https://www.vsl.co.at/products/synchron/world-winds", "aliases": ["synchronworldwinds", "synchronworldwoodwinds"]},
