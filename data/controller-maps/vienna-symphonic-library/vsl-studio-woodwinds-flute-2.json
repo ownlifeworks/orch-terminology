@@ -1,0 +1,43 @@
+{
+  "vendorId": "vienna-symphonic-library",
+  "libraryId": "vsl-studio-woodwinds",
+  "instrumentId": "flute-2",
+  "productVersion": "unspecified",
+  "completeness": "partial",
+  "scope": "Precision-style preset controls as documented in the official manual; articulation and instrument dependent, remappable, and not independently patch-tested. The guide gives keyswitch ranges but not a full per-note map.",
+  "source": {
+    "title": "VSL official online instrument manual",
+    "location": "https://www.vsl.co.at/instruments/synchronized/woodwinds",
+    "access": "Public manufacturer manual",
+    "pages": "Single online manual page"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 3
+      },
+      "parameter": "Flutter-tongue marcato intensity",
+      "notes": "Only when the flutter-tongue marcato option is selected.",
+      "sourcePage": 1
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Vibrato style selection",
+      "notes": "Available vibrato styles depend on instrument and articulation; piccolo uses progressive vibrato.",
+      "sourcePage": 1
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 20
+      },
+      "parameter": "Vibrato crossfade",
+      "notes": "Active when the vibrato crossfade option is selected.",
+      "sourcePage": 1
+    }
+  ]
+}

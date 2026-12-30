@@ -1,6 +1,11 @@
 {
   "schemaVersion": 1,
   "instruments": [
+    { "id": "bass-duduk", "name": "Bass Duduk", "aliases": ["bass-duduk", "bassduduk"], "iconKey": "default.png" },
+    {"id": "gajdica", "name": "Gajdica", "aliases": ["gajdica"], "iconKey": "fl.png"},
+    {"id": "hulusi", "name": "Hulusi", "aliases": ["hulusi"], "iconKey": "default.png"},
+    {"id": "koncovka", "name": "Koncovka", "aliases": ["koncovka"], "iconKey": "fl.png"},
+    {"id": "zurna", "name": "Zurna", "aliases": ["zurna"], "iconKey": "default.png"},
     { "id": "song-bells", "name": "Song Bells", "aliases": ["songbells", "song-bells"], "iconKey": "glock.png" },
     { "id": "flugelhorns-a4", "name": "Flugelhorns a4", "aliases": ["flugelhorns-a4"], "iconKey": "flugelhorn.png" },
     { "id": "mellow-low-brass", "name": "Mellow Low Brass", "aliases": ["mellow-low-brass"], "iconKey": "lbrens.png" },

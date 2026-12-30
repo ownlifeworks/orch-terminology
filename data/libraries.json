@@ -1,6 +1,9 @@
 {
   "schemaVersion": 1,
   "libraries": [
+    {"id": "vsl-studio-woodwinds", "name": "VSL Studio Woodwinds", "vendorId": "vienna-symphonic-library", "weblink": "https://www.vsl.co.at/products/studio/woodwinds", "aliases": ["vslstudiowoodwinds", "synchronizedwoodwinds"]},
+    {"id": "vsl-studio-special-woodwinds", "name": "VSL Studio Special Woodwinds", "vendorId": "vienna-symphonic-library", "weblink": "https://www.vsl.co.at/products/studio/special-woodwinds", "aliases": ["vslstudiospecialwoodwinds", "synchronizedsinglewoodwinds"]},
+    {"id": "synchron-world-winds", "name": "Synchron World Winds", "vendorId": "vienna-symphonic-library", "weblink": "https://www.vsl.co.at/products/synchron/world-winds", "aliases": ["synchronworldwinds", "synchronworldwoodwinds"]},
     {"id": "modern-scoring-strings", "name": "Modern Scoring Strings", "vendorId": "audiobro", "weblink": "https://audiobro.com/modern-scoring-strings/", "aliases": ["mss"]},
     {"id": "modern-scoring-strings-expanded-legato", "name": "Modern Scoring Strings Expanded Legato", "vendorId": "audiobro", "weblink": "https://audiobro.com/modern-scoring-strings-expanded-legato/", "aliases": ["mssexpandedlegato"]},
     {"id": "la-scoring-strings-3-lite", "name": "LA Scoring Strings 3 Lite", "vendorId": "audiobro", "weblink": "https://audiobro.com/lass-3-lite/", "aliases": ["lass3lite"]},

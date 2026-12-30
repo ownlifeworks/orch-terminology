@@ -136605,5 +136605,2643 @@
         ]
       }
     ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "synchron-world-winds",
+    "instrumentId": "bansuri",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "falls",
+        "variantIds": []
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Official manual Precision presets; CC1 behavior depends on preset and articulation; CC20 depends on the selected vibrato option. Assignments may be changed. No individual patch was independently tested. The Flow preset uses separate controls and has not been exhaustively mapped.",
+        "source": {
+          "title": "VSL official online instrument manual",
+          "location": "https://www.vsl.co.at/instruments/synchron/world-winds",
+          "access": "Public manufacturer manual",
+          "pages": "Single online manual page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Velocity crossfade / dynamics",
+            "notes": "In Precision VelXF and VelXF sus presets, controls velocity crossfade; short notes use velocity in VelXF sus.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 8
+            },
+            "parameter": "Timbre Adjust",
+            "notes": "Default assignment for instruments with multiple velocity layers.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Vibrato crossfade",
+            "notes": "Dim.Ctrl/C controls vibrato crossfade where the XF vibrato option is available and selected.",
+            "sourcePage": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "synchron-world-winds",
+    "instrumentId": "bass-duduk",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "grace-notes",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "portamento"
+        ]
+      },
+      {
+        "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Official manual Precision presets; CC1 behavior depends on preset and articulation; CC20 depends on the selected vibrato option. Assignments may be changed. No individual patch was independently tested. The Flow preset uses separate controls and has not been exhaustively mapped.",
+        "source": {
+          "title": "VSL official online instrument manual",
+          "location": "https://www.vsl.co.at/instruments/synchron/world-winds",
+          "access": "Public manufacturer manual",
+          "pages": "Single online manual page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Velocity crossfade / dynamics",
+            "notes": "In Precision VelXF and VelXF sus presets, controls velocity crossfade and Timbre Adjust for this single-velocity-layer instrument.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Vibrato crossfade",
+            "notes": "Dim.Ctrl/C controls vibrato crossfade where the XF vibrato option is available and selected.",
+            "sourcePage": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "synchron-world-winds",
+    "instrumentId": "dizi",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "grace-notes",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Official manual Precision presets; CC1 behavior depends on preset and articulation; CC20 depends on the selected vibrato option. Assignments may be changed. No individual patch was independently tested. The Flow preset uses separate controls and has not been exhaustively mapped.",
+        "source": {
+          "title": "VSL official online instrument manual",
+          "location": "https://www.vsl.co.at/instruments/synchron/world-winds",
+          "access": "Public manufacturer manual",
+          "pages": "Single online manual page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Velocity crossfade / dynamics",
+            "notes": "In Precision VelXF and VelXF sus presets, controls velocity crossfade; short notes use velocity in VelXF sus.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 8
+            },
+            "parameter": "Timbre Adjust",
+            "notes": "Default assignment for instruments with multiple velocity layers.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Vibrato crossfade",
+            "notes": "Dim.Ctrl/C controls vibrato crossfade where the XF vibrato option is available and selected.",
+            "sourcePage": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "synchron-world-winds",
+    "instrumentId": "duduk",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "grace-notes",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Official manual Precision presets; CC1 behavior depends on preset and articulation; CC20 depends on the selected vibrato option. Assignments may be changed. No individual patch was independently tested. The Flow preset uses separate controls and has not been exhaustively mapped.",
+        "source": {
+          "title": "VSL official online instrument manual",
+          "location": "https://www.vsl.co.at/instruments/synchron/world-winds",
+          "access": "Public manufacturer manual",
+          "pages": "Single online manual page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Velocity crossfade / dynamics",
+            "notes": "In Precision VelXF and VelXF sus presets, controls velocity crossfade and Timbre Adjust for this single-velocity-layer instrument.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Vibrato crossfade",
+            "notes": "Dim.Ctrl/C controls vibrato crossfade where the XF vibrato option is available and selected.",
+            "sourcePage": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "synchron-world-winds",
+    "instrumentId": "gajdica",
+    "articulations": [
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "grace-notes",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Official manual Precision presets; CC1 behavior depends on preset and articulation; CC20 depends on the selected vibrato option. Assignments may be changed. No individual patch was independently tested. The Flow preset uses separate controls and has not been exhaustively mapped.",
+        "source": {
+          "title": "VSL official online instrument manual",
+          "location": "https://www.vsl.co.at/instruments/synchron/world-winds",
+          "access": "Public manufacturer manual",
+          "pages": "Single online manual page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Velocity crossfade / dynamics",
+            "notes": "In Precision VelXF and VelXF sus presets, controls velocity crossfade and Timbre Adjust for this single-velocity-layer instrument.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Vibrato crossfade",
+            "notes": "Dim.Ctrl/C controls vibrato crossfade where the XF vibrato option is available and selected.",
+            "sourcePage": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "synchron-world-winds",
+    "instrumentId": "hulusi",
+    "articulations": [
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Official manual Precision presets; CC1 behavior depends on preset and articulation; CC20 depends on the selected vibrato option. Assignments may be changed. No individual patch was independently tested. The Flow preset uses separate controls and has not been exhaustively mapped.",
+        "source": {
+          "title": "VSL official online instrument manual",
+          "location": "https://www.vsl.co.at/instruments/synchron/world-winds",
+          "access": "Public manufacturer manual",
+          "pages": "Single online manual page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Velocity crossfade / dynamics",
+            "notes": "In Precision VelXF and VelXF sus presets, controls velocity crossfade and Timbre Adjust for this single-velocity-layer instrument.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Vibrato crossfade",
+            "notes": "Dim.Ctrl/C controls vibrato crossfade where the XF vibrato option is available and selected.",
+            "sourcePage": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "synchron-world-winds",
+    "instrumentId": "koncovka",
+    "articulations": [
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "glissando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "phrase",
+        "variantIds": []
+      },
+      {
+        "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Official manual Precision presets; CC1 behavior depends on preset and articulation; CC20 depends on the selected vibrato option. Assignments may be changed. No individual patch was independently tested. The Flow preset uses separate controls and has not been exhaustively mapped.",
+        "source": {
+          "title": "VSL official online instrument manual",
+          "location": "https://www.vsl.co.at/instruments/synchron/world-winds",
+          "access": "Public manufacturer manual",
+          "pages": "Single online manual page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Velocity crossfade / dynamics",
+            "notes": "In Precision VelXF and VelXF sus presets, controls velocity crossfade and Timbre Adjust for this single-velocity-layer instrument.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Vibrato crossfade",
+            "notes": "Dim.Ctrl/C controls vibrato crossfade where the XF vibrato option is available and selected.",
+            "sourcePage": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "synchron-world-winds",
+    "instrumentId": "low-whistle",
+    "articulations": [
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "glissando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "grace-notes",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Official manual Precision presets; CC1 behavior depends on preset and articulation; CC20 depends on the selected vibrato option. Assignments may be changed. No individual patch was independently tested. The Flow preset uses separate controls and has not been exhaustively mapped.",
+        "source": {
+          "title": "VSL official online instrument manual",
+          "location": "https://www.vsl.co.at/instruments/synchron/world-winds",
+          "access": "Public manufacturer manual",
+          "pages": "Single online manual page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Velocity crossfade / dynamics",
+            "notes": "In Precision VelXF and VelXF sus presets, controls velocity crossfade and Timbre Adjust for this single-velocity-layer instrument.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Vibrato crossfade",
+            "notes": "Dim.Ctrl/C controls vibrato crossfade where the XF vibrato option is available and selected.",
+            "sourcePage": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "synchron-world-winds",
+    "instrumentId": "shakuhachi",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "grace-notes",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Official manual Precision presets; CC1 behavior depends on preset and articulation; CC20 depends on the selected vibrato option. Assignments may be changed. No individual patch was independently tested. The Flow preset uses separate controls and has not been exhaustively mapped.",
+        "source": {
+          "title": "VSL official online instrument manual",
+          "location": "https://www.vsl.co.at/instruments/synchron/world-winds",
+          "access": "Public manufacturer manual",
+          "pages": "Single online manual page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Velocity crossfade / dynamics",
+            "notes": "In Precision VelXF and VelXF sus presets, controls velocity crossfade; short notes use velocity in VelXF sus.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 8
+            },
+            "parameter": "Timbre Adjust",
+            "notes": "Default assignment for instruments with multiple velocity layers.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Vibrato crossfade",
+            "notes": "Dim.Ctrl/C controls vibrato crossfade where the XF vibrato option is available and selected.",
+            "sourcePage": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "synchron-world-winds",
+    "instrumentId": "tin-whistle",
+    "articulations": [
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "glissando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "grace-notes",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Official manual Precision presets; CC1 behavior depends on preset and articulation; CC20 depends on the selected vibrato option. Assignments may be changed. No individual patch was independently tested. The Flow preset uses separate controls and has not been exhaustively mapped.",
+        "source": {
+          "title": "VSL official online instrument manual",
+          "location": "https://www.vsl.co.at/instruments/synchron/world-winds",
+          "access": "Public manufacturer manual",
+          "pages": "Single online manual page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Velocity crossfade / dynamics",
+            "notes": "In Precision VelXF and VelXF sus presets, controls velocity crossfade and Timbre Adjust for this single-velocity-layer instrument.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Vibrato crossfade",
+            "notes": "Dim.Ctrl/C controls vibrato crossfade where the XF vibrato option is available and selected.",
+            "sourcePage": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "synchron-world-winds",
+    "instrumentId": "zurna",
+    "articulations": [
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "grace-notes",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Official manual Precision presets; CC1 behavior depends on preset and articulation; CC20 depends on the selected vibrato option. Assignments may be changed. No individual patch was independently tested. The Flow preset uses separate controls and has not been exhaustively mapped.",
+        "source": {
+          "title": "VSL official online instrument manual",
+          "location": "https://www.vsl.co.at/instruments/synchron/world-winds",
+          "access": "Public manufacturer manual",
+          "pages": "Single online manual page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Velocity crossfade / dynamics",
+            "notes": "In Precision VelXF and VelXF sus presets, controls velocity crossfade and Timbre Adjust for this single-velocity-layer instrument.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Vibrato crossfade",
+            "notes": "Dim.Ctrl/C controls vibrato crossfade where the XF vibrato option is available and selected.",
+            "sourcePage": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "vsl-studio-special-woodwinds",
+    "instrumentId": "alto-flute",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Manual-documented defaults for named solo instruments; articulation dependent and remappable. Individual patches were not independently tested; no complete numeric keyswitch map established.",
+        "source": {
+          "title": "VSL official online instrument manual",
+          "location": "https://www.vsl.co.at/instruments/synchronized/single-woodwinds",
+          "access": "Public manufacturer manual",
+          "pages": "Single online manual page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 4
+            },
+            "parameter": "Vibrato style selection",
+            "notes": "Selects vibrato styles or crossfade option in supported articulations.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Vibrato crossfade",
+            "notes": "Controls crossfade when XF vibrato is selected.",
+            "sourcePage": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "vsl-studio-special-woodwinds",
+    "instrumentId": "bass-flute",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Manual-documented defaults for named solo instruments; articulation dependent and remappable. Individual patches were not independently tested; no complete numeric keyswitch map established.",
+        "source": {
+          "title": "VSL official online instrument manual",
+          "location": "https://www.vsl.co.at/instruments/synchronized/single-woodwinds",
+          "access": "Public manufacturer manual",
+          "pages": "Single online manual page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 4
+            },
+            "parameter": "Vibrato style selection",
+            "notes": "Selects vibrato styles or crossfade option in supported articulations.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Vibrato crossfade",
+            "notes": "Controls crossfade when XF vibrato is selected.",
+            "sourcePage": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "vsl-studio-special-woodwinds",
+    "instrumentId": "basset-horn",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "vsl-studio-special-woodwinds",
+    "instrumentId": "bassoons-a3",
+    "articulations": [
+      {
+        "articulationId": "clusters",
+        "variantIds": []
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "vsl-studio-special-woodwinds",
+    "instrumentId": "clarinets-a3",
+    "articulations": [
+      {
+        "articulationId": "clusters",
+        "variantIds": []
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "vsl-studio-special-woodwinds",
+    "instrumentId": "contrabass-clarinet",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "vsl-studio-special-woodwinds",
+    "instrumentId": "eb-clarinet",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "vsl-studio-special-woodwinds",
+    "instrumentId": "flutes-a3",
+    "articulations": [
+      {
+        "articulationId": "clusters",
+        "variantIds": []
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "vsl-studio-special-woodwinds",
+    "instrumentId": "heckelphone",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Manual-documented defaults for named solo instruments; articulation dependent and remappable. Individual patches were not independently tested; no complete numeric keyswitch map established.",
+        "source": {
+          "title": "VSL official online instrument manual",
+          "location": "https://www.vsl.co.at/instruments/synchronized/single-woodwinds",
+          "access": "Public manufacturer manual",
+          "pages": "Single online manual page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 4
+            },
+            "parameter": "Vibrato style selection",
+            "notes": "Selects vibrato styles or crossfade option in supported articulations.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Vibrato crossfade",
+            "notes": "Controls crossfade when XF vibrato is selected.",
+            "sourcePage": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "vsl-studio-special-woodwinds",
+    "instrumentId": "oboe-damore",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Manual-documented defaults for named solo instruments; articulation dependent and remappable. Individual patches were not independently tested; no complete numeric keyswitch map established.",
+        "source": {
+          "title": "VSL official online instrument manual",
+          "location": "https://www.vsl.co.at/instruments/synchronized/single-woodwinds",
+          "access": "Public manufacturer manual",
+          "pages": "Single online manual page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 4
+            },
+            "parameter": "Vibrato style selection",
+            "notes": "Selects vibrato styles or crossfade option in supported articulations.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Vibrato crossfade",
+            "notes": "Controls crossfade when XF vibrato is selected.",
+            "sourcePage": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "vsl-studio-special-woodwinds",
+    "instrumentId": "oboes-a3",
+    "articulations": [
+      {
+        "articulationId": "clusters",
+        "variantIds": []
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "vsl-studio-woodwinds",
+    "instrumentId": "bass-clarinet",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Precision-style preset controls as documented in the official manual; articulation and instrument dependent, remappable, and not independently patch-tested. The guide gives keyswitch ranges but not a full per-note map.",
+        "source": {
+          "title": "VSL official online instrument manual",
+          "location": "https://www.vsl.co.at/instruments/synchronized/woodwinds",
+          "access": "Public manufacturer manual",
+          "pages": "Single online manual page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 3
+            },
+            "parameter": "Flutter-tongue marcato intensity",
+            "notes": "Only when the flutter-tongue marcato option is selected.",
+            "sourcePage": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "vsl-studio-woodwinds",
+    "instrumentId": "bassoon-1",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Precision-style preset controls as documented in the official manual; articulation and instrument dependent, remappable, and not independently patch-tested. The guide gives keyswitch ranges but not a full per-note map.",
+        "source": {
+          "title": "VSL official online instrument manual",
+          "location": "https://www.vsl.co.at/instruments/synchronized/woodwinds",
+          "access": "Public manufacturer manual",
+          "pages": "Single online manual page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 3
+            },
+            "parameter": "Flutter-tongue marcato intensity",
+            "notes": "Only when the flutter-tongue marcato option is selected.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Vibrato style selection",
+            "notes": "Available vibrato styles depend on instrument and articulation; piccolo uses progressive vibrato.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Vibrato crossfade",
+            "notes": "Active when the vibrato crossfade option is selected.",
+            "sourcePage": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "vsl-studio-woodwinds",
+    "instrumentId": "bassoon-2",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Precision-style preset controls as documented in the official manual; articulation and instrument dependent, remappable, and not independently patch-tested. The guide gives keyswitch ranges but not a full per-note map.",
+        "source": {
+          "title": "VSL official online instrument manual",
+          "location": "https://www.vsl.co.at/instruments/synchronized/woodwinds",
+          "access": "Public manufacturer manual",
+          "pages": "Single online manual page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 3
+            },
+            "parameter": "Flutter-tongue marcato intensity",
+            "notes": "Only when the flutter-tongue marcato option is selected.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Vibrato style selection",
+            "notes": "Available vibrato styles depend on instrument and articulation; piccolo uses progressive vibrato.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Vibrato crossfade",
+            "notes": "Active when the vibrato crossfade option is selected.",
+            "sourcePage": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "vsl-studio-woodwinds",
+    "instrumentId": "clarinet-1",
+    "articulations": [
+      {
+        "articulationId": "arpeggio",
+        "variantIds": []
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Precision-style preset controls as documented in the official manual; articulation and instrument dependent, remappable, and not independently patch-tested. The guide gives keyswitch ranges but not a full per-note map.",
+        "source": {
+          "title": "VSL official online instrument manual",
+          "location": "https://www.vsl.co.at/instruments/synchronized/woodwinds",
+          "access": "Public manufacturer manual",
+          "pages": "Single online manual page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 3
+            },
+            "parameter": "Flutter-tongue marcato intensity",
+            "notes": "Only when the flutter-tongue marcato option is selected.",
+            "sourcePage": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "vsl-studio-woodwinds",
+    "instrumentId": "clarinet-2",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "multiphonics",
+        "variantIds": []
+      },
+      {
+        "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "slaps",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Precision-style preset controls as documented in the official manual; articulation and instrument dependent, remappable, and not independently patch-tested. The guide gives keyswitch ranges but not a full per-note map.",
+        "source": {
+          "title": "VSL official online instrument manual",
+          "location": "https://www.vsl.co.at/instruments/synchronized/woodwinds",
+          "access": "Public manufacturer manual",
+          "pages": "Single online manual page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 3
+            },
+            "parameter": "Flutter-tongue marcato intensity",
+            "notes": "Only when the flutter-tongue marcato option is selected.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Vibrato style selection",
+            "notes": "Available vibrato styles depend on instrument and articulation; piccolo uses progressive vibrato.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Vibrato crossfade",
+            "notes": "Active when the vibrato crossfade option is selected.",
+            "sourcePage": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "vsl-studio-woodwinds",
+    "instrumentId": "contrabassoon",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Precision-style preset controls as documented in the official manual; articulation and instrument dependent, remappable, and not independently patch-tested. The guide gives keyswitch ranges but not a full per-note map.",
+        "source": {
+          "title": "VSL official online instrument manual",
+          "location": "https://www.vsl.co.at/instruments/synchronized/woodwinds",
+          "access": "Public manufacturer manual",
+          "pages": "Single online manual page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 3
+            },
+            "parameter": "Flutter-tongue marcato intensity",
+            "notes": "Only when the flutter-tongue marcato option is selected.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Vibrato style selection",
+            "notes": "Available vibrato styles depend on instrument and articulation; piccolo uses progressive vibrato.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Vibrato crossfade",
+            "notes": "Active when the vibrato crossfade option is selected.",
+            "sourcePage": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "vsl-studio-woodwinds",
+    "instrumentId": "english-horn",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Precision-style preset controls as documented in the official manual; articulation and instrument dependent, remappable, and not independently patch-tested. The guide gives keyswitch ranges but not a full per-note map.",
+        "source": {
+          "title": "VSL official online instrument manual",
+          "location": "https://www.vsl.co.at/instruments/synchronized/woodwinds",
+          "access": "Public manufacturer manual",
+          "pages": "Single online manual page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 3
+            },
+            "parameter": "Flutter-tongue marcato intensity",
+            "notes": "Only when the flutter-tongue marcato option is selected.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Vibrato style selection",
+            "notes": "Available vibrato styles depend on instrument and articulation; piccolo uses progressive vibrato.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Vibrato crossfade",
+            "notes": "Active when the vibrato crossfade option is selected.",
+            "sourcePage": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "vsl-studio-woodwinds",
+    "instrumentId": "flute-1",
+    "articulations": [
+      {
+        "articulationId": "arpeggio",
+        "variantIds": []
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "mordent",
+        "variantIds": []
+      },
+      {
+        "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Precision-style preset controls as documented in the official manual; articulation and instrument dependent, remappable, and not independently patch-tested. The guide gives keyswitch ranges but not a full per-note map.",
+        "source": {
+          "title": "VSL official online instrument manual",
+          "location": "https://www.vsl.co.at/instruments/synchronized/woodwinds",
+          "access": "Public manufacturer manual",
+          "pages": "Single online manual page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 3
+            },
+            "parameter": "Flutter-tongue marcato intensity",
+            "notes": "Only when the flutter-tongue marcato option is selected.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Vibrato style selection",
+            "notes": "Available vibrato styles depend on instrument and articulation; piccolo uses progressive vibrato.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Vibrato crossfade",
+            "notes": "Active when the vibrato crossfade option is selected.",
+            "sourcePage": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "vsl-studio-woodwinds",
+    "instrumentId": "flute-2",
+    "articulations": [
+      {
+        "articulationId": "arpeggio",
+        "variantIds": []
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Precision-style preset controls as documented in the official manual; articulation and instrument dependent, remappable, and not independently patch-tested. The guide gives keyswitch ranges but not a full per-note map.",
+        "source": {
+          "title": "VSL official online instrument manual",
+          "location": "https://www.vsl.co.at/instruments/synchronized/woodwinds",
+          "access": "Public manufacturer manual",
+          "pages": "Single online manual page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 3
+            },
+            "parameter": "Flutter-tongue marcato intensity",
+            "notes": "Only when the flutter-tongue marcato option is selected.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Vibrato style selection",
+            "notes": "Available vibrato styles depend on instrument and articulation; piccolo uses progressive vibrato.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Vibrato crossfade",
+            "notes": "Active when the vibrato crossfade option is selected.",
+            "sourcePage": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "vsl-studio-woodwinds",
+    "instrumentId": "oboe-1",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Precision-style preset controls as documented in the official manual; articulation and instrument dependent, remappable, and not independently patch-tested. The guide gives keyswitch ranges but not a full per-note map.",
+        "source": {
+          "title": "VSL official online instrument manual",
+          "location": "https://www.vsl.co.at/instruments/synchronized/woodwinds",
+          "access": "Public manufacturer manual",
+          "pages": "Single online manual page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 3
+            },
+            "parameter": "Flutter-tongue marcato intensity",
+            "notes": "Only when the flutter-tongue marcato option is selected.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Vibrato style selection",
+            "notes": "Available vibrato styles depend on instrument and articulation; piccolo uses progressive vibrato.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Vibrato crossfade",
+            "notes": "Active when the vibrato crossfade option is selected.",
+            "sourcePage": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "vsl-studio-woodwinds",
+    "instrumentId": "oboe-2",
+    "articulations": [
+      {
+        "articulationId": "arpeggio",
+        "variantIds": []
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "mordent",
+        "variantIds": []
+      },
+      {
+        "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Precision-style preset controls as documented in the official manual; articulation and instrument dependent, remappable, and not independently patch-tested. The guide gives keyswitch ranges but not a full per-note map.",
+        "source": {
+          "title": "VSL official online instrument manual",
+          "location": "https://www.vsl.co.at/instruments/synchronized/woodwinds",
+          "access": "Public manufacturer manual",
+          "pages": "Single online manual page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 3
+            },
+            "parameter": "Flutter-tongue marcato intensity",
+            "notes": "Only when the flutter-tongue marcato option is selected.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Vibrato style selection",
+            "notes": "Available vibrato styles depend on instrument and articulation; piccolo uses progressive vibrato.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Vibrato crossfade",
+            "notes": "Active when the vibrato crossfade option is selected.",
+            "sourcePage": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "vienna-symphonic-library",
+    "libraryId": "vsl-studio-woodwinds",
+    "instrumentId": "piccolo",
+    "articulations": [
+      {
+        "articulationId": "arpeggio",
+        "variantIds": []
+      },
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "decrescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "flutter",
+        "variantIds": []
+      },
+      {
+        "articulationId": "fortepiano",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "mordent",
+        "variantIds": []
+      },
+      {
+        "articulationId": "portato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "repetitions",
+        "variantIds": []
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sforzando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "trills",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Precision-style preset controls as documented in the official manual; articulation and instrument dependent, remappable, and not independently patch-tested. The guide gives keyswitch ranges but not a full per-note map.",
+        "source": {
+          "title": "VSL official online instrument manual",
+          "location": "https://www.vsl.co.at/instruments/synchronized/woodwinds",
+          "access": "Public manufacturer manual",
+          "pages": "Single online manual page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 3
+            },
+            "parameter": "Flutter-tongue marcato intensity",
+            "notes": "Only when the flutter-tongue marcato option is selected.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Vibrato style selection",
+            "notes": "Available vibrato styles depend on instrument and articulation; piccolo uses progressive vibrato.",
+            "sourcePage": 1
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 20
+            },
+            "parameter": "Vibrato crossfade",
+            "notes": "Active when the vibrato crossfade option is selected.",
+            "sourcePage": 1
+          }
+        ]
+      }
+    ]
   }
 ]

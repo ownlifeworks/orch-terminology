@@ -1,0 +1,34 @@
+{
+  "vendorId": "vienna-symphonic-library",
+  "libraryId": "vsl-studio-special-woodwinds",
+  "instrumentId": "heckelphone",
+  "productVersion": "unspecified",
+  "completeness": "partial",
+  "scope": "Manual-documented defaults for named solo instruments; articulation dependent and remappable. Individual patches were not independently tested; no complete numeric keyswitch map established.",
+  "source": {
+    "title": "VSL official online instrument manual",
+    "location": "https://www.vsl.co.at/instruments/synchronized/single-woodwinds",
+    "access": "Public manufacturer manual",
+    "pages": "Single online manual page"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 4
+      },
+      "parameter": "Vibrato style selection",
+      "notes": "Selects vibrato styles or crossfade option in supported articulations.",
+      "sourcePage": 1
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 20
+      },
+      "parameter": "Vibrato crossfade",
+      "notes": "Controls crossfade when XF vibrato is selected.",
+      "sourcePage": 1
+    }
+  ]
+}

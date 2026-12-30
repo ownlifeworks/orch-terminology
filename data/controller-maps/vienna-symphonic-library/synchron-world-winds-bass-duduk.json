@@ -1,0 +1,34 @@
+{
+  "vendorId": "vienna-symphonic-library",
+  "libraryId": "synchron-world-winds",
+  "instrumentId": "bass-duduk",
+  "productVersion": "unspecified",
+  "completeness": "partial",
+  "scope": "Official manual Precision presets; CC1 behavior depends on preset and articulation; CC20 depends on the selected vibrato option. Assignments may be changed. No individual patch was independently tested. The Flow preset uses separate controls and has not been exhaustively mapped.",
+  "source": {
+    "title": "VSL official online instrument manual",
+    "location": "https://www.vsl.co.at/instruments/synchron/world-winds",
+    "access": "Public manufacturer manual",
+    "pages": "Single online manual page"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Velocity crossfade / dynamics",
+      "notes": "In Precision VelXF and VelXF sus presets, controls velocity crossfade and Timbre Adjust for this single-velocity-layer instrument.",
+      "sourcePage": 1
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 20
+      },
+      "parameter": "Vibrato crossfade",
+      "notes": "Dim.Ctrl/C controls vibrato crossfade where the XF vibrato option is available and selected.",
+      "sourcePage": 1
+    }
+  ]
+}
