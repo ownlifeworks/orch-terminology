@@ -1,6 +1,19 @@
 {
   "schemaVersion": 1,
   "libraries": [
+    {"id": "modern-scoring-strings", "name": "Modern Scoring Strings", "vendorId": "audiobro", "weblink": "https://audiobro.com/modern-scoring-strings/", "aliases": ["mss"]},
+    {"id": "modern-scoring-strings-expanded-legato", "name": "Modern Scoring Strings Expanded Legato", "vendorId": "audiobro", "weblink": "https://audiobro.com/modern-scoring-strings-expanded-legato/", "aliases": ["mssexpandedlegato"]},
+    {"id": "la-scoring-strings-3-lite", "name": "LA Scoring Strings 3 Lite", "vendorId": "audiobro", "weblink": "https://audiobro.com/lass-3-lite/", "aliases": ["lass3lite"]},
+    {"id": "modern-scoring-woodwinds", "name": "Modern Scoring Woodwinds", "vendorId": "audiobro", "weblink": "https://audiobro.com/modern-scoring-woodwinds/", "aliases": ["msw"]},
+    {"id": "modern-scoring-woodwinds-expanded", "name": "Modern Scoring Woodwinds Expanded", "vendorId": "audiobro", "weblink": "https://audiobro.com/modern-scoring-woodwinds/", "aliases": ["mswexpanded"]},
+    {"id": "modern-scoring-brass", "name": "Modern Scoring Brass", "vendorId": "audiobro", "weblink": "https://audiobro.com/modern-scoring-brass/", "aliases": ["msb"]},
+    {"id": "la-drama-drums", "name": "LA Drama Drums", "vendorId": "audiobro", "weblink": "https://audiobro.com/product-la-drama-drums/", "aliases": ["ladd"]},
+    {"id": "eternity-adult-choir", "name": "Eternity Adult Choir", "vendorId": "audiobro", "weblink": "https://audiobro.com/eternity-adult-choir/", "aliases": ["eternitychoir"]},
+    {"id": "eternity-expanded-choir", "name": "Eternity Expanded Choir", "vendorId": "audiobro", "weblink": "https://audiobro.com/eternity-adult-choir/", "aliases": ["eternityexpanded"]},
+    {"id": "genesis-childrens-choir", "name": "Genesis Children's Choir", "vendorId": "audiobro", "weblink": "https://audiobro.com/genesis/", "aliases": ["genesischildrenschoir"]},
+    {"id": "scoring-harp", "name": "Scoring Harp", "vendorId": "audiobro", "weblink": "https://audiobro.com/scoring-harp/", "aliases": ["scoringharp"]},
+    {"id": "scoring-celeste-bells", "name": "Scoring Celeste & Bells", "vendorId": "audiobro", "weblink": "https://audiobro.com/scoring-celeste-bells/", "aliases": ["scoringcelestebells"]},
+    {"id": "scoring-dulcimer", "name": "Scoring Dulcimer", "vendorId": "audiobro", "weblink": "https://audiobro.com/scoring-dulcimer/", "aliases": ["scoringdulcimer"]},
     { "id": "mervyn-warren-choir", "name": "Mervyn Warren Choir", "vendorId": "spitfire-audio", "weblink": "https://www.spitfireaudio.com/products/mervyn-warren-choir", "aliases": [] },
     {
       "id": "berlin-orchestra",

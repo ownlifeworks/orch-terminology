@@ -1,0 +1,29 @@
+[
+  {
+    "vendorId": "audiobro",
+    "libraryId": "genesis-childrens-choir",
+    "instrumentId": "childrens-choir",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": []
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      }
+    ]
+  }
+]

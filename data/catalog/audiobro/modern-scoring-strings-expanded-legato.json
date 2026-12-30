@@ -1,0 +1,162 @@
+[
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-strings-expanded-legato",
+    "instrumentId": "violins-i",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "con-sordino",
+          "sul-tasto",
+          "sul-ponticello",
+          "portamento"
+        ]
+      },
+      {
+        "articulationId": "glissando",
+        "variantIds": [
+          "con-sordino",
+          "sul-tasto",
+          "sul-ponticello"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "con-sordino",
+          "sul-tasto",
+          "sul-ponticello"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-strings-expanded-legato",
+    "instrumentId": "violins-ii",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "con-sordino",
+          "sul-tasto",
+          "sul-ponticello",
+          "portamento"
+        ]
+      },
+      {
+        "articulationId": "glissando",
+        "variantIds": [
+          "con-sordino",
+          "sul-tasto",
+          "sul-ponticello"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "con-sordino",
+          "sul-tasto",
+          "sul-ponticello"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-strings-expanded-legato",
+    "instrumentId": "violas",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "con-sordino",
+          "sul-tasto",
+          "sul-ponticello",
+          "portamento"
+        ]
+      },
+      {
+        "articulationId": "glissando",
+        "variantIds": [
+          "con-sordino",
+          "sul-tasto",
+          "sul-ponticello"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "con-sordino",
+          "sul-tasto",
+          "sul-ponticello"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-strings-expanded-legato",
+    "instrumentId": "celli",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "con-sordino",
+          "sul-tasto",
+          "sul-ponticello",
+          "portamento"
+        ]
+      },
+      {
+        "articulationId": "glissando",
+        "variantIds": [
+          "con-sordino",
+          "sul-tasto",
+          "sul-ponticello"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "con-sordino",
+          "sul-tasto",
+          "sul-ponticello"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-strings-expanded-legato",
+    "instrumentId": "basses",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "con-sordino",
+          "sul-tasto",
+          "sul-ponticello",
+          "portamento"
+        ]
+      },
+      {
+        "articulationId": "glissando",
+        "variantIds": [
+          "con-sordino",
+          "sul-tasto",
+          "sul-ponticello"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "con-sordino",
+          "sul-tasto",
+          "sul-ponticello"
+        ]
+      }
+    ]
+  }
+]

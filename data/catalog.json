@@ -30533,6 +30533,710 @@
   },
   {
     "vendorId": "audiobro",
+    "libraryId": "eternity-adult-choir",
+    "instrumentId": "altos",
+    "articulations": [
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "eternity-adult-choir",
+    "instrumentId": "basses-voice",
+    "articulations": [
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "eternity-adult-choir",
+    "instrumentId": "sopranos",
+    "articulations": [
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "eternity-adult-choir",
+    "instrumentId": "tenors",
+    "articulations": [
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "eternity-expanded-choir",
+    "instrumentId": "altos",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "eternity-expanded-choir",
+    "instrumentId": "basses-voice",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "eternity-expanded-choir",
+    "instrumentId": "sopranos",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "eternity-expanded-choir",
+    "instrumentId": "tenors",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "genesis-childrens-choir",
+    "instrumentId": "childrens-choir",
+    "articulations": [
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.0",
+        "completeness": "partial",
+        "scope": "Library-wide manual defaults, remappable and dependent on patch/mode; no individual patches have been independently tested. CC52–55 are reserved for internal use. No factory note map established.",
+        "source": {
+          "title": "Genesis Children's Choir User Manual v1.0 (third-party copy)",
+          "location": "https://www.scribd.com/document/653521843/Genesis-Choir-Manual",
+          "access": "Public third-party copy",
+          "pages": "Manual page 47"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 47,
+            "notes": "Controls dynamic layers and their volume."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 3
+            },
+            "parameter": "Tune amount",
+            "sourcePage": 47
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 7
+            },
+            "parameter": "Master volume",
+            "sourcePage": 47
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Additional volume",
+            "sourcePage": 47
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 12
+            },
+            "parameter": "Filter cutoff",
+            "sourcePage": 47,
+            "notes": "Performance page filter."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 13
+            },
+            "parameter": "Filter resonance",
+            "sourcePage": 47,
+            "notes": "Performance page filter."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 14
+            },
+            "parameter": "Brightness",
+            "sourcePage": 47
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 64
+            },
+            "parameter": "Legato sustain pedal",
+            "sourcePage": 47,
+            "notes": "Can sustain a syllable through its full length while moving to a subsequent legato note."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 90
+            },
+            "parameter": "Detune on/off",
+            "sourcePage": 47
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "la-drama-drums",
+    "instrumentId": "agogo",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "la-drama-drums",
+    "instrumentId": "bass-drum",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      },
+      {
+        "articulationId": "rim-hit",
+        "variantIds": []
+      },
+      {
+        "articulationId": "rolls",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "la-drama-drums",
+    "instrumentId": "claves",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "la-drama-drums",
+    "instrumentId": "concert-toms",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      },
+      {
+        "articulationId": "rim-hit",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "la-drama-drums",
+    "instrumentId": "cowbells",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "la-drama-drums",
+    "instrumentId": "cymbal",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "la-drama-drums",
+    "instrumentId": "drums",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "la-drama-drums",
+    "instrumentId": "gran-cassa",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      },
+      {
+        "articulationId": "rim-hit",
+        "variantIds": []
+      },
+      {
+        "articulationId": "rolls",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "la-drama-drums",
+    "instrumentId": "octoban",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "la-drama-drums",
+    "instrumentId": "percussion",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "la-drama-drums",
+    "instrumentId": "piatti",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "la-drama-drums",
+    "instrumentId": "shakers",
+    "articulations": [
+      {
+        "articulationId": "shake",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "la-drama-drums",
+    "instrumentId": "sleigh-bells",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shake",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "la-drama-drums",
+    "instrumentId": "snare",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      },
+      {
+        "articulationId": "rim-hit",
+        "variantIds": []
+      },
+      {
+        "articulationId": "rolls",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "la-drama-drums",
+    "instrumentId": "taiko",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      },
+      {
+        "articulationId": "rim-hit",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "la-drama-drums",
+    "instrumentId": "tam-tam",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      },
+      {
+        "articulationId": "rolls",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "la-drama-drums",
+    "instrumentId": "tambourine",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shake",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "la-drama-drums",
+    "instrumentId": "temple-blocks",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "la-drama-drums",
+    "instrumentId": "timpani",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      },
+      {
+        "articulationId": "rolls",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "la-drama-drums",
+    "instrumentId": "trash-cans",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "la-drama-drums",
+    "instrumentId": "triangle",
+    "articulations": [
+      {
+        "articulationId": "crescendo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "la-drama-drums",
+    "instrumentId": "tubular-bells",
+    "articulations": [
+      {
+        "articulationId": "glissando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "la-drama-drums",
+    "instrumentId": "unpitched-metal",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "la-drama-drums",
+    "instrumentId": "waterphone",
+    "articulations": [
+      {
+        "articulationId": "arpeggio",
+        "variantIds": []
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "la-drama-drums",
+    "instrumentId": "woodblocks",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "la-drama-drums",
+    "instrumentId": "xylophone",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
     "libraryId": "la-scoring-strings-3",
     "instrumentId": "basses",
     "articulations": [
@@ -32307,6 +33011,3028 @@
             "sourcePage": 13
           }
         ]
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "la-scoring-strings-3-lite",
+    "instrumentId": "basses",
+    "articulations": [
+      {
+        "articulationId": "glissando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "portamento"
+        ]
+      },
+      {
+        "articulationId": "spiccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "con-sordino"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "la-scoring-strings-3-lite",
+    "instrumentId": "basses-leader",
+    "articulations": [
+      {
+        "articulationId": "universal",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "la-scoring-strings-3-lite",
+    "instrumentId": "celli",
+    "articulations": [
+      {
+        "articulationId": "glissando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "portamento"
+        ]
+      },
+      {
+        "articulationId": "spiccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "con-sordino"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "la-scoring-strings-3-lite",
+    "instrumentId": "celli-leader",
+    "articulations": [
+      {
+        "articulationId": "universal",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "la-scoring-strings-3-lite",
+    "instrumentId": "violas",
+    "articulations": [
+      {
+        "articulationId": "glissando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "portamento"
+        ]
+      },
+      {
+        "articulationId": "spiccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "con-sordino"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "la-scoring-strings-3-lite",
+    "instrumentId": "violas-leader",
+    "articulations": [
+      {
+        "articulationId": "universal",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "la-scoring-strings-3-lite",
+    "instrumentId": "violins-i",
+    "articulations": [
+      {
+        "articulationId": "glissando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "portamento"
+        ]
+      },
+      {
+        "articulationId": "spiccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "con-sordino"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "la-scoring-strings-3-lite",
+    "instrumentId": "violins-i-leader",
+    "articulations": [
+      {
+        "articulationId": "universal",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "la-scoring-strings-3-lite",
+    "instrumentId": "violins-ii",
+    "articulations": [
+      {
+        "articulationId": "glissando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "portamento"
+        ]
+      },
+      {
+        "articulationId": "spiccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "con-sordino"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-brass",
+    "instrumentId": "alto-trombone",
+    "articulations": [
+      {
+        "articulationId": "double-tongue",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.2",
+        "completeness": "partial",
+        "scope": "Library-wide defaults documented on manual pages 16–18; controls are remappable, and individual patches and Intuition Series have not been independently checked. No factory note map established.",
+        "source": {
+          "title": "Modern Scoring Brass User Manual v1.2 (third-party copy)",
+          "location": "https://pdfcoffee.com/modern-scoring-brass-manual1-pdf-free.html",
+          "access": "Public third-party copy",
+          "pages": "Manual pages 16–18"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 16,
+            "notes": "Controls recorded dynamic layers and volume; configurable dynamics modes."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 4
+            },
+            "parameter": "Detune amount",
+            "sourcePage": 18
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 5
+            },
+            "parameter": "Main filter",
+            "sourcePage": 17
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Volume",
+            "sourcePage": 17,
+            "notes": "Independent volume control, not the sampled dynamic."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-brass",
+    "instrumentId": "bass-trombone",
+    "articulations": [
+      {
+        "articulationId": "double-tongue",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.2",
+        "completeness": "partial",
+        "scope": "Library-wide defaults documented on manual pages 16–18; controls are remappable, and individual patches and Intuition Series have not been independently checked. No factory note map established.",
+        "source": {
+          "title": "Modern Scoring Brass User Manual v1.2 (third-party copy)",
+          "location": "https://pdfcoffee.com/modern-scoring-brass-manual1-pdf-free.html",
+          "access": "Public third-party copy",
+          "pages": "Manual pages 16–18"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 16,
+            "notes": "Controls recorded dynamic layers and volume; configurable dynamics modes."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 4
+            },
+            "parameter": "Detune amount",
+            "sourcePage": 18
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 5
+            },
+            "parameter": "Main filter",
+            "sourcePage": 17
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Volume",
+            "sourcePage": 17,
+            "notes": "Independent volume control, not the sampled dynamic."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-brass",
+    "instrumentId": "cimbasso",
+    "articulations": [
+      {
+        "articulationId": "double-tongue",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.2",
+        "completeness": "partial",
+        "scope": "Library-wide defaults documented on manual pages 16–18; controls are remappable, and individual patches and Intuition Series have not been independently checked. No factory note map established.",
+        "source": {
+          "title": "Modern Scoring Brass User Manual v1.2 (third-party copy)",
+          "location": "https://pdfcoffee.com/modern-scoring-brass-manual1-pdf-free.html",
+          "access": "Public third-party copy",
+          "pages": "Manual pages 16–18"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 16,
+            "notes": "Controls recorded dynamic layers and volume; configurable dynamics modes."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 4
+            },
+            "parameter": "Detune amount",
+            "sourcePage": 18
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 5
+            },
+            "parameter": "Main filter",
+            "sourcePage": 17
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Volume",
+            "sourcePage": 17,
+            "notes": "Independent volume control, not the sampled dynamic."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-brass",
+    "instrumentId": "euphonium",
+    "articulations": [
+      {
+        "articulationId": "double-tongue",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.2",
+        "completeness": "partial",
+        "scope": "Library-wide defaults documented on manual pages 16–18; controls are remappable, and individual patches and Intuition Series have not been independently checked. No factory note map established.",
+        "source": {
+          "title": "Modern Scoring Brass User Manual v1.2 (third-party copy)",
+          "location": "https://pdfcoffee.com/modern-scoring-brass-manual1-pdf-free.html",
+          "access": "Public third-party copy",
+          "pages": "Manual pages 16–18"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 16,
+            "notes": "Controls recorded dynamic layers and volume; configurable dynamics modes."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 4
+            },
+            "parameter": "Detune amount",
+            "sourcePage": 18
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 5
+            },
+            "parameter": "Main filter",
+            "sourcePage": 17
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Volume",
+            "sourcePage": 17,
+            "notes": "Independent volume control, not the sampled dynamic."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-brass",
+    "instrumentId": "flugelhorn",
+    "articulations": [
+      {
+        "articulationId": "double-tongue",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.2",
+        "completeness": "partial",
+        "scope": "Library-wide defaults documented on manual pages 16–18; controls are remappable, and individual patches and Intuition Series have not been independently checked. No factory note map established.",
+        "source": {
+          "title": "Modern Scoring Brass User Manual v1.2 (third-party copy)",
+          "location": "https://pdfcoffee.com/modern-scoring-brass-manual1-pdf-free.html",
+          "access": "Public third-party copy",
+          "pages": "Manual pages 16–18"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 16,
+            "notes": "Controls recorded dynamic layers and volume; configurable dynamics modes."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 4
+            },
+            "parameter": "Detune amount",
+            "sourcePage": 18
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 5
+            },
+            "parameter": "Main filter",
+            "sourcePage": 17
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Volume",
+            "sourcePage": 17,
+            "notes": "Independent volume control, not the sampled dynamic."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-brass",
+    "instrumentId": "horn",
+    "articulations": [
+      {
+        "articulationId": "double-tongue",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.2",
+        "completeness": "partial",
+        "scope": "Library-wide defaults documented on manual pages 16–18; controls are remappable, and individual patches and Intuition Series have not been independently checked. No factory note map established.",
+        "source": {
+          "title": "Modern Scoring Brass User Manual v1.2 (third-party copy)",
+          "location": "https://pdfcoffee.com/modern-scoring-brass-manual1-pdf-free.html",
+          "access": "Public third-party copy",
+          "pages": "Manual pages 16–18"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 16,
+            "notes": "Controls recorded dynamic layers and volume; configurable dynamics modes."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 4
+            },
+            "parameter": "Detune amount",
+            "sourcePage": 18
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 5
+            },
+            "parameter": "Main filter",
+            "sourcePage": 17
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Volume",
+            "sourcePage": 17,
+            "notes": "Independent volume control, not the sampled dynamic."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-brass",
+    "instrumentId": "piccolo-trumpet",
+    "articulations": [
+      {
+        "articulationId": "double-tongue",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.2",
+        "completeness": "partial",
+        "scope": "Library-wide defaults documented on manual pages 16–18; controls are remappable, and individual patches and Intuition Series have not been independently checked. No factory note map established.",
+        "source": {
+          "title": "Modern Scoring Brass User Manual v1.2 (third-party copy)",
+          "location": "https://pdfcoffee.com/modern-scoring-brass-manual1-pdf-free.html",
+          "access": "Public third-party copy",
+          "pages": "Manual pages 16–18"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 16,
+            "notes": "Controls recorded dynamic layers and volume; configurable dynamics modes."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 4
+            },
+            "parameter": "Detune amount",
+            "sourcePage": 18
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 5
+            },
+            "parameter": "Main filter",
+            "sourcePage": 17
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Volume",
+            "sourcePage": 17,
+            "notes": "Independent volume control, not the sampled dynamic."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-brass",
+    "instrumentId": "tenor-trombone",
+    "articulations": [
+      {
+        "articulationId": "double-tongue",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.2",
+        "completeness": "partial",
+        "scope": "Library-wide defaults documented on manual pages 16–18; controls are remappable, and individual patches and Intuition Series have not been independently checked. No factory note map established.",
+        "source": {
+          "title": "Modern Scoring Brass User Manual v1.2 (third-party copy)",
+          "location": "https://pdfcoffee.com/modern-scoring-brass-manual1-pdf-free.html",
+          "access": "Public third-party copy",
+          "pages": "Manual pages 16–18"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 16,
+            "notes": "Controls recorded dynamic layers and volume; configurable dynamics modes."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 4
+            },
+            "parameter": "Detune amount",
+            "sourcePage": 18
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 5
+            },
+            "parameter": "Main filter",
+            "sourcePage": 17
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Volume",
+            "sourcePage": 17,
+            "notes": "Independent volume control, not the sampled dynamic."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-brass",
+    "instrumentId": "trumpet",
+    "articulations": [
+      {
+        "articulationId": "double-tongue",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.2",
+        "completeness": "partial",
+        "scope": "Library-wide defaults documented on manual pages 16–18; controls are remappable, and individual patches and Intuition Series have not been independently checked. No factory note map established.",
+        "source": {
+          "title": "Modern Scoring Brass User Manual v1.2 (third-party copy)",
+          "location": "https://pdfcoffee.com/modern-scoring-brass-manual1-pdf-free.html",
+          "access": "Public third-party copy",
+          "pages": "Manual pages 16–18"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 16,
+            "notes": "Controls recorded dynamic layers and volume; configurable dynamics modes."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 4
+            },
+            "parameter": "Detune amount",
+            "sourcePage": 18
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 5
+            },
+            "parameter": "Main filter",
+            "sourcePage": 17
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Volume",
+            "sourcePage": 17,
+            "notes": "Independent volume control, not the sampled dynamic."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-brass",
+    "instrumentId": "tuba",
+    "articulations": [
+      {
+        "articulationId": "double-tongue",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.2",
+        "completeness": "partial",
+        "scope": "Library-wide defaults documented on manual pages 16–18; controls are remappable, and individual patches and Intuition Series have not been independently checked. No factory note map established.",
+        "source": {
+          "title": "Modern Scoring Brass User Manual v1.2 (third-party copy)",
+          "location": "https://pdfcoffee.com/modern-scoring-brass-manual1-pdf-free.html",
+          "access": "Public third-party copy",
+          "pages": "Manual pages 16–18"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 16,
+            "notes": "Controls recorded dynamic layers and volume; configurable dynamics modes."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 4
+            },
+            "parameter": "Detune amount",
+            "sourcePage": 18
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 5
+            },
+            "parameter": "Main filter",
+            "sourcePage": 17
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Volume",
+            "sourcePage": 17,
+            "notes": "Independent volume control, not the sampled dynamic."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-strings",
+    "instrumentId": "basses",
+    "articulations": [
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "martele",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "spiccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "con-sordino",
+          "sul-ponticello",
+          "sul-tasto"
+        ]
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Library-wide manual defaults, remappable and dependent on articulation/mode; section patches were not independently tested. CC48–60 are reserved for internal use. The manual describes C0 for Legato as an example; no factory MIDI note-number map is established.",
+        "source": {
+          "title": "Modern Scoring Strings User Manual (third-party copy)",
+          "location": "https://www.scribd.com/document/858917749/Modern-Scoring-Strings-Manual",
+          "access": "Public third-party copy",
+          "pages": "Manual pages 14–15"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 14,
+            "notes": "Controls recorded dynamic layers and their volume; behavior depends on Dynamics mode."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 2
+            },
+            "parameter": "Non-vibrato to vibrato",
+            "sourcePage": 14,
+            "notes": "NV-Vib manual mode must be enabled."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 3
+            },
+            "parameter": "Detune amount",
+            "sourcePage": 14
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 4
+            },
+            "parameter": "Articulation variation",
+            "sourcePage": 14,
+            "notes": "Selects variation according to the current articulation; e.g. sustain attack or short-note type."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 7
+            },
+            "parameter": "Master volume",
+            "sourcePage": 14
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 8
+            },
+            "parameter": "Bass run note count",
+            "sourcePage": 14,
+            "notes": "Controls the bass 3-note / 4-note slider."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 9
+            },
+            "parameter": "Articulation fader",
+            "sourcePage": 14,
+            "notes": "Controls the current articulation fader; behavior depends on the selected articulation."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Additional volume",
+            "sourcePage": 14
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 12
+            },
+            "parameter": "Filter cutoff",
+            "sourcePage": 14,
+            "notes": "Performance page filter."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 13
+            },
+            "parameter": "Filter resonance",
+            "sourcePage": 14,
+            "notes": "Performance page filter."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 14
+            },
+            "parameter": "Brightness",
+            "sourcePage": 14,
+            "notes": "Performance page brightness."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 15
+            },
+            "parameter": "Shorts tighten",
+            "sourcePage": 14,
+            "notes": "Adjusts short-note duration and release."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 30
+            },
+            "parameter": "Auto Divisi on/off",
+            "sourcePage": 14
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 64
+            },
+            "parameter": "Legato sustain pedal",
+            "sourcePage": 14,
+            "notes": "Holds notes until the next legato transition."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 90
+            },
+            "parameter": "Detune on/off",
+            "sourcePage": 14
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-strings",
+    "instrumentId": "celli",
+    "articulations": [
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "martele",
+        "variantIds": []
+      },
+      {
+        "articulationId": "ostinato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "spiccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "con-sordino",
+          "sul-ponticello",
+          "sul-tasto"
+        ]
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Library-wide manual defaults, remappable and dependent on articulation/mode; section patches were not independently tested. CC48–60 are reserved for internal use. The manual describes C0 for Legato as an example; no factory MIDI note-number map is established.",
+        "source": {
+          "title": "Modern Scoring Strings User Manual (third-party copy)",
+          "location": "https://www.scribd.com/document/858917749/Modern-Scoring-Strings-Manual",
+          "access": "Public third-party copy",
+          "pages": "Manual pages 14–15"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 14,
+            "notes": "Controls recorded dynamic layers and their volume; behavior depends on Dynamics mode."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 2
+            },
+            "parameter": "Non-vibrato to vibrato",
+            "sourcePage": 14,
+            "notes": "NV-Vib manual mode must be enabled."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 3
+            },
+            "parameter": "Detune amount",
+            "sourcePage": 14
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 4
+            },
+            "parameter": "Articulation variation",
+            "sourcePage": 14,
+            "notes": "Selects variation according to the current articulation; e.g. sustain attack or short-note type."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 7
+            },
+            "parameter": "Master volume",
+            "sourcePage": 14
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 9
+            },
+            "parameter": "Articulation fader",
+            "sourcePage": 14,
+            "notes": "Controls the current articulation fader; behavior depends on the selected articulation."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Additional volume",
+            "sourcePage": 14
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 12
+            },
+            "parameter": "Filter cutoff",
+            "sourcePage": 14,
+            "notes": "Performance page filter."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 13
+            },
+            "parameter": "Filter resonance",
+            "sourcePage": 14,
+            "notes": "Performance page filter."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 14
+            },
+            "parameter": "Brightness",
+            "sourcePage": 14,
+            "notes": "Performance page brightness."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 15
+            },
+            "parameter": "Shorts tighten",
+            "sourcePage": 14,
+            "notes": "Adjusts short-note duration and release."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 30
+            },
+            "parameter": "Auto Divisi on/off",
+            "sourcePage": 14
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 64
+            },
+            "parameter": "Legato sustain pedal",
+            "sourcePage": 14,
+            "notes": "Holds notes until the next legato transition."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 90
+            },
+            "parameter": "Detune on/off",
+            "sourcePage": 14
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-strings",
+    "instrumentId": "violas",
+    "articulations": [
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "martele",
+        "variantIds": []
+      },
+      {
+        "articulationId": "ostinato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "spiccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "con-sordino",
+          "sul-ponticello",
+          "sul-tasto"
+        ]
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Library-wide manual defaults, remappable and dependent on articulation/mode; section patches were not independently tested. CC48–60 are reserved for internal use. The manual describes C0 for Legato as an example; no factory MIDI note-number map is established.",
+        "source": {
+          "title": "Modern Scoring Strings User Manual (third-party copy)",
+          "location": "https://www.scribd.com/document/858917749/Modern-Scoring-Strings-Manual",
+          "access": "Public third-party copy",
+          "pages": "Manual pages 14–15"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 14,
+            "notes": "Controls recorded dynamic layers and their volume; behavior depends on Dynamics mode."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 2
+            },
+            "parameter": "Non-vibrato to vibrato",
+            "sourcePage": 14,
+            "notes": "NV-Vib manual mode must be enabled."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 3
+            },
+            "parameter": "Detune amount",
+            "sourcePage": 14
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 4
+            },
+            "parameter": "Articulation variation",
+            "sourcePage": 14,
+            "notes": "Selects variation according to the current articulation; e.g. sustain attack or short-note type."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 7
+            },
+            "parameter": "Master volume",
+            "sourcePage": 14
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 9
+            },
+            "parameter": "Articulation fader",
+            "sourcePage": 14,
+            "notes": "Controls the current articulation fader; behavior depends on the selected articulation."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Additional volume",
+            "sourcePage": 14
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 12
+            },
+            "parameter": "Filter cutoff",
+            "sourcePage": 14,
+            "notes": "Performance page filter."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 13
+            },
+            "parameter": "Filter resonance",
+            "sourcePage": 14,
+            "notes": "Performance page filter."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 14
+            },
+            "parameter": "Brightness",
+            "sourcePage": 14,
+            "notes": "Performance page brightness."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 15
+            },
+            "parameter": "Shorts tighten",
+            "sourcePage": 14,
+            "notes": "Adjusts short-note duration and release."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 30
+            },
+            "parameter": "Auto Divisi on/off",
+            "sourcePage": 14
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 64
+            },
+            "parameter": "Legato sustain pedal",
+            "sourcePage": 14,
+            "notes": "Holds notes until the next legato transition."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 90
+            },
+            "parameter": "Detune on/off",
+            "sourcePage": 14
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-strings",
+    "instrumentId": "violins-i",
+    "articulations": [
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "martele",
+        "variantIds": []
+      },
+      {
+        "articulationId": "ostinato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "spiccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "con-sordino",
+          "sul-ponticello",
+          "sul-tasto"
+        ]
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Library-wide manual defaults, remappable and dependent on articulation/mode; section patches were not independently tested. CC48–60 are reserved for internal use. The manual describes C0 for Legato as an example; no factory MIDI note-number map is established.",
+        "source": {
+          "title": "Modern Scoring Strings User Manual (third-party copy)",
+          "location": "https://www.scribd.com/document/858917749/Modern-Scoring-Strings-Manual",
+          "access": "Public third-party copy",
+          "pages": "Manual pages 14–15"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 14,
+            "notes": "Controls recorded dynamic layers and their volume; behavior depends on Dynamics mode."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 2
+            },
+            "parameter": "Non-vibrato to vibrato",
+            "sourcePage": 14,
+            "notes": "NV-Vib manual mode must be enabled."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 3
+            },
+            "parameter": "Detune amount",
+            "sourcePage": 14
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 4
+            },
+            "parameter": "Articulation variation",
+            "sourcePage": 14,
+            "notes": "Selects variation according to the current articulation; e.g. sustain attack or short-note type."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 7
+            },
+            "parameter": "Master volume",
+            "sourcePage": 14
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 9
+            },
+            "parameter": "Articulation fader",
+            "sourcePage": 14,
+            "notes": "Controls the current articulation fader; behavior depends on the selected articulation."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Additional volume",
+            "sourcePage": 14
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 12
+            },
+            "parameter": "Filter cutoff",
+            "sourcePage": 14,
+            "notes": "Performance page filter."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 13
+            },
+            "parameter": "Filter resonance",
+            "sourcePage": 14,
+            "notes": "Performance page filter."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 14
+            },
+            "parameter": "Brightness",
+            "sourcePage": 14,
+            "notes": "Performance page brightness."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 15
+            },
+            "parameter": "Shorts tighten",
+            "sourcePage": 14,
+            "notes": "Adjusts short-note duration and release."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 30
+            },
+            "parameter": "Auto Divisi on/off",
+            "sourcePage": 14
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 64
+            },
+            "parameter": "Legato sustain pedal",
+            "sourcePage": 14,
+            "notes": "Holds notes until the next legato transition."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 90
+            },
+            "parameter": "Detune on/off",
+            "sourcePage": 14
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-strings",
+    "instrumentId": "violins-ii",
+    "articulations": [
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "martele",
+        "variantIds": []
+      },
+      {
+        "articulationId": "ostinato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "pizzicato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "runs",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "spiccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccatissimo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "con-sordino",
+          "sul-ponticello",
+          "sul-tasto"
+        ]
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Library-wide manual defaults, remappable and dependent on articulation/mode; section patches were not independently tested. CC48–60 are reserved for internal use. The manual describes C0 for Legato as an example; no factory MIDI note-number map is established.",
+        "source": {
+          "title": "Modern Scoring Strings User Manual (third-party copy)",
+          "location": "https://www.scribd.com/document/858917749/Modern-Scoring-Strings-Manual",
+          "access": "Public third-party copy",
+          "pages": "Manual pages 14–15"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 14,
+            "notes": "Controls recorded dynamic layers and their volume; behavior depends on Dynamics mode."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 2
+            },
+            "parameter": "Non-vibrato to vibrato",
+            "sourcePage": 14,
+            "notes": "NV-Vib manual mode must be enabled."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 3
+            },
+            "parameter": "Detune amount",
+            "sourcePage": 14
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 4
+            },
+            "parameter": "Articulation variation",
+            "sourcePage": 14,
+            "notes": "Selects variation according to the current articulation; e.g. sustain attack or short-note type."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 7
+            },
+            "parameter": "Master volume",
+            "sourcePage": 14
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 9
+            },
+            "parameter": "Articulation fader",
+            "sourcePage": 14,
+            "notes": "Controls the current articulation fader; behavior depends on the selected articulation."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Additional volume",
+            "sourcePage": 14
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 12
+            },
+            "parameter": "Filter cutoff",
+            "sourcePage": 14,
+            "notes": "Performance page filter."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 13
+            },
+            "parameter": "Filter resonance",
+            "sourcePage": 14,
+            "notes": "Performance page filter."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 14
+            },
+            "parameter": "Brightness",
+            "sourcePage": 14,
+            "notes": "Performance page brightness."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 15
+            },
+            "parameter": "Shorts tighten",
+            "sourcePage": 14,
+            "notes": "Adjusts short-note duration and release."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 30
+            },
+            "parameter": "Auto Divisi on/off",
+            "sourcePage": 14
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 64
+            },
+            "parameter": "Legato sustain pedal",
+            "sourcePage": 14,
+            "notes": "Holds notes until the next legato transition."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 90
+            },
+            "parameter": "Detune on/off",
+            "sourcePage": 14
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-strings-expanded-legato",
+    "instrumentId": "basses",
+    "articulations": [
+      {
+        "articulationId": "glissando",
+        "variantIds": [
+          "con-sordino",
+          "sul-ponticello",
+          "sul-tasto"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "con-sordino",
+          "portamento",
+          "sul-ponticello",
+          "sul-tasto"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "con-sordino",
+          "sul-ponticello",
+          "sul-tasto"
+        ]
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.0",
+        "completeness": "partial",
+        "scope": "Library-wide manual defaults, remappable and dependent on articulation/mode; section patches were not independently tested. CC48–60 are reserved. The manual table repeats core-library references to shorts, runs and ostinatos; those functions are not assumed to be available in this legato expansion. No factory note map established.",
+        "source": {
+          "title": "Modern Scoring Strings Expanded Legato User Manual v1.0 (third-party copy)",
+          "location": "https://www.scribd.com/document/619025727/Modern-Scoring-Strings-Expanded-Legato-Manual",
+          "access": "Public third-party copy",
+          "pages": "Manual page 11"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 11,
+            "notes": "Controls recorded dynamic layers and their volume; behavior depends on Dynamics mode."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 2
+            },
+            "parameter": "Non-vibrato to vibrato",
+            "sourcePage": 11,
+            "notes": "NV-Vib manual mode must be enabled."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 3
+            },
+            "parameter": "Detune amount",
+            "sourcePage": 11
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 7
+            },
+            "parameter": "Master volume",
+            "sourcePage": 11
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 9
+            },
+            "parameter": "Articulation fader",
+            "sourcePage": 11,
+            "notes": "Controls the current articulation fader; behavior depends on the selected articulation."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Additional volume",
+            "sourcePage": 11
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 12
+            },
+            "parameter": "Filter cutoff",
+            "sourcePage": 11,
+            "notes": "Performance page filter."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 13
+            },
+            "parameter": "Filter resonance",
+            "sourcePage": 11,
+            "notes": "Performance page filter."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 14
+            },
+            "parameter": "Brightness",
+            "sourcePage": 11,
+            "notes": "Performance page brightness."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 30
+            },
+            "parameter": "Auto Divisi on/off",
+            "sourcePage": 11
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 64
+            },
+            "parameter": "Legato sustain pedal",
+            "sourcePage": 11,
+            "notes": "Holds notes until the next legato transition."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 90
+            },
+            "parameter": "Detune on/off",
+            "sourcePage": 11
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-strings-expanded-legato",
+    "instrumentId": "celli",
+    "articulations": [
+      {
+        "articulationId": "glissando",
+        "variantIds": [
+          "con-sordino",
+          "sul-ponticello",
+          "sul-tasto"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "con-sordino",
+          "portamento",
+          "sul-ponticello",
+          "sul-tasto"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "con-sordino",
+          "sul-ponticello",
+          "sul-tasto"
+        ]
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.0",
+        "completeness": "partial",
+        "scope": "Library-wide manual defaults, remappable and dependent on articulation/mode; section patches were not independently tested. CC48–60 are reserved. The manual table repeats core-library references to shorts, runs and ostinatos; those functions are not assumed to be available in this legato expansion. No factory note map established.",
+        "source": {
+          "title": "Modern Scoring Strings Expanded Legato User Manual v1.0 (third-party copy)",
+          "location": "https://www.scribd.com/document/619025727/Modern-Scoring-Strings-Expanded-Legato-Manual",
+          "access": "Public third-party copy",
+          "pages": "Manual page 11"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 11,
+            "notes": "Controls recorded dynamic layers and their volume; behavior depends on Dynamics mode."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 2
+            },
+            "parameter": "Non-vibrato to vibrato",
+            "sourcePage": 11,
+            "notes": "NV-Vib manual mode must be enabled."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 3
+            },
+            "parameter": "Detune amount",
+            "sourcePage": 11
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 7
+            },
+            "parameter": "Master volume",
+            "sourcePage": 11
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 9
+            },
+            "parameter": "Articulation fader",
+            "sourcePage": 11,
+            "notes": "Controls the current articulation fader; behavior depends on the selected articulation."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Additional volume",
+            "sourcePage": 11
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 12
+            },
+            "parameter": "Filter cutoff",
+            "sourcePage": 11,
+            "notes": "Performance page filter."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 13
+            },
+            "parameter": "Filter resonance",
+            "sourcePage": 11,
+            "notes": "Performance page filter."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 14
+            },
+            "parameter": "Brightness",
+            "sourcePage": 11,
+            "notes": "Performance page brightness."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 30
+            },
+            "parameter": "Auto Divisi on/off",
+            "sourcePage": 11
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 64
+            },
+            "parameter": "Legato sustain pedal",
+            "sourcePage": 11,
+            "notes": "Holds notes until the next legato transition."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 90
+            },
+            "parameter": "Detune on/off",
+            "sourcePage": 11
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-strings-expanded-legato",
+    "instrumentId": "violas",
+    "articulations": [
+      {
+        "articulationId": "glissando",
+        "variantIds": [
+          "con-sordino",
+          "sul-ponticello",
+          "sul-tasto"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "con-sordino",
+          "portamento",
+          "sul-ponticello",
+          "sul-tasto"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "con-sordino",
+          "sul-ponticello",
+          "sul-tasto"
+        ]
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.0",
+        "completeness": "partial",
+        "scope": "Library-wide manual defaults, remappable and dependent on articulation/mode; section patches were not independently tested. CC48–60 are reserved. The manual table repeats core-library references to shorts, runs and ostinatos; those functions are not assumed to be available in this legato expansion. No factory note map established.",
+        "source": {
+          "title": "Modern Scoring Strings Expanded Legato User Manual v1.0 (third-party copy)",
+          "location": "https://www.scribd.com/document/619025727/Modern-Scoring-Strings-Expanded-Legato-Manual",
+          "access": "Public third-party copy",
+          "pages": "Manual page 11"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 11,
+            "notes": "Controls recorded dynamic layers and their volume; behavior depends on Dynamics mode."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 2
+            },
+            "parameter": "Non-vibrato to vibrato",
+            "sourcePage": 11,
+            "notes": "NV-Vib manual mode must be enabled."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 3
+            },
+            "parameter": "Detune amount",
+            "sourcePage": 11
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 7
+            },
+            "parameter": "Master volume",
+            "sourcePage": 11
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 9
+            },
+            "parameter": "Articulation fader",
+            "sourcePage": 11,
+            "notes": "Controls the current articulation fader; behavior depends on the selected articulation."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Additional volume",
+            "sourcePage": 11
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 12
+            },
+            "parameter": "Filter cutoff",
+            "sourcePage": 11,
+            "notes": "Performance page filter."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 13
+            },
+            "parameter": "Filter resonance",
+            "sourcePage": 11,
+            "notes": "Performance page filter."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 14
+            },
+            "parameter": "Brightness",
+            "sourcePage": 11,
+            "notes": "Performance page brightness."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 30
+            },
+            "parameter": "Auto Divisi on/off",
+            "sourcePage": 11
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 64
+            },
+            "parameter": "Legato sustain pedal",
+            "sourcePage": 11,
+            "notes": "Holds notes until the next legato transition."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 90
+            },
+            "parameter": "Detune on/off",
+            "sourcePage": 11
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-strings-expanded-legato",
+    "instrumentId": "violins-i",
+    "articulations": [
+      {
+        "articulationId": "glissando",
+        "variantIds": [
+          "con-sordino",
+          "sul-ponticello",
+          "sul-tasto"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "con-sordino",
+          "portamento",
+          "sul-ponticello",
+          "sul-tasto"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "con-sordino",
+          "sul-ponticello",
+          "sul-tasto"
+        ]
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.0",
+        "completeness": "partial",
+        "scope": "Library-wide manual defaults, remappable and dependent on articulation/mode; section patches were not independently tested. CC48–60 are reserved. The manual table repeats core-library references to shorts, runs and ostinatos; those functions are not assumed to be available in this legato expansion. No factory note map established.",
+        "source": {
+          "title": "Modern Scoring Strings Expanded Legato User Manual v1.0 (third-party copy)",
+          "location": "https://www.scribd.com/document/619025727/Modern-Scoring-Strings-Expanded-Legato-Manual",
+          "access": "Public third-party copy",
+          "pages": "Manual page 11"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 11,
+            "notes": "Controls recorded dynamic layers and their volume; behavior depends on Dynamics mode."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 2
+            },
+            "parameter": "Non-vibrato to vibrato",
+            "sourcePage": 11,
+            "notes": "NV-Vib manual mode must be enabled."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 3
+            },
+            "parameter": "Detune amount",
+            "sourcePage": 11
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 7
+            },
+            "parameter": "Master volume",
+            "sourcePage": 11
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 9
+            },
+            "parameter": "Articulation fader",
+            "sourcePage": 11,
+            "notes": "Controls the current articulation fader; behavior depends on the selected articulation."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Additional volume",
+            "sourcePage": 11
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 12
+            },
+            "parameter": "Filter cutoff",
+            "sourcePage": 11,
+            "notes": "Performance page filter."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 13
+            },
+            "parameter": "Filter resonance",
+            "sourcePage": 11,
+            "notes": "Performance page filter."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 14
+            },
+            "parameter": "Brightness",
+            "sourcePage": 11,
+            "notes": "Performance page brightness."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 30
+            },
+            "parameter": "Auto Divisi on/off",
+            "sourcePage": 11
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 64
+            },
+            "parameter": "Legato sustain pedal",
+            "sourcePage": 11,
+            "notes": "Holds notes until the next legato transition."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 90
+            },
+            "parameter": "Detune on/off",
+            "sourcePage": 11
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-strings-expanded-legato",
+    "instrumentId": "violins-ii",
+    "articulations": [
+      {
+        "articulationId": "glissando",
+        "variantIds": [
+          "con-sordino",
+          "sul-ponticello",
+          "sul-tasto"
+        ]
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "con-sordino",
+          "portamento",
+          "sul-ponticello",
+          "sul-tasto"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "con-sordino",
+          "sul-ponticello",
+          "sul-tasto"
+        ]
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.0",
+        "completeness": "partial",
+        "scope": "Library-wide manual defaults, remappable and dependent on articulation/mode; section patches were not independently tested. CC48–60 are reserved. The manual table repeats core-library references to shorts, runs and ostinatos; those functions are not assumed to be available in this legato expansion. No factory note map established.",
+        "source": {
+          "title": "Modern Scoring Strings Expanded Legato User Manual v1.0 (third-party copy)",
+          "location": "https://www.scribd.com/document/619025727/Modern-Scoring-Strings-Expanded-Legato-Manual",
+          "access": "Public third-party copy",
+          "pages": "Manual page 11"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 11,
+            "notes": "Controls recorded dynamic layers and their volume; behavior depends on Dynamics mode."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 2
+            },
+            "parameter": "Non-vibrato to vibrato",
+            "sourcePage": 11,
+            "notes": "NV-Vib manual mode must be enabled."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 3
+            },
+            "parameter": "Detune amount",
+            "sourcePage": 11
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 7
+            },
+            "parameter": "Master volume",
+            "sourcePage": 11
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 9
+            },
+            "parameter": "Articulation fader",
+            "sourcePage": 11,
+            "notes": "Controls the current articulation fader; behavior depends on the selected articulation."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 11
+            },
+            "parameter": "Additional volume",
+            "sourcePage": 11
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 12
+            },
+            "parameter": "Filter cutoff",
+            "sourcePage": 11,
+            "notes": "Performance page filter."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 13
+            },
+            "parameter": "Filter resonance",
+            "sourcePage": 11,
+            "notes": "Performance page filter."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 14
+            },
+            "parameter": "Brightness",
+            "sourcePage": 11,
+            "notes": "Performance page brightness."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 30
+            },
+            "parameter": "Auto Divisi on/off",
+            "sourcePage": 11
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 64
+            },
+            "parameter": "Legato sustain pedal",
+            "sourcePage": 11,
+            "notes": "Holds notes until the next legato transition."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 90
+            },
+            "parameter": "Detune on/off",
+            "sourcePage": 11
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-woodwinds",
+    "instrumentId": "bassoon-1",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-woodwinds",
+    "instrumentId": "bassoon-2",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-woodwinds",
+    "instrumentId": "clarinet-1",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-woodwinds",
+    "instrumentId": "clarinet-2",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-woodwinds",
+    "instrumentId": "flute-1",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-woodwinds",
+    "instrumentId": "flute-2",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-woodwinds",
+    "instrumentId": "oboe-1",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-woodwinds",
+    "instrumentId": "oboe-2",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-woodwinds",
+    "instrumentId": "piccolo",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-woodwinds",
+    "instrumentId": "woodwinds-ensemble",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-woodwinds-expanded",
+    "instrumentId": "alto-flute",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-woodwinds-expanded",
+    "instrumentId": "bass-clarinet",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-woodwinds-expanded",
+    "instrumentId": "bass-flute",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-woodwinds-expanded",
+    "instrumentId": "contrabassoon",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-woodwinds-expanded",
+    "instrumentId": "eb-clarinet",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-woodwinds-expanded",
+    "instrumentId": "english-horn",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-woodwinds-expanded",
+    "instrumentId": "oboe-damore",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "scoring-celeste-bells",
+    "instrumentId": "celeste",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "scoring-celeste-bells",
+    "instrumentId": "song-bells",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "scoring-dulcimer",
+    "instrumentId": "dulcimer",
+    "articulations": [
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "hits",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "rolls",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "scoring-harp",
+    "instrumentId": "harp",
+    "articulations": [
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "flageolet",
+        "variantIds": []
+      },
+      {
+        "articulationId": "glissando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
       }
     ]
   },
@@ -112990,6 +116716,94 @@
           "sul-ponticello"
         ]
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "manual (version unspecified)",
+        "completeness": "partial",
+        "scope": "Manufacturer-described interface for contour patches; individual presets and installed version were not independently tested. Assignments may be changed.",
+        "source": {
+          "title": "Strezov Sampling String Contours User Manual",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/89/2b6dc35aec62039b94a78a9e87ec54e9.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF page 4"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamic assignment",
+            "sourcePage": 4,
+            "notes": "The interface defaults the dynamic assignment to CC1; MIDI learn can assign a different CC. Contours contain recorded dynamic movement, so this is not asserted to crossfade independently sampled layers."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "manual (version unspecified)",
+        "completeness": "partial",
+        "scope": "Four contour-length selectors for applicable swell/contour patches. The base key can be moved. Individual factory patches have not been independently tested; applicability varies by patch. Normale Espressivo patches have one contour and no keyswitches.",
+        "noteNaming": "Kontakt-style middle C = C3 / MIDI 60 is inferred; C-1 is therefore MIDI 12. Verify octave convention in the loaded instrument.",
+        "generalNotes": [
+          "The four switches select the indicated contour bar shapes; they do not select separate catalog articulations.",
+          "The manual calls the base key user-adjustable."
+        ],
+        "source": {
+          "title": "Strezov Sampling String Contours User Manual",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/89/2b6dc35aec62039b94a78a9e87ec54e9.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF page 4"
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 12,
+                "name": "C-1"
+              }
+            ],
+            "action": "Select 1-1 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 13,
+                "name": "C#-1"
+              }
+            ],
+            "action": "Select 2-2 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 14,
+                "name": "D-1"
+              }
+            ],
+            "action": "Select 2-1 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 15,
+                "name": "D#-1"
+              }
+            ],
+            "action": "Select 1-2 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          }
+        ]
+      }
     ]
   },
   {
@@ -113010,6 +116824,94 @@
         "articulationId": "tremolo",
         "variantIds": [
           "sul-ponticello"
+        ]
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "manual (version unspecified)",
+        "completeness": "partial",
+        "scope": "Manufacturer-described interface for contour patches; individual presets and installed version were not independently tested. Assignments may be changed.",
+        "source": {
+          "title": "Strezov Sampling String Contours User Manual",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/89/2b6dc35aec62039b94a78a9e87ec54e9.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF page 4"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamic assignment",
+            "sourcePage": 4,
+            "notes": "The interface defaults the dynamic assignment to CC1; MIDI learn can assign a different CC. Contours contain recorded dynamic movement, so this is not asserted to crossfade independently sampled layers."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "manual (version unspecified)",
+        "completeness": "partial",
+        "scope": "Four contour-length selectors for applicable swell/contour patches. The base key can be moved. Individual factory patches have not been independently tested; applicability varies by patch. Normale Espressivo patches have one contour and no keyswitches.",
+        "noteNaming": "Kontakt-style middle C = C3 / MIDI 60 is inferred; C-1 is therefore MIDI 12. Verify octave convention in the loaded instrument.",
+        "generalNotes": [
+          "The four switches select the indicated contour bar shapes; they do not select separate catalog articulations.",
+          "The manual calls the base key user-adjustable."
+        ],
+        "source": {
+          "title": "Strezov Sampling String Contours User Manual",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/89/2b6dc35aec62039b94a78a9e87ec54e9.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF page 4"
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 12,
+                "name": "C-1"
+              }
+            ],
+            "action": "Select 1-1 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 13,
+                "name": "C#-1"
+              }
+            ],
+            "action": "Select 2-2 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 14,
+                "name": "D-1"
+              }
+            ],
+            "action": "Select 2-1 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 15,
+                "name": "D#-1"
+              }
+            ],
+            "action": "Select 1-2 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          }
         ]
       }
     ]
@@ -113034,6 +116936,94 @@
           "sul-ponticello"
         ]
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "manual (version unspecified)",
+        "completeness": "partial",
+        "scope": "Manufacturer-described interface for contour patches; individual presets and installed version were not independently tested. Assignments may be changed.",
+        "source": {
+          "title": "Strezov Sampling String Contours User Manual",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/89/2b6dc35aec62039b94a78a9e87ec54e9.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF page 4"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamic assignment",
+            "sourcePage": 4,
+            "notes": "The interface defaults the dynamic assignment to CC1; MIDI learn can assign a different CC. Contours contain recorded dynamic movement, so this is not asserted to crossfade independently sampled layers."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "manual (version unspecified)",
+        "completeness": "partial",
+        "scope": "Four contour-length selectors for applicable swell/contour patches. The base key can be moved. Individual factory patches have not been independently tested; applicability varies by patch. Normale Espressivo patches have one contour and no keyswitches.",
+        "noteNaming": "Kontakt-style middle C = C3 / MIDI 60 is inferred; C-1 is therefore MIDI 12. Verify octave convention in the loaded instrument.",
+        "generalNotes": [
+          "The four switches select the indicated contour bar shapes; they do not select separate catalog articulations.",
+          "The manual calls the base key user-adjustable."
+        ],
+        "source": {
+          "title": "Strezov Sampling String Contours User Manual",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/89/2b6dc35aec62039b94a78a9e87ec54e9.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF page 4"
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 12,
+                "name": "C-1"
+              }
+            ],
+            "action": "Select 1-1 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 13,
+                "name": "C#-1"
+              }
+            ],
+            "action": "Select 2-2 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 14,
+                "name": "D-1"
+              }
+            ],
+            "action": "Select 2-1 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 15,
+                "name": "D#-1"
+              }
+            ],
+            "action": "Select 1-2 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          }
+        ]
+      }
     ]
   },
   {
@@ -113054,6 +117044,94 @@
         "articulationId": "tremolo",
         "variantIds": [
           "sul-ponticello"
+        ]
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "manual (version unspecified)",
+        "completeness": "partial",
+        "scope": "Manufacturer-described interface for contour patches; individual presets and installed version were not independently tested. Assignments may be changed.",
+        "source": {
+          "title": "Strezov Sampling String Contours User Manual",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/89/2b6dc35aec62039b94a78a9e87ec54e9.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF page 4"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamic assignment",
+            "sourcePage": 4,
+            "notes": "The interface defaults the dynamic assignment to CC1; MIDI learn can assign a different CC. Contours contain recorded dynamic movement, so this is not asserted to crossfade independently sampled layers."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "manual (version unspecified)",
+        "completeness": "partial",
+        "scope": "Four contour-length selectors for applicable swell/contour patches. The base key can be moved. Individual factory patches have not been independently tested; applicability varies by patch. Normale Espressivo patches have one contour and no keyswitches.",
+        "noteNaming": "Kontakt-style middle C = C3 / MIDI 60 is inferred; C-1 is therefore MIDI 12. Verify octave convention in the loaded instrument.",
+        "generalNotes": [
+          "The four switches select the indicated contour bar shapes; they do not select separate catalog articulations.",
+          "The manual calls the base key user-adjustable."
+        ],
+        "source": {
+          "title": "Strezov Sampling String Contours User Manual",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/89/2b6dc35aec62039b94a78a9e87ec54e9.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF page 4"
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 12,
+                "name": "C-1"
+              }
+            ],
+            "action": "Select 1-1 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 13,
+                "name": "C#-1"
+              }
+            ],
+            "action": "Select 2-2 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 14,
+                "name": "D-1"
+              }
+            ],
+            "action": "Select 2-1 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 15,
+                "name": "D#-1"
+              }
+            ],
+            "action": "Select 1-2 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          }
         ]
       }
     ]
@@ -113078,6 +117156,94 @@
           "sul-ponticello"
         ]
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "manual (version unspecified)",
+        "completeness": "partial",
+        "scope": "Manufacturer-described interface for contour patches; individual presets and installed version were not independently tested. Assignments may be changed.",
+        "source": {
+          "title": "Strezov Sampling String Contours User Manual",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/89/2b6dc35aec62039b94a78a9e87ec54e9.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF page 4"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamic assignment",
+            "sourcePage": 4,
+            "notes": "The interface defaults the dynamic assignment to CC1; MIDI learn can assign a different CC. Contours contain recorded dynamic movement, so this is not asserted to crossfade independently sampled layers."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "manual (version unspecified)",
+        "completeness": "partial",
+        "scope": "Four contour-length selectors for applicable swell/contour patches. The base key can be moved. Individual factory patches have not been independently tested; applicability varies by patch. Normale Espressivo patches have one contour and no keyswitches.",
+        "noteNaming": "Kontakt-style middle C = C3 / MIDI 60 is inferred; C-1 is therefore MIDI 12. Verify octave convention in the loaded instrument.",
+        "generalNotes": [
+          "The four switches select the indicated contour bar shapes; they do not select separate catalog articulations.",
+          "The manual calls the base key user-adjustable."
+        ],
+        "source": {
+          "title": "Strezov Sampling String Contours User Manual",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/89/2b6dc35aec62039b94a78a9e87ec54e9.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF page 4"
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 12,
+                "name": "C-1"
+              }
+            ],
+            "action": "Select 1-1 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 13,
+                "name": "C#-1"
+              }
+            ],
+            "action": "Select 2-2 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 14,
+                "name": "D-1"
+              }
+            ],
+            "action": "Select 2-1 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 15,
+                "name": "D#-1"
+              }
+            ],
+            "action": "Select 1-2 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          }
+        ]
+      }
     ]
   },
   {
@@ -113100,6 +117266,94 @@
           "sul-ponticello"
         ]
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "manual (version unspecified)",
+        "completeness": "partial",
+        "scope": "Manufacturer-described interface for contour patches; individual presets and installed version were not independently tested. Assignments may be changed.",
+        "source": {
+          "title": "Strezov Sampling String Contours User Manual",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/89/2b6dc35aec62039b94a78a9e87ec54e9.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF page 4"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamic assignment",
+            "sourcePage": 4,
+            "notes": "The interface defaults the dynamic assignment to CC1; MIDI learn can assign a different CC. Contours contain recorded dynamic movement, so this is not asserted to crossfade independently sampled layers."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "manual (version unspecified)",
+        "completeness": "partial",
+        "scope": "Four contour-length selectors for applicable swell/contour patches. The base key can be moved. Individual factory patches have not been independently tested; applicability varies by patch. Normale Espressivo patches have one contour and no keyswitches.",
+        "noteNaming": "Kontakt-style middle C = C3 / MIDI 60 is inferred; C-1 is therefore MIDI 12. Verify octave convention in the loaded instrument.",
+        "generalNotes": [
+          "The four switches select the indicated contour bar shapes; they do not select separate catalog articulations.",
+          "The manual calls the base key user-adjustable."
+        ],
+        "source": {
+          "title": "Strezov Sampling String Contours User Manual",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/89/2b6dc35aec62039b94a78a9e87ec54e9.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF page 4"
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 12,
+                "name": "C-1"
+              }
+            ],
+            "action": "Select 1-1 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 13,
+                "name": "C#-1"
+              }
+            ],
+            "action": "Select 2-2 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 14,
+                "name": "D-1"
+              }
+            ],
+            "action": "Select 2-1 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 15,
+                "name": "D#-1"
+              }
+            ],
+            "action": "Select 1-2 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          }
+        ]
+      }
     ]
   },
   {
@@ -113120,6 +117374,94 @@
         "articulationId": "tremolo",
         "variantIds": [
           "sul-ponticello"
+        ]
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "manual (version unspecified)",
+        "completeness": "partial",
+        "scope": "Manufacturer-described interface for contour patches; individual presets and installed version were not independently tested. Assignments may be changed.",
+        "source": {
+          "title": "Strezov Sampling String Contours User Manual",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/89/2b6dc35aec62039b94a78a9e87ec54e9.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF page 4"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamic assignment",
+            "sourcePage": 4,
+            "notes": "The interface defaults the dynamic assignment to CC1; MIDI learn can assign a different CC. Contours contain recorded dynamic movement, so this is not asserted to crossfade independently sampled layers."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "manual (version unspecified)",
+        "completeness": "partial",
+        "scope": "Four contour-length selectors for applicable swell/contour patches. The base key can be moved. Individual factory patches have not been independently tested; applicability varies by patch. Normale Espressivo patches have one contour and no keyswitches.",
+        "noteNaming": "Kontakt-style middle C = C3 / MIDI 60 is inferred; C-1 is therefore MIDI 12. Verify octave convention in the loaded instrument.",
+        "generalNotes": [
+          "The four switches select the indicated contour bar shapes; they do not select separate catalog articulations.",
+          "The manual calls the base key user-adjustable."
+        ],
+        "source": {
+          "title": "Strezov Sampling String Contours User Manual",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/89/2b6dc35aec62039b94a78a9e87ec54e9.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF page 4"
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 12,
+                "name": "C-1"
+              }
+            ],
+            "action": "Select 1-1 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 13,
+                "name": "C#-1"
+              }
+            ],
+            "action": "Select 2-2 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 14,
+                "name": "D-1"
+              }
+            ],
+            "action": "Select 2-1 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 15,
+                "name": "D#-1"
+              }
+            ],
+            "action": "Select 1-2 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          }
         ]
       }
     ]
@@ -113161,6 +117503,94 @@
         "articulationId": "tremolo",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "manual (version unspecified)",
+        "completeness": "partial",
+        "scope": "Manufacturer-described interface for contour patches; individual presets and installed version were not independently tested. Assignments may be changed.",
+        "source": {
+          "title": "Strezov Sampling String Contours 2 User Manual",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/92/665505b2672a0eb74c6ef77c8e580d51.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF page 4"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamic assignment",
+            "sourcePage": 4,
+            "notes": "The interface defaults the dynamic assignment to CC1; MIDI learn can assign a different CC. Contours contain recorded dynamic movement, so this is not asserted to crossfade independently sampled layers."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "manual (version unspecified)",
+        "completeness": "partial",
+        "scope": "Four contour-length selectors for applicable swell/contour patches. The base key can be moved. Individual factory patches have not been independently tested; applicability varies by patch. Polybend Legato and other non-contour patches have different controls; their switch assignments are not established.",
+        "noteNaming": "Kontakt-style middle C = C3 / MIDI 60 is inferred; C-1 is therefore MIDI 12. Verify octave convention in the loaded instrument.",
+        "generalNotes": [
+          "The four switches select the indicated contour bar shapes; they do not select separate catalog articulations.",
+          "The manual calls the base key user-adjustable."
+        ],
+        "source": {
+          "title": "Strezov Sampling String Contours 2 User Manual",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/92/665505b2672a0eb74c6ef77c8e580d51.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF page 4"
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 12,
+                "name": "C-1"
+              }
+            ],
+            "action": "Select 1-1 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 13,
+                "name": "C#-1"
+              }
+            ],
+            "action": "Select 2-2 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 14,
+                "name": "D-1"
+              }
+            ],
+            "action": "Select 2-1 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 15,
+                "name": "D#-1"
+              }
+            ],
+            "action": "Select 1-2 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          }
+        ]
+      }
     ]
   },
   {
@@ -113203,6 +117633,94 @@
       {
         "articulationId": "tremolo",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "manual (version unspecified)",
+        "completeness": "partial",
+        "scope": "Manufacturer-described interface for contour patches; individual presets and installed version were not independently tested. Assignments may be changed.",
+        "source": {
+          "title": "Strezov Sampling String Contours 2 User Manual",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/92/665505b2672a0eb74c6ef77c8e580d51.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF page 4"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamic assignment",
+            "sourcePage": 4,
+            "notes": "The interface defaults the dynamic assignment to CC1; MIDI learn can assign a different CC. Contours contain recorded dynamic movement, so this is not asserted to crossfade independently sampled layers."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "manual (version unspecified)",
+        "completeness": "partial",
+        "scope": "Four contour-length selectors for applicable swell/contour patches. The base key can be moved. Individual factory patches have not been independently tested; applicability varies by patch. Polybend Legato and other non-contour patches have different controls; their switch assignments are not established.",
+        "noteNaming": "Kontakt-style middle C = C3 / MIDI 60 is inferred; C-1 is therefore MIDI 12. Verify octave convention in the loaded instrument.",
+        "generalNotes": [
+          "The four switches select the indicated contour bar shapes; they do not select separate catalog articulations.",
+          "The manual calls the base key user-adjustable."
+        ],
+        "source": {
+          "title": "Strezov Sampling String Contours 2 User Manual",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/92/665505b2672a0eb74c6ef77c8e580d51.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF page 4"
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 12,
+                "name": "C-1"
+              }
+            ],
+            "action": "Select 1-1 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 13,
+                "name": "C#-1"
+              }
+            ],
+            "action": "Select 2-2 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 14,
+                "name": "D-1"
+              }
+            ],
+            "action": "Select 2-1 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 15,
+                "name": "D#-1"
+              }
+            ],
+            "action": "Select 1-2 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          }
+        ]
       }
     ]
   },
@@ -113247,6 +117765,94 @@
         "articulationId": "tremolo",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "manual (version unspecified)",
+        "completeness": "partial",
+        "scope": "Manufacturer-described interface for contour patches; individual presets and installed version were not independently tested. Assignments may be changed.",
+        "source": {
+          "title": "Strezov Sampling String Contours 2 User Manual",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/92/665505b2672a0eb74c6ef77c8e580d51.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF page 4"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamic assignment",
+            "sourcePage": 4,
+            "notes": "The interface defaults the dynamic assignment to CC1; MIDI learn can assign a different CC. Contours contain recorded dynamic movement, so this is not asserted to crossfade independently sampled layers."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "manual (version unspecified)",
+        "completeness": "partial",
+        "scope": "Four contour-length selectors for applicable swell/contour patches. The base key can be moved. Individual factory patches have not been independently tested; applicability varies by patch. Polybend Legato and other non-contour patches have different controls; their switch assignments are not established.",
+        "noteNaming": "Kontakt-style middle C = C3 / MIDI 60 is inferred; C-1 is therefore MIDI 12. Verify octave convention in the loaded instrument.",
+        "generalNotes": [
+          "The four switches select the indicated contour bar shapes; they do not select separate catalog articulations.",
+          "The manual calls the base key user-adjustable."
+        ],
+        "source": {
+          "title": "Strezov Sampling String Contours 2 User Manual",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/92/665505b2672a0eb74c6ef77c8e580d51.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF page 4"
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 12,
+                "name": "C-1"
+              }
+            ],
+            "action": "Select 1-1 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 13,
+                "name": "C#-1"
+              }
+            ],
+            "action": "Select 2-2 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 14,
+                "name": "D-1"
+              }
+            ],
+            "action": "Select 2-1 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 15,
+                "name": "D#-1"
+              }
+            ],
+            "action": "Select 1-2 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          }
+        ]
+      }
     ]
   },
   {
@@ -113267,6 +117873,94 @@
       {
         "articulationId": "tremolo",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "manual (version unspecified)",
+        "completeness": "partial",
+        "scope": "Manufacturer-described interface for contour patches; individual presets and installed version were not independently tested. Assignments may be changed.",
+        "source": {
+          "title": "Strezov Sampling String Contours 2 User Manual",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/92/665505b2672a0eb74c6ef77c8e580d51.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF page 4"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamic assignment",
+            "sourcePage": 4,
+            "notes": "The interface defaults the dynamic assignment to CC1; MIDI learn can assign a different CC. Contours contain recorded dynamic movement, so this is not asserted to crossfade independently sampled layers."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "manual (version unspecified)",
+        "completeness": "partial",
+        "scope": "Four contour-length selectors for applicable swell/contour patches. The base key can be moved. Individual factory patches have not been independently tested; applicability varies by patch. Polybend Legato and other non-contour patches have different controls; their switch assignments are not established.",
+        "noteNaming": "Kontakt-style middle C = C3 / MIDI 60 is inferred; C-1 is therefore MIDI 12. Verify octave convention in the loaded instrument.",
+        "generalNotes": [
+          "The four switches select the indicated contour bar shapes; they do not select separate catalog articulations.",
+          "The manual calls the base key user-adjustable."
+        ],
+        "source": {
+          "title": "Strezov Sampling String Contours 2 User Manual",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/92/665505b2672a0eb74c6ef77c8e580d51.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF page 4"
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 12,
+                "name": "C-1"
+              }
+            ],
+            "action": "Select 1-1 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 13,
+                "name": "C#-1"
+              }
+            ],
+            "action": "Select 2-2 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 14,
+                "name": "D-1"
+              }
+            ],
+            "action": "Select 2-1 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 15,
+                "name": "D#-1"
+              }
+            ],
+            "action": "Select 1-2 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          }
+        ]
       }
     ]
   },
@@ -113311,6 +118005,94 @@
         "articulationId": "tremolo",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "manual (version unspecified)",
+        "completeness": "partial",
+        "scope": "Manufacturer-described interface for contour patches; individual presets and installed version were not independently tested. Assignments may be changed.",
+        "source": {
+          "title": "Strezov Sampling String Contours 2 User Manual",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/92/665505b2672a0eb74c6ef77c8e580d51.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF page 4"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamic assignment",
+            "sourcePage": 4,
+            "notes": "The interface defaults the dynamic assignment to CC1; MIDI learn can assign a different CC. Contours contain recorded dynamic movement, so this is not asserted to crossfade independently sampled layers."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "manual (version unspecified)",
+        "completeness": "partial",
+        "scope": "Four contour-length selectors for applicable swell/contour patches. The base key can be moved. Individual factory patches have not been independently tested; applicability varies by patch. Polybend Legato and other non-contour patches have different controls; their switch assignments are not established.",
+        "noteNaming": "Kontakt-style middle C = C3 / MIDI 60 is inferred; C-1 is therefore MIDI 12. Verify octave convention in the loaded instrument.",
+        "generalNotes": [
+          "The four switches select the indicated contour bar shapes; they do not select separate catalog articulations.",
+          "The manual calls the base key user-adjustable."
+        ],
+        "source": {
+          "title": "Strezov Sampling String Contours 2 User Manual",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/92/665505b2672a0eb74c6ef77c8e580d51.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF page 4"
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 12,
+                "name": "C-1"
+              }
+            ],
+            "action": "Select 1-1 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 13,
+                "name": "C#-1"
+              }
+            ],
+            "action": "Select 2-2 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 14,
+                "name": "D-1"
+              }
+            ],
+            "action": "Select 2-1 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 15,
+                "name": "D#-1"
+              }
+            ],
+            "action": "Select 1-2 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          }
+        ]
+      }
     ]
   },
   {
@@ -113347,6 +118129,94 @@
       {
         "articulationId": "tremolo",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "manual (version unspecified)",
+        "completeness": "partial",
+        "scope": "Manufacturer-described interface for contour patches; individual presets and installed version were not independently tested. Assignments may be changed.",
+        "source": {
+          "title": "Strezov Sampling String Contours 2 User Manual",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/92/665505b2672a0eb74c6ef77c8e580d51.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF page 4"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamic assignment",
+            "sourcePage": 4,
+            "notes": "The interface defaults the dynamic assignment to CC1; MIDI learn can assign a different CC. Contours contain recorded dynamic movement, so this is not asserted to crossfade independently sampled layers."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "manual (version unspecified)",
+        "completeness": "partial",
+        "scope": "Four contour-length selectors for applicable swell/contour patches. The base key can be moved. Individual factory patches have not been independently tested; applicability varies by patch. Polybend Legato and other non-contour patches have different controls; their switch assignments are not established.",
+        "noteNaming": "Kontakt-style middle C = C3 / MIDI 60 is inferred; C-1 is therefore MIDI 12. Verify octave convention in the loaded instrument.",
+        "generalNotes": [
+          "The four switches select the indicated contour bar shapes; they do not select separate catalog articulations.",
+          "The manual calls the base key user-adjustable."
+        ],
+        "source": {
+          "title": "Strezov Sampling String Contours 2 User Manual",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/92/665505b2672a0eb74c6ef77c8e580d51.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF page 4"
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 12,
+                "name": "C-1"
+              }
+            ],
+            "action": "Select 1-1 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 13,
+                "name": "C#-1"
+              }
+            ],
+            "action": "Select 2-2 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 14,
+                "name": "D-1"
+              }
+            ],
+            "action": "Select 2-1 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 15,
+                "name": "D#-1"
+              }
+            ],
+            "action": "Select 1-2 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          }
+        ]
       }
     ]
   },
@@ -113390,6 +118260,94 @@
       {
         "articulationId": "tremolo",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "manual (version unspecified)",
+        "completeness": "partial",
+        "scope": "Manufacturer-described interface for contour patches; individual presets and installed version were not independently tested. Assignments may be changed.",
+        "source": {
+          "title": "Strezov Sampling String Contours 2 User Manual",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/92/665505b2672a0eb74c6ef77c8e580d51.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF page 4"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamic assignment",
+            "sourcePage": 4,
+            "notes": "The interface defaults the dynamic assignment to CC1; MIDI learn can assign a different CC. Contours contain recorded dynamic movement, so this is not asserted to crossfade independently sampled layers."
+          }
+        ]
+      }
+    ],
+    "keyswitchMaps": [
+      {
+        "productVersion": "manual (version unspecified)",
+        "completeness": "partial",
+        "scope": "Four contour-length selectors for applicable swell/contour patches. The base key can be moved. Individual factory patches have not been independently tested; applicability varies by patch. Polybend Legato and other non-contour patches have different controls; their switch assignments are not established.",
+        "noteNaming": "Kontakt-style middle C = C3 / MIDI 60 is inferred; C-1 is therefore MIDI 12. Verify octave convention in the loaded instrument.",
+        "generalNotes": [
+          "The four switches select the indicated contour bar shapes; they do not select separate catalog articulations.",
+          "The manual calls the base key user-adjustable."
+        ],
+        "source": {
+          "title": "Strezov Sampling String Contours 2 User Manual",
+          "location": "https://www.strezov-sampling.com/data/uploads/products/92/665505b2672a0eb74c6ef77c8e580d51.pdf",
+          "access": "Public manufacturer manual",
+          "pages": "PDF page 4"
+        },
+        "mappings": [
+          {
+            "notes": [
+              {
+                "number": 12,
+                "name": "C-1"
+              }
+            ],
+            "action": "Select 1-1 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 13,
+                "name": "C#-1"
+              }
+            ],
+            "action": "Select 2-2 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 14,
+                "name": "D-1"
+              }
+            ],
+            "action": "Select 2-1 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          },
+          {
+            "notes": [
+              {
+                "number": 15,
+                "name": "D#-1"
+              }
+            ],
+            "action": "Select 1-2 bar contour",
+            "group": "contour length",
+            "sourcePage": 4
+          }
+        ]
       }
     ]
   },

@@ -1,0 +1,232 @@
+[
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-brass",
+    "instrumentId": "horn",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "double-tongue",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-brass",
+    "instrumentId": "trumpet",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "double-tongue",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-brass",
+    "instrumentId": "piccolo-trumpet",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "double-tongue",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-brass",
+    "instrumentId": "flugelhorn",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "double-tongue",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-brass",
+    "instrumentId": "tenor-trombone",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "double-tongue",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-brass",
+    "instrumentId": "bass-trombone",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "double-tongue",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-brass",
+    "instrumentId": "alto-trombone",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "double-tongue",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-brass",
+    "instrumentId": "cimbasso",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "double-tongue",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-brass",
+    "instrumentId": "tuba",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "double-tongue",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-brass",
+    "instrumentId": "euphonium",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      },
+      {
+        "articulationId": "double-tongue",
+        "variantIds": []
+      }
+    ]
+  }
+]

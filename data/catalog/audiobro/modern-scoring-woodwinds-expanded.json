@@ -1,0 +1,135 @@
+[
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-woodwinds-expanded",
+    "instrumentId": "alto-flute",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-woodwinds-expanded",
+    "instrumentId": "bass-flute",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-woodwinds-expanded",
+    "instrumentId": "english-horn",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-woodwinds-expanded",
+    "instrumentId": "oboe-damore",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-woodwinds-expanded",
+    "instrumentId": "eb-clarinet",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-woodwinds-expanded",
+    "instrumentId": "bass-clarinet",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "modern-scoring-woodwinds-expanded",
+    "instrumentId": "contrabassoon",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "shorts",
+        "variantIds": []
+      }
+    ]
+  }
+]

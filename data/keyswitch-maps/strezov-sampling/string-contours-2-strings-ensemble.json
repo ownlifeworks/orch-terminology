@@ -1,0 +1,65 @@
+{
+  "vendorId": "strezov-sampling",
+  "libraryId": "string-contours-2",
+  "instrumentId": "strings-ensemble",
+  "productVersion": "manual (version unspecified)",
+  "completeness": "partial",
+  "scope": "Four contour-length selectors for applicable swell/contour patches. The base key can be moved. Individual factory patches have not been independently tested; applicability varies by patch. Polybend Legato and other non-contour patches have different controls; their switch assignments are not established.",
+  "noteNaming": "Kontakt-style middle C = C3 / MIDI 60 is inferred; C-1 is therefore MIDI 12. Verify octave convention in the loaded instrument.",
+  "generalNotes": [
+    "The four switches select the indicated contour bar shapes; they do not select separate catalog articulations.",
+    "The manual calls the base key user-adjustable."
+  ],
+  "source": {
+    "title": "Strezov Sampling String Contours 2 User Manual",
+    "location": "https://www.strezov-sampling.com/data/uploads/products/92/665505b2672a0eb74c6ef77c8e580d51.pdf",
+    "access": "Public manufacturer manual",
+    "pages": "PDF page 4"
+  },
+  "mappings": [
+    {
+      "notes": [
+        {
+          "number": 12,
+          "name": "C-1"
+        }
+      ],
+      "action": "Select 1-1 bar contour",
+      "group": "contour length",
+      "sourcePage": 4
+    },
+    {
+      "notes": [
+        {
+          "number": 13,
+          "name": "C#-1"
+        }
+      ],
+      "action": "Select 2-2 bar contour",
+      "group": "contour length",
+      "sourcePage": 4
+    },
+    {
+      "notes": [
+        {
+          "number": 14,
+          "name": "D-1"
+        }
+      ],
+      "action": "Select 2-1 bar contour",
+      "group": "contour length",
+      "sourcePage": 4
+    },
+    {
+      "notes": [
+        {
+          "number": 15,
+          "name": "D#-1"
+        }
+      ],
+      "action": "Select 1-2 bar contour",
+      "group": "contour length",
+      "sourcePage": 4
+    }
+  ]
+}

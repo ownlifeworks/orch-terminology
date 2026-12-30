@@ -1,0 +1,92 @@
+{
+  "vendorId": "audiobro",
+  "libraryId": "genesis-childrens-choir",
+  "instrumentId": "childrens-choir",
+  "productVersion": "1.0",
+  "completeness": "partial",
+  "scope": "Library-wide manual defaults, remappable and dependent on patch/mode; no individual patches have been independently tested. CC52–55 are reserved for internal use. No factory note map established.",
+  "source": {
+    "title": "Genesis Children's Choir User Manual v1.0 (third-party copy)",
+    "location": "https://www.scribd.com/document/653521843/Genesis-Choir-Manual",
+    "access": "Public third-party copy",
+    "pages": "Manual page 47"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics",
+      "sourcePage": 47,
+      "notes": "Controls dynamic layers and their volume."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 3
+      },
+      "parameter": "Tune amount",
+      "sourcePage": 47
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 7
+      },
+      "parameter": "Master volume",
+      "sourcePage": 47
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 11
+      },
+      "parameter": "Additional volume",
+      "sourcePage": 47
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 12
+      },
+      "parameter": "Filter cutoff",
+      "sourcePage": 47,
+      "notes": "Performance page filter."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 13
+      },
+      "parameter": "Filter resonance",
+      "sourcePage": 47,
+      "notes": "Performance page filter."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 14
+      },
+      "parameter": "Brightness",
+      "sourcePage": 47
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 64
+      },
+      "parameter": "Legato sustain pedal",
+      "sourcePage": 47,
+      "notes": "Can sustain a syllable through its full length while moving to a subsequent legato note."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 90
+      },
+      "parameter": "Detune on/off",
+      "sourcePage": 47
+    }
+  ]
+}

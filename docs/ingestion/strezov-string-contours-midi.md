@@ -1,0 +1,5 @@
+# Strezov String Contours MIDI research
+
+- [String Contours manual](https://www.strezov-sampling.com/data/uploads/products/89/2b6dc35aec62039b94a78a9e87ec54e9.pdf), PDF page 4: CC1 is the reassignable dynamic controller. Four contour shapes are selected from a movable C-1 base, ascending chromatically: 1-1, 2-2, 2-1, 1-2 bars. Normale Espressivo has one 1-1 contour and no keyswitches.
+- [String Contours 2 manual](https://www.strezov-sampling.com/data/uploads/products/92/665505b2672a0eb74c6ef77c8e580d51.pdf), PDF page 4, describes the same contour interface and CC assignment. Polybend Legato and other non-contour patches have additional/different controls, so the four selectors are scoped to contour patches only. The second manual includes text and screenshots resembling the first; confirm actual factory patches before treating the mapping as exhaustive.
+- Both manuals describe note names, not MIDI numbers. The maps infer Kontakt-style C3 = MIDI 60, giving C-1 = MIDI 12; verify the octave and base key in the instrument. Neither source establishes every preset's behavior or a definitive installed product version. No patch was independently tested.

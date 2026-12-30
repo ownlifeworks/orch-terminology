@@ -1,0 +1,119 @@
+{
+  "vendorId": "audiobro",
+  "libraryId": "modern-scoring-strings-expanded-legato",
+  "instrumentId": "violins-ii",
+  "productVersion": "1.0",
+  "completeness": "partial",
+  "scope": "Library-wide manual defaults, remappable and dependent on articulation/mode; section patches were not independently tested. CC48–60 are reserved. The manual table repeats core-library references to shorts, runs and ostinatos; those functions are not assumed to be available in this legato expansion. No factory note map established.",
+  "source": {
+    "title": "Modern Scoring Strings Expanded Legato User Manual v1.0 (third-party copy)",
+    "location": "https://www.scribd.com/document/619025727/Modern-Scoring-Strings-Expanded-Legato-Manual",
+    "access": "Public third-party copy",
+    "pages": "Manual page 11"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics",
+      "sourcePage": 11,
+      "notes": "Controls recorded dynamic layers and their volume; behavior depends on Dynamics mode."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 2
+      },
+      "parameter": "Non-vibrato to vibrato",
+      "sourcePage": 11,
+      "notes": "NV-Vib manual mode must be enabled."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 3
+      },
+      "parameter": "Detune amount",
+      "sourcePage": 11
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 7
+      },
+      "parameter": "Master volume",
+      "sourcePage": 11
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 9
+      },
+      "parameter": "Articulation fader",
+      "sourcePage": 11,
+      "notes": "Controls the current articulation fader; behavior depends on the selected articulation."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 11
+      },
+      "parameter": "Additional volume",
+      "sourcePage": 11
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 12
+      },
+      "parameter": "Filter cutoff",
+      "sourcePage": 11,
+      "notes": "Performance page filter."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 13
+      },
+      "parameter": "Filter resonance",
+      "sourcePage": 11,
+      "notes": "Performance page filter."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 14
+      },
+      "parameter": "Brightness",
+      "sourcePage": 11,
+      "notes": "Performance page brightness."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 30
+      },
+      "parameter": "Auto Divisi on/off",
+      "sourcePage": 11
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 64
+      },
+      "parameter": "Legato sustain pedal",
+      "sourcePage": 11,
+      "notes": "Holds notes until the next legato transition."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 90
+      },
+      "parameter": "Detune on/off",
+      "sourcePage": 11
+    }
+  ]
+}

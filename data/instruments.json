@@ -1,6 +1,7 @@
 {
   "schemaVersion": 1,
   "instruments": [
+    { "id": "song-bells", "name": "Song Bells", "aliases": ["songbells", "song-bells"], "iconKey": "glock.png" },
     { "id": "flugelhorns-a4", "name": "Flugelhorns a4", "aliases": ["flugelhorns-a4"], "iconKey": "flugelhorn.png" },
     { "id": "mellow-low-brass", "name": "Mellow Low Brass", "aliases": ["mellow-low-brass"], "iconKey": "lbrens.png" },
     { "id": "mellow-brass-ensemble", "name": "Mellow Brass Ensemble", "aliases": ["mellow-brass-ensemble"], "iconKey": "brens.png" },

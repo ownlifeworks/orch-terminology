@@ -1,0 +1,50 @@
+{
+  "vendorId": "audiobro",
+  "libraryId": "modern-scoring-brass",
+  "instrumentId": "alto-trombone",
+  "productVersion": "1.2",
+  "completeness": "partial",
+  "scope": "Library-wide defaults documented on manual pages 16–18; controls are remappable, and individual patches and Intuition Series have not been independently checked. No factory note map established.",
+  "source": {
+    "title": "Modern Scoring Brass User Manual v1.2 (third-party copy)",
+    "location": "https://pdfcoffee.com/modern-scoring-brass-manual1-pdf-free.html",
+    "access": "Public third-party copy",
+    "pages": "Manual pages 16–18"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics",
+      "sourcePage": 16,
+      "notes": "Controls recorded dynamic layers and volume; configurable dynamics modes."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 4
+      },
+      "parameter": "Detune amount",
+      "sourcePage": 18
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 5
+      },
+      "parameter": "Main filter",
+      "sourcePage": 17
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 11
+      },
+      "parameter": "Volume",
+      "sourcePage": 17,
+      "notes": "Independent volume control, not the sampled dynamic."
+    }
+  ]
+}

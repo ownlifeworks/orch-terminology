@@ -1,0 +1,29 @@
+[
+  {
+    "vendorId": "audiobro",
+    "libraryId": "scoring-harp",
+    "instrumentId": "harp",
+    "articulations": [
+      {
+        "articulationId": "natural",
+        "variantIds": []
+      },
+      {
+        "articulationId": "flageolet",
+        "variantIds": []
+      },
+      {
+        "articulationId": "glissando",
+        "variantIds": []
+      },
+      {
+        "articulationId": "tremolo",
+        "variantIds": []
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      }
+    ]
+  }
+]

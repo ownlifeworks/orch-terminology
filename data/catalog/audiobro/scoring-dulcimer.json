@@ -1,0 +1,23 @@
+[
+  {
+    "vendorId": "audiobro",
+    "libraryId": "scoring-dulcimer",
+    "instrumentId": "dulcimer",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": [
+          "muted"
+        ]
+      },
+      {
+        "articulationId": "rolls",
+        "variantIds": []
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      }
+    ]
+  }
+]

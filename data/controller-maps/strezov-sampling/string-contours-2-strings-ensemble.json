@@ -1,0 +1,25 @@
+{
+  "vendorId": "strezov-sampling",
+  "libraryId": "string-contours-2",
+  "instrumentId": "strings-ensemble",
+  "productVersion": "manual (version unspecified)",
+  "completeness": "partial",
+  "scope": "Manufacturer-described interface for contour patches; individual presets and installed version were not independently tested. Assignments may be changed.",
+  "source": {
+    "title": "Strezov Sampling String Contours 2 User Manual",
+    "location": "https://www.strezov-sampling.com/data/uploads/products/92/665505b2672a0eb74c6ef77c8e580d51.pdf",
+    "access": "Public manufacturer manual",
+    "pages": "PDF page 4"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamic assignment",
+      "sourcePage": 4,
+      "notes": "The interface defaults the dynamic assignment to CC1; MIDI learn can assign a different CC. Contours contain recorded dynamic movement, so this is not asserted to crossfade independently sampled layers."
+    }
+  ]
+}

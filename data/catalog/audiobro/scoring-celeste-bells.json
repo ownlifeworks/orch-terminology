@@ -1,0 +1,24 @@
+[
+  {
+    "vendorId": "audiobro",
+    "libraryId": "scoring-celeste-bells",
+    "instrumentId": "celeste",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "audiobro",
+    "libraryId": "scoring-celeste-bells",
+    "instrumentId": "song-bells",
+    "articulations": [
+      {
+        "articulationId": "hits",
+        "variantIds": []
+      }
+    ]
+  }
+]
