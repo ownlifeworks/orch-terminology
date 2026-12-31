@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import gzip
 import json
 import sqlite3
 import subprocess
@@ -18,7 +19,7 @@ CANONICAL_ICON_DIR = ROOT / "assets" / "instrument-icons"
 DIST_DB_PATH = DIST_DIR / "orch.db"
 DIST_MANIFEST_PATH = DIST_DIR / "orchdb-manifest.json"
 DIST_ICON_DIR = DIST_DIR / "instrument-icons"
-PUBLIC_DATABASE_URL = "https://ownlifeaudio.com/orchdb/orch.db"
+PUBLIC_DATABASE_URL = "https://ownlifeaudio.com/orchdb/"
 # Embedded plug-in icons only need to cover the on-screen size at 2x; masters stay full size.
 NTD_ENGINE_ICON_SIZE = 240
 EMBEDDED_ICON_PALETTE_COLOURS = 256
@@ -187,13 +188,20 @@ def build_manifest(database_path: Path, manifest_path: Path, database_url: str =
     if not isinstance(source_hashes, dict):
         raise ValueError("orch.db: schema_info.source_hashes must be a JSON object")
 
+    raw = database_path.read_bytes()
+    digest = hashlib.sha256(raw).hexdigest()
+    compressed = gzip.compress(raw, compresslevel=9, mtime=0)
+    compressed_digest = hashlib.sha256(compressed).hexdigest()
+    compressed_path = manifest_path.parent / f"orch-{digest}-{compressed_digest}.db.gz"
+    compressed_path.write_bytes(compressed)
     manifest: dict[str, object] = {
         "formatVersion": 1,
         "dataVersion": data_version,
         "schemaVersion": int(schema_version_text),
         "size": database_path.stat().st_size,
-        "sha256": hashlib.sha256(database_path.read_bytes()).hexdigest(),
-        "url": database_url,
+        "sha256": digest,
+        "url": f"{database_url}orch-{digest}.db",
+        "gzip": {"url": database_url + compressed_path.name, "size": len(compressed), "sha256": compressed_digest},
         "sourceHashes": source_hashes,
     }
     manifest_path.parent.mkdir(parents=True, exist_ok=True)
@@ -235,6 +243,14 @@ def sync_consumers(targets: list[ConsumerTarget]) -> tuple[list[str], list[str]]
             for db_target in target.db_targets:
                 copy_file(DIST_DB_PATH, db_target)
             for manifest_target in target.manifest_targets:
+                manifest = json.loads(DIST_MANIFEST_PATH.read_text(encoding="utf-8"))
+                versioned_target = manifest_target.parent / ("orch-" + str(manifest["sha256"]) + ".db")
+                gzip_target = manifest_target.parent / str(manifest["gzip"]["url"]).rsplit("/", 1)[-1]
+                for source, destination in ((DIST_DB_PATH, versioned_target),
+                                            (DIST_DIR / gzip_target.name, gzip_target)):
+                    if destination.exists() and destination.read_bytes() != source.read_bytes():
+                        raise OSError(f"Refusing to overwrite immutable artifact: {destination}")
+                    copy_file(source, destination)
                 copy_file(DIST_MANIFEST_PATH, manifest_target)
             for icon_target in target.icon_targets:
                 if target.icon_max_size is None:

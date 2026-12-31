@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import hashlib
+import gzip
 import json
 from pathlib import Path
 import sqlite3
@@ -38,7 +39,11 @@ class DistributionManifestTests(unittest.TestCase):
             self.assertEqual(manifest["schemaVersion"], int(schema_info["schema_version"]))
             self.assertEqual(manifest["size"], database_path.stat().st_size)
             self.assertEqual(manifest["sha256"], hashlib.sha256(database_path.read_bytes()).hexdigest())
-            self.assertEqual(manifest["url"], PUBLIC_DATABASE_URL)
+            self.assertEqual(manifest["url"], PUBLIC_DATABASE_URL + "orch-" + manifest["sha256"] + ".db")
+            compressed = (output_dir / manifest["gzip"]["url"].rsplit("/", 1)[-1]).read_bytes()
+            self.assertEqual(len(compressed), manifest["gzip"]["size"])
+            self.assertEqual(hashlib.sha256(compressed).hexdigest(), manifest["gzip"]["sha256"])
+            self.assertEqual(gzip.decompress(compressed), database_path.read_bytes())
             self.assertEqual(manifest["sourceHashes"], json.loads(schema_info["source_hashes"]))
 
 
