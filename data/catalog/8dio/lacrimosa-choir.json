@@ -1,0 +1,107 @@
+[
+  {
+    "vendorId": "8dio",
+    "libraryId": "lacrimosa-choir",
+    "instrumentId": "mixed-choir",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "arc",
+        "variantIds": []
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": []
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "8dio",
+    "libraryId": "lacrimosa-choir",
+    "instrumentId": "mens-choir",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "arc",
+        "variantIds": []
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": []
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "8dio",
+    "libraryId": "lacrimosa-choir",
+    "instrumentId": "womens-choir",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "arc",
+        "variantIds": []
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": []
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      }
+    ]
+  }
+]

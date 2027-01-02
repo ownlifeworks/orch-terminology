@@ -55,6 +55,8 @@
     { "id": "orchestral-strings", "name": "Orchestral Strings", "vendorId": "sonokinetic", "weblink": "https://www.sonokinetic.net/products/classical/orchestral-strings/", "aliases": ["orst"] },
     { "id": "studio-woodwinds", "name": "Studio Woodwinds", "vendorId": "spitfire-audio", "weblink": "https://www.spitfireaudio.com/products/spitfire-studio-woodwinds-professional", "aliases": ["studiowoodwinds"] },
     { "id": "cinematic-studio-solo-strings", "name": "Cinematic Studio Solo Strings", "vendorId": "cinematic-studio-series", "weblink": "https://cinematicstudioseries.com/solo-strings/", "aliases": ["csss"] },
+    { "id": "aetheria-choir", "name": "Aetheria Choir", "vendorId": "8dio", "weblink": "https://8dio.com/products/aetheria", "aliases": ["aetheria", "destiny-choir"] },
+    { "id": "lacrimosa-choir", "name": "Lacrimosa Choir", "vendorId": "8dio", "weblink": "https://8dio.com/products/lacrimosa-epic-choir", "aliases": ["lacrimosa"] },
     { "id": "century-strings-normale", "name": "Century Strings Normale", "vendorId": "8dio", "weblink": "https://8dio.com/products/century-strings-series", "aliases": ["csnorm"] },
     { "id": "century-strings-sordino", "name": "Century Strings Sordino", "vendorId": "8dio", "weblink": "https://8dio.com/products/century-strings-series", "aliases": ["cssord"] },
     { "id": "century-ostinato-strings-i", "name": "Century Ostinato Strings I", "vendorId": "8dio", "weblink": "https://8dio.com/products/century-ostinato-strings", "aliases": ["csost1"] },

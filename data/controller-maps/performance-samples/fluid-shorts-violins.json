@@ -1,0 +1,25 @@
+{
+  "vendorId": "performance-samples",
+  "libraryId": "fluid-shorts",
+  "instrumentId": "violins",
+  "productVersion": "1.1",
+  "completeness": "partial",
+  "scope": "Documented product-level behavior; patch availability and assignments may differ. Individual presets and installed version were not independently tested.",
+  "source": {
+    "title": "Performance Samples Fluid Shorts product manual and changelog",
+    "location": "https://www.performancesamples.com/fluidshorts/",
+    "access": "Public product documentation",
+    "pages": "Single web page"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Ambience / decay",
+      "sourcePage": 1,
+      "notes": "CC1/mod wheel controls ambience and decay. Added in v1.1; do not assume this assignment for v1.0 or confuse it with dynamic-layer control."
+    }
+  ]
+}

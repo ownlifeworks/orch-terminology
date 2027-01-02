@@ -1,0 +1,25 @@
+{
+  "vendorId": "performance-samples",
+  "libraryId": "angry-woodwinds-pro",
+  "instrumentId": "clarinet",
+  "productVersion": "unspecified",
+  "completeness": "partial",
+  "scope": "Documented product-level behavior; patch availability and assignments may differ. Individual presets and installed version were not independently tested.",
+  "source": {
+    "title": "Performance Samples Angry Woodwinds Pro product manual",
+    "location": "https://www.performancesamples.com/angrywoodwindspro/",
+    "access": "Public product documentation",
+    "pages": "Single web page"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics (EQ modeled)",
+      "sourcePage": 1,
+      "notes": "One loud recorded dynamic (ff–fff); CC1/mod wheel shapes dynamics with EQ modeling, not recorded dynamic-layer crossfading."
+    }
+  ]
+}

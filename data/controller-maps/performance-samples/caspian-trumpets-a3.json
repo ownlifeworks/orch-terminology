@@ -1,0 +1,25 @@
+{
+  "vendorId": "performance-samples",
+  "libraryId": "caspian",
+  "instrumentId": "trumpets-a3",
+  "productVersion": "unspecified",
+  "completeness": "partial",
+  "scope": "Documented product-level behavior; patch availability and assignments may differ. Individual presets and installed version were not independently tested.",
+  "source": {
+    "title": "Epicomposer Performance Samples Caspian review",
+    "location": "https://epicomposer.com/performance-samples-caspian-review/",
+    "access": "Public hands-on review",
+    "pages": "Single web page"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics",
+      "sourcePage": 1,
+      "notes": "CC1/mod wheel controls the dynamics by default and can be reassigned. The manufacturer notes initial sustain/release levels can be aligned by moving CC1."
+    }
+  ]
+}

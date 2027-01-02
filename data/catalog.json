@@ -1,6 +1,136 @@
 [
   {
     "vendorId": "8dio",
+    "libraryId": "aetheria-choir",
+    "instrumentId": "mens-choir",
+    "articulations": [
+      {
+        "articulationId": "arc",
+        "variantIds": [
+          "aah",
+          "eeh",
+          "eh",
+          "mmh",
+          "oh"
+        ]
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "aah",
+          "eh",
+          "mmh",
+          "oh"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "aah",
+          "eeh",
+          "eh",
+          "oh"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "aah",
+          "eeh",
+          "eh",
+          "oh"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "aah",
+          "eeh",
+          "eh",
+          "mmh",
+          "oh"
+        ]
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": [
+          "fast",
+          "slow"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "8dio",
+    "libraryId": "aetheria-choir",
+    "instrumentId": "womens-choir",
+    "articulations": [
+      {
+        "articulationId": "arc",
+        "variantIds": [
+          "aah",
+          "eeh",
+          "eh",
+          "mmh",
+          "oh"
+        ]
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "aah",
+          "eh",
+          "mmh",
+          "oh"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "aah",
+          "eeh",
+          "eh",
+          "oh"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "aah",
+          "eeh",
+          "eh",
+          "oh"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "aah",
+          "eeh",
+          "eh",
+          "mmh",
+          "oh"
+        ]
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": [
+          "fast",
+          "slow"
+        ]
+      }
+    ]
+  },
+  {
+    "vendorId": "8dio",
     "libraryId": "anthology-strings",
     "instrumentId": "basses",
     "articulations": [
@@ -4567,6 +4697,111 @@
             "notes": "Controls the overall speed and/or offset of the sound."
           }
         ]
+      }
+    ]
+  },
+  {
+    "vendorId": "8dio",
+    "libraryId": "lacrimosa-choir",
+    "instrumentId": "mens-choir",
+    "articulations": [
+      {
+        "articulationId": "arc",
+        "variantIds": []
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "8dio",
+    "libraryId": "lacrimosa-choir",
+    "instrumentId": "mixed-choir",
+    "articulations": [
+      {
+        "articulationId": "arc",
+        "variantIds": []
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "8dio",
+    "libraryId": "lacrimosa-choir",
+    "instrumentId": "womens-choir",
+    "articulations": [
+      {
+        "articulationId": "arc",
+        "variantIds": []
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      },
+      {
+        "articulationId": "legato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": []
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": []
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": []
       }
     ]
   },
@@ -57373,6 +57608,30 @@
         "articulationId": "performance",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Manufacturer-described performance patch control; installed version and individual patches have not been independently tested.",
+        "source": {
+          "title": "Performance Samples Angry Brass Pro Ensembles product manual",
+          "location": "https://www.performancesamples.com/angrybrasspro-ensembles/",
+          "access": "Public manufacturer product manual",
+          "pages": "Single web page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics (EQ modeled)",
+            "sourcePage": 1,
+            "notes": "One loud recorded dynamic (ff–fff); CC1/mod wheel shapes dynamics using EQ modeling rather than crossfading independently recorded dynamic layers."
+          }
+        ]
+      }
     ]
   },
   {
@@ -57384,6 +57643,30 @@
         "articulationId": "performance",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Manufacturer-described performance patch control; installed version and individual patches have not been independently tested.",
+        "source": {
+          "title": "Performance Samples Angry Brass Pro Ensembles product manual",
+          "location": "https://www.performancesamples.com/angrybrasspro-ensembles/",
+          "access": "Public manufacturer product manual",
+          "pages": "Single web page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics (EQ modeled)",
+            "sourcePage": 1,
+            "notes": "One loud recorded dynamic (ff–fff); CC1/mod wheel shapes dynamics using EQ modeling rather than crossfading independently recorded dynamic layers."
+          }
+        ]
+      }
     ]
   },
   {
@@ -57394,6 +57677,30 @@
       {
         "articulationId": "performance",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Manufacturer-described performance patch control; installed version and individual patches have not been independently tested.",
+        "source": {
+          "title": "Performance Samples Angry Brass Pro Ensembles product manual",
+          "location": "https://www.performancesamples.com/angrybrasspro-ensembles/",
+          "access": "Public manufacturer product manual",
+          "pages": "Single web page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics (EQ modeled)",
+            "sourcePage": 1,
+            "notes": "One loud recorded dynamic (ff–fff); CC1/mod wheel shapes dynamics using EQ modeling rather than crossfading independently recorded dynamic layers."
+          }
+        ]
       }
     ]
   },
@@ -57406,6 +57713,30 @@
         "articulationId": "performance",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Manufacturer-described performance patch control; installed version and individual patches have not been independently tested.",
+        "source": {
+          "title": "Performance Samples Angry Brass Pro Soloists product manual",
+          "location": "https://www.performancesamples.com/angrybrasspro-soloists/",
+          "access": "Public manufacturer product manual",
+          "pages": "Single web page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics (EQ modeled)",
+            "sourcePage": 1,
+            "notes": "One loud recorded dynamic (ff–fff); CC1/mod wheel shapes dynamics using EQ modeling rather than crossfading independently recorded dynamic layers."
+          }
+        ]
+      }
     ]
   },
   {
@@ -57416,6 +57747,30 @@
       {
         "articulationId": "performance",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Manufacturer-described performance patch control; installed version and individual patches have not been independently tested.",
+        "source": {
+          "title": "Performance Samples Angry Brass Pro Soloists product manual",
+          "location": "https://www.performancesamples.com/angrybrasspro-soloists/",
+          "access": "Public manufacturer product manual",
+          "pages": "Single web page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics (EQ modeled)",
+            "sourcePage": 1,
+            "notes": "One loud recorded dynamic (ff–fff); CC1/mod wheel shapes dynamics using EQ modeling rather than crossfading independently recorded dynamic layers."
+          }
+        ]
       }
     ]
   },
@@ -57428,6 +57783,30 @@
         "articulationId": "performance",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Manufacturer-described performance patch control; installed version and individual patches have not been independently tested.",
+        "source": {
+          "title": "Performance Samples Angry Brass Pro Soloists product manual",
+          "location": "https://www.performancesamples.com/angrybrasspro-soloists/",
+          "access": "Public manufacturer product manual",
+          "pages": "Single web page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics (EQ modeled)",
+            "sourcePage": 1,
+            "notes": "One loud recorded dynamic (ff–fff); CC1/mod wheel shapes dynamics using EQ modeling rather than crossfading independently recorded dynamic layers."
+          }
+        ]
+      }
     ]
   },
   {
@@ -57438,6 +57817,30 @@
       {
         "articulationId": "performance",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Manufacturer-described performance patch control; installed version and individual patches have not been independently tested.",
+        "source": {
+          "title": "Performance Samples Angry Brass Pro Soloists product manual",
+          "location": "https://www.performancesamples.com/angrybrasspro-soloists/",
+          "access": "Public manufacturer product manual",
+          "pages": "Single web page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics (EQ modeled)",
+            "sourcePage": 1,
+            "notes": "One loud recorded dynamic (ff–fff); CC1/mod wheel shapes dynamics using EQ modeling rather than crossfading independently recorded dynamic layers."
+          }
+        ]
       }
     ]
   },
@@ -57450,6 +57853,30 @@
         "articulationId": "performance",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Documented product-level behavior; patch availability and assignments may differ. Individual presets and installed version were not independently tested.",
+        "source": {
+          "title": "Performance Samples Angry Woodwinds Pro product manual",
+          "location": "https://www.performancesamples.com/angrywoodwindspro/",
+          "access": "Public product documentation",
+          "pages": "Single web page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics (EQ modeled)",
+            "sourcePage": 1,
+            "notes": "One loud recorded dynamic (ff–fff); CC1/mod wheel shapes dynamics with EQ modeling, not recorded dynamic-layer crossfading."
+          }
+        ]
+      }
     ]
   },
   {
@@ -57460,6 +57887,30 @@
       {
         "articulationId": "performance",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Documented product-level behavior; patch availability and assignments may differ. Individual presets and installed version were not independently tested.",
+        "source": {
+          "title": "Performance Samples Angry Woodwinds Pro product manual",
+          "location": "https://www.performancesamples.com/angrywoodwindspro/",
+          "access": "Public product documentation",
+          "pages": "Single web page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics (EQ modeled)",
+            "sourcePage": 1,
+            "notes": "One loud recorded dynamic (ff–fff); CC1/mod wheel shapes dynamics with EQ modeling, not recorded dynamic-layer crossfading."
+          }
+        ]
       }
     ]
   },
@@ -57472,6 +57923,30 @@
         "articulationId": "performance",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Documented product-level behavior; patch availability and assignments may differ. Individual presets and installed version were not independently tested.",
+        "source": {
+          "title": "Performance Samples Angry Woodwinds Pro product manual",
+          "location": "https://www.performancesamples.com/angrywoodwindspro/",
+          "access": "Public product documentation",
+          "pages": "Single web page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics (EQ modeled)",
+            "sourcePage": 1,
+            "notes": "One loud recorded dynamic (ff–fff); CC1/mod wheel shapes dynamics with EQ modeling, not recorded dynamic-layer crossfading."
+          }
+        ]
+      }
     ]
   },
   {
@@ -57482,6 +57957,30 @@
       {
         "articulationId": "performance",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Documented product-level behavior; patch availability and assignments may differ. Individual presets and installed version were not independently tested.",
+        "source": {
+          "title": "Performance Samples Angry Woodwinds Pro product manual",
+          "location": "https://www.performancesamples.com/angrywoodwindspro/",
+          "access": "Public product documentation",
+          "pages": "Single web page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics (EQ modeled)",
+            "sourcePage": 1,
+            "notes": "One loud recorded dynamic (ff–fff); CC1/mod wheel shapes dynamics with EQ modeling, not recorded dynamic-layer crossfading."
+          }
+        ]
       }
     ]
   },
@@ -57494,6 +57993,30 @@
         "articulationId": "performance",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Documented product-level behavior; patch availability and assignments may differ. Individual presets and installed version were not independently tested.",
+        "source": {
+          "title": "Performance Samples Angry Woodwinds Pro product manual",
+          "location": "https://www.performancesamples.com/angrywoodwindspro/",
+          "access": "Public product documentation",
+          "pages": "Single web page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics (EQ modeled)",
+            "sourcePage": 1,
+            "notes": "One loud recorded dynamic (ff–fff); CC1/mod wheel shapes dynamics with EQ modeling, not recorded dynamic-layer crossfading."
+          }
+        ]
+      }
     ]
   },
   {
@@ -57504,6 +58027,30 @@
       {
         "articulationId": "sustains",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Documented product-level behavior; patch availability and assignments may differ. Individual presets and installed version were not independently tested.",
+        "source": {
+          "title": "Epicomposer Performance Samples Caspian review",
+          "location": "https://epicomposer.com/performance-samples-caspian-review/",
+          "access": "Public hands-on review",
+          "pages": "Single web page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 1,
+            "notes": "CC1/mod wheel controls the dynamics by default and can be reassigned. The manufacturer notes initial sustain/release levels can be aligned by moving CC1."
+          }
+        ]
       }
     ]
   },
@@ -57516,6 +58063,30 @@
         "articulationId": "sustains",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Documented product-level behavior; patch availability and assignments may differ. Individual presets and installed version were not independently tested.",
+        "source": {
+          "title": "Epicomposer Performance Samples Caspian review",
+          "location": "https://epicomposer.com/performance-samples-caspian-review/",
+          "access": "Public hands-on review",
+          "pages": "Single web page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 1,
+            "notes": "CC1/mod wheel controls the dynamics by default and can be reassigned. The manufacturer notes initial sustain/release levels can be aligned by moving CC1."
+          }
+        ]
+      }
     ]
   },
   {
@@ -57526,6 +58097,30 @@
       {
         "articulationId": "sustains",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Documented product-level behavior; patch availability and assignments may differ. Individual presets and installed version were not independently tested.",
+        "source": {
+          "title": "Epicomposer Performance Samples Caspian review",
+          "location": "https://epicomposer.com/performance-samples-caspian-review/",
+          "access": "Public hands-on review",
+          "pages": "Single web page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 1,
+            "notes": "CC1/mod wheel controls the dynamics by default and can be reassigned. The manufacturer notes initial sustain/release levels can be aligned by moving CC1."
+          }
+        ]
       }
     ]
   },
@@ -57539,6 +58134,30 @@
         "variantIds": [
           "tight",
           "ultra-tight"
+        ]
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.1",
+        "completeness": "partial",
+        "scope": "Documented product-level behavior; patch availability and assignments may differ. Individual presets and installed version were not independently tested.",
+        "source": {
+          "title": "Performance Samples Fluid Shorts product manual and changelog",
+          "location": "https://www.performancesamples.com/fluidshorts/",
+          "access": "Public product documentation",
+          "pages": "Single web page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Ambience / decay",
+            "sourcePage": 1,
+            "notes": "CC1/mod wheel controls ambience and decay. Added in v1.1; do not assume this assignment for v1.0 or confuse it with dynamic-layer control."
+          }
         ]
       }
     ]
@@ -57555,6 +58174,30 @@
           "ultra-tight"
         ]
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.1",
+        "completeness": "partial",
+        "scope": "Documented product-level behavior; patch availability and assignments may differ. Individual presets and installed version were not independently tested.",
+        "source": {
+          "title": "Performance Samples Fluid Shorts product manual and changelog",
+          "location": "https://www.performancesamples.com/fluidshorts/",
+          "access": "Public product documentation",
+          "pages": "Single web page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Ambience / decay",
+            "sourcePage": 1,
+            "notes": "CC1/mod wheel controls ambience and decay. Added in v1.1; do not assume this assignment for v1.0 or confuse it with dynamic-layer control."
+          }
+        ]
+      }
     ]
   },
   {
@@ -57569,6 +58212,30 @@
           "ultra-tight"
         ]
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.1",
+        "completeness": "partial",
+        "scope": "Documented product-level behavior; patch availability and assignments may differ. Individual presets and installed version were not independently tested.",
+        "source": {
+          "title": "Performance Samples Fluid Shorts product manual and changelog",
+          "location": "https://www.performancesamples.com/fluidshorts/",
+          "access": "Public product documentation",
+          "pages": "Single web page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Ambience / decay",
+            "sourcePage": 1,
+            "notes": "CC1/mod wheel controls ambience and decay. Added in v1.1; do not assume this assignment for v1.0 or confuse it with dynamic-layer control."
+          }
+        ]
+      }
     ]
   },
   {
@@ -57581,6 +58248,30 @@
         "variantIds": [
           "tight",
           "ultra-tight"
+        ]
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.1",
+        "completeness": "partial",
+        "scope": "Documented product-level behavior; patch availability and assignments may differ. Individual presets and installed version were not independently tested.",
+        "source": {
+          "title": "Performance Samples Fluid Shorts product manual and changelog",
+          "location": "https://www.performancesamples.com/fluidshorts/",
+          "access": "Public product documentation",
+          "pages": "Single web page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Ambience / decay",
+            "sourcePage": 1,
+            "notes": "CC1/mod wheel controls ambience and decay. Added in v1.1; do not assume this assignment for v1.0 or confuse it with dynamic-layer control."
+          }
         ]
       }
     ]
@@ -57765,6 +58456,38 @@
         "articulationId": "syllables",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Manufacturer-described performance patch behavior; mode and configuration matter. Installed versions and individual presets have not been independently tested. The manufacturer states the sustain pedal does not sustain notes.",
+        "source": {
+          "title": "Performance Samples Oceania product manual",
+          "location": "https://www.performancesamples.com/oceania/",
+          "access": "Public manufacturer product manual",
+          "pages": "Single web page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 64
+            },
+            "parameter": "Select -s release",
+            "sourcePage": 1,
+            "notes": "In sustain-pedal release mode, holding the pedal during note release selects the -s ending. In velocity mode, note velocity selects the release instead. Sustain pedal is understood as standard MIDI CC64; the manual does not number it."
+          },
+          {
+            "input": {
+              "type": "pitchBend"
+            },
+            "parameter": "Release length",
+            "sourcePage": 1,
+            "notes": "Pitch wheel up lengthens releases; down shortens them."
+          }
+        ]
+      }
     ]
   },
   {
@@ -57783,6 +58506,38 @@
       {
         "articulationId": "syllables",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Manufacturer-described performance patch behavior; mode and configuration matter. Installed versions and individual presets have not been independently tested. The manufacturer states the sustain pedal does not sustain notes.",
+        "source": {
+          "title": "Performance Samples Oceania product manual",
+          "location": "https://www.performancesamples.com/oceania/",
+          "access": "Public manufacturer product manual",
+          "pages": "Single web page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 64
+            },
+            "parameter": "Select -s release",
+            "sourcePage": 1,
+            "notes": "In sustain-pedal release mode, holding the pedal during note release selects the -s ending. In velocity mode, note velocity selects the release instead. Sustain pedal is understood as standard MIDI CC64; the manual does not number it."
+          },
+          {
+            "input": {
+              "type": "pitchBend"
+            },
+            "parameter": "Release length",
+            "sourcePage": 1,
+            "notes": "Pitch wheel up lengthens releases; down shortens them."
+          }
+        ]
       }
     ]
   },
@@ -57803,6 +58558,30 @@
         "articulationId": "syllables",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Manufacturer-described performance patch behavior; mode and configuration matter. Installed versions and individual presets have not been independently tested.",
+        "source": {
+          "title": "Performance Samples Oceania II product manual",
+          "location": "https://www.performancesamples.com/oceaniaii/",
+          "access": "Public manufacturer product manual",
+          "pages": "Single web page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 64
+            },
+            "parameter": "Select -s release",
+            "sourcePage": 1,
+            "notes": "In sustain-pedal release mode, holding the pedal during note release selects the -s ending. In velocity mode, note velocity selects the release instead. Sustain pedal is understood as standard MIDI CC64; the manual does not number it."
+          }
+        ]
+      }
     ]
   },
   {
@@ -57821,6 +58600,30 @@
       {
         "articulationId": "syllables",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "unspecified",
+        "completeness": "partial",
+        "scope": "Manufacturer-described performance patch behavior; mode and configuration matter. Installed versions and individual presets have not been independently tested.",
+        "source": {
+          "title": "Performance Samples Oceania II product manual",
+          "location": "https://www.performancesamples.com/oceaniaii/",
+          "access": "Public manufacturer product manual",
+          "pages": "Single web page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 64
+            },
+            "parameter": "Select -s release",
+            "sourcePage": 1,
+            "notes": "In sustain-pedal release mode, holding the pedal during note release selects the -s ending. In velocity mode, note velocity selects the release instead. Sustain pedal is understood as standard MIDI CC64; the manual does not number it."
+          }
+        ]
       }
     ]
   },
@@ -116045,6 +116848,66 @@
         "articulationId": "tremolo",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.1 update",
+        "completeness": "partial",
+        "scope": "Documented version 1.1 controls for applicable standard orchestral section and ensemble patches; availability and pedal behavior depend on patch. Individual patches and installed version have not been independently tested.",
+        "source": {
+          "title": "Strezov Sampling Afflatus Chapter I Strings Instrument Update 1.1",
+          "location": "https://www.strezov-sampling.com/learn/articles/stories/afflatus-v1-1",
+          "access": "Public manufacturer update documentation",
+          "pages": "Single web page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 1,
+            "notes": "Sustain/legato patches: mod wheel controls dynamics and remains active even when an additional controller is learned."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "Close microphone volume",
+            "sourcePage": 1,
+            "notes": "Version 1.1 update default for standard orchestral microphone assignments; PADS use these numbers for different channels."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 23
+            },
+            "parameter": "Decca microphone volume",
+            "sourcePage": 1,
+            "notes": "Version 1.1 update default for standard orchestral microphone assignments; PADS use these numbers for different channels."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 24
+            },
+            "parameter": "Hall microphone volume",
+            "sourcePage": 1,
+            "notes": "Version 1.1 update default for standard orchestral microphone assignments; PADS use these numbers for different channels."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 64
+            },
+            "parameter": "Divisi / sustained notes",
+            "sourcePage": 1,
+            "notes": "On sustain/legato patches with divisi, CC64 defaults to Divisi. Without divisi it defaults to Sustained Notes. Some special patches use it differently; assignments may be changed."
+          }
+        ]
+      }
     ]
   },
   {
@@ -116106,6 +116969,66 @@
       {
         "articulationId": "trills",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.1 update",
+        "completeness": "partial",
+        "scope": "Documented version 1.1 controls for applicable standard orchestral section and ensemble patches; availability and pedal behavior depend on patch. Individual patches and installed version have not been independently tested.",
+        "source": {
+          "title": "Strezov Sampling Afflatus Chapter I Strings Instrument Update 1.1",
+          "location": "https://www.strezov-sampling.com/learn/articles/stories/afflatus-v1-1",
+          "access": "Public manufacturer update documentation",
+          "pages": "Single web page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 1,
+            "notes": "Sustain/legato patches: mod wheel controls dynamics and remains active even when an additional controller is learned."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "Close microphone volume",
+            "sourcePage": 1,
+            "notes": "Version 1.1 update default for standard orchestral microphone assignments; PADS use these numbers for different channels."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 23
+            },
+            "parameter": "Decca microphone volume",
+            "sourcePage": 1,
+            "notes": "Version 1.1 update default for standard orchestral microphone assignments; PADS use these numbers for different channels."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 24
+            },
+            "parameter": "Hall microphone volume",
+            "sourcePage": 1,
+            "notes": "Version 1.1 update default for standard orchestral microphone assignments; PADS use these numbers for different channels."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 64
+            },
+            "parameter": "Divisi / sustained notes",
+            "sourcePage": 1,
+            "notes": "On sustain/legato patches with divisi, CC64 defaults to Divisi. Without divisi it defaults to Sustained Notes. Some special patches use it differently; assignments may be changed."
+          }
+        ]
       }
     ]
   },
@@ -116206,6 +117129,66 @@
         "articulationId": "tremolo",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.1 update",
+        "completeness": "partial",
+        "scope": "Documented version 1.1 controls for applicable standard orchestral section and ensemble patches; availability and pedal behavior depend on patch. Individual patches and installed version have not been independently tested.",
+        "source": {
+          "title": "Strezov Sampling Afflatus Chapter I Strings Instrument Update 1.1",
+          "location": "https://www.strezov-sampling.com/learn/articles/stories/afflatus-v1-1",
+          "access": "Public manufacturer update documentation",
+          "pages": "Single web page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 1,
+            "notes": "Sustain/legato patches: mod wheel controls dynamics and remains active even when an additional controller is learned."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "Close microphone volume",
+            "sourcePage": 1,
+            "notes": "Version 1.1 update default for standard orchestral microphone assignments; PADS use these numbers for different channels."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 23
+            },
+            "parameter": "Decca microphone volume",
+            "sourcePage": 1,
+            "notes": "Version 1.1 update default for standard orchestral microphone assignments; PADS use these numbers for different channels."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 24
+            },
+            "parameter": "Hall microphone volume",
+            "sourcePage": 1,
+            "notes": "Version 1.1 update default for standard orchestral microphone assignments; PADS use these numbers for different channels."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 64
+            },
+            "parameter": "Divisi / sustained notes",
+            "sourcePage": 1,
+            "notes": "On sustain/legato patches with divisi, CC64 defaults to Divisi. Without divisi it defaults to Sustained Notes. Some special patches use it differently; assignments may be changed."
+          }
+        ]
+      }
     ]
   },
   {
@@ -116248,6 +117231,66 @@
       {
         "articulationId": "trills",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.1 update",
+        "completeness": "partial",
+        "scope": "Documented version 1.1 controls for applicable standard orchestral section and ensemble patches; availability and pedal behavior depend on patch. Individual patches and installed version have not been independently tested.",
+        "source": {
+          "title": "Strezov Sampling Afflatus Chapter I Strings Instrument Update 1.1",
+          "location": "https://www.strezov-sampling.com/learn/articles/stories/afflatus-v1-1",
+          "access": "Public manufacturer update documentation",
+          "pages": "Single web page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 1,
+            "notes": "Sustain/legato patches: mod wheel controls dynamics and remains active even when an additional controller is learned."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "Close microphone volume",
+            "sourcePage": 1,
+            "notes": "Version 1.1 update default for standard orchestral microphone assignments; PADS use these numbers for different channels."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 23
+            },
+            "parameter": "Decca microphone volume",
+            "sourcePage": 1,
+            "notes": "Version 1.1 update default for standard orchestral microphone assignments; PADS use these numbers for different channels."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 24
+            },
+            "parameter": "Hall microphone volume",
+            "sourcePage": 1,
+            "notes": "Version 1.1 update default for standard orchestral microphone assignments; PADS use these numbers for different channels."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 64
+            },
+            "parameter": "Divisi / sustained notes",
+            "sourcePage": 1,
+            "notes": "On sustain/legato patches with divisi, CC64 defaults to Divisi. Without divisi it defaults to Sustained Notes. Some special patches use it differently; assignments may be changed."
+          }
+        ]
       }
     ]
   },
@@ -116311,6 +117354,66 @@
         "articulationId": "trills",
         "variantIds": []
       }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.1 update",
+        "completeness": "partial",
+        "scope": "Documented version 1.1 controls for applicable standard orchestral section and ensemble patches; availability and pedal behavior depend on patch. Individual patches and installed version have not been independently tested.",
+        "source": {
+          "title": "Strezov Sampling Afflatus Chapter I Strings Instrument Update 1.1",
+          "location": "https://www.strezov-sampling.com/learn/articles/stories/afflatus-v1-1",
+          "access": "Public manufacturer update documentation",
+          "pages": "Single web page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 1,
+            "notes": "Sustain/legato patches: mod wheel controls dynamics and remains active even when an additional controller is learned."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "Close microphone volume",
+            "sourcePage": 1,
+            "notes": "Version 1.1 update default for standard orchestral microphone assignments; PADS use these numbers for different channels."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 23
+            },
+            "parameter": "Decca microphone volume",
+            "sourcePage": 1,
+            "notes": "Version 1.1 update default for standard orchestral microphone assignments; PADS use these numbers for different channels."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 24
+            },
+            "parameter": "Hall microphone volume",
+            "sourcePage": 1,
+            "notes": "Version 1.1 update default for standard orchestral microphone assignments; PADS use these numbers for different channels."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 64
+            },
+            "parameter": "Divisi / sustained notes",
+            "sourcePage": 1,
+            "notes": "On sustain/legato patches with divisi, CC64 defaults to Divisi. Without divisi it defaults to Sustained Notes. Some special patches use it differently; assignments may be changed."
+          }
+        ]
+      }
     ]
   },
   {
@@ -116372,6 +117475,66 @@
       {
         "articulationId": "trills",
         "variantIds": []
+      }
+    ],
+    "controllerMaps": [
+      {
+        "productVersion": "1.1 update",
+        "completeness": "partial",
+        "scope": "Documented version 1.1 controls for applicable standard orchestral section and ensemble patches; availability and pedal behavior depend on patch. Individual patches and installed version have not been independently tested.",
+        "source": {
+          "title": "Strezov Sampling Afflatus Chapter I Strings Instrument Update 1.1",
+          "location": "https://www.strezov-sampling.com/learn/articles/stories/afflatus-v1-1",
+          "access": "Public manufacturer update documentation",
+          "pages": "Single web page"
+        },
+        "mappings": [
+          {
+            "input": {
+              "type": "cc",
+              "number": 1
+            },
+            "parameter": "Dynamics",
+            "sourcePage": 1,
+            "notes": "Sustain/legato patches: mod wheel controls dynamics and remains active even when an additional controller is learned."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 22
+            },
+            "parameter": "Close microphone volume",
+            "sourcePage": 1,
+            "notes": "Version 1.1 update default for standard orchestral microphone assignments; PADS use these numbers for different channels."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 23
+            },
+            "parameter": "Decca microphone volume",
+            "sourcePage": 1,
+            "notes": "Version 1.1 update default for standard orchestral microphone assignments; PADS use these numbers for different channels."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 24
+            },
+            "parameter": "Hall microphone volume",
+            "sourcePage": 1,
+            "notes": "Version 1.1 update default for standard orchestral microphone assignments; PADS use these numbers for different channels."
+          },
+          {
+            "input": {
+              "type": "cc",
+              "number": 64
+            },
+            "parameter": "Divisi / sustained notes",
+            "sourcePage": 1,
+            "notes": "On sustain/legato patches with divisi, CC64 defaults to Divisi. Without divisi it defaults to Sustained Notes. Some special patches use it differently; assignments may be changed."
+          }
+        ]
       }
     ]
   },

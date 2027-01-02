@@ -1,0 +1,5 @@
+# Performance Samples Oceania MIDI research
+
+- [Oceania manual](https://www.performancesamples.com/oceania/): the pitch wheel adjusts release length. In manual sustain-pedal mode, the pedal selects the “-s” release instead of sustaining notes. A [Sound On Sound review](https://www.soundonsound.com/reviews/performance-samples-oceania) says volume defaults to CC1 and is reassignable, but this was not included in the machine map because the available primary manual only describes an assignable Dynamic CC without specifying its default.
+- [Oceania II manual](https://www.performancesamples.com/oceaniaii/): sustain-pedal mode selects “-s” release when the pedal is held during note release; velocity mode instead uses 1–99 for normal and 100–127 for “-s”. It describes an assignable Dynamic CC without establishing the default.
+- In both maps CC64 is inferred from the standard sustain-pedal convention; the manuals name the pedal but do not state its numeric controller. The syllable keyswitch block is movable and specific factory note numbers were not established. Product versions and individual installations have not been tested.

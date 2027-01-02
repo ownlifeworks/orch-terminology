@@ -1,0 +1,25 @@
+{
+  "vendorId": "performance-samples",
+  "libraryId": "angry-brass-pro-ensembles",
+  "instrumentId": "trumpets-a3",
+  "productVersion": "unspecified",
+  "completeness": "partial",
+  "scope": "Manufacturer-described performance patch control; installed version and individual patches have not been independently tested.",
+  "source": {
+    "title": "Performance Samples Angry Brass Pro Ensembles product manual",
+    "location": "https://www.performancesamples.com/angrybrasspro-ensembles/",
+    "access": "Public manufacturer product manual",
+    "pages": "Single web page"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics (EQ modeled)",
+      "sourcePage": 1,
+      "notes": "One loud recorded dynamic (ff–fff); CC1/mod wheel shapes dynamics using EQ modeling rather than crossfading independently recorded dynamic layers."
+    }
+  ]
+}

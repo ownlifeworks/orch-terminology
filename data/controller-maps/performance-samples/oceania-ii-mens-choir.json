@@ -1,0 +1,25 @@
+{
+  "vendorId": "performance-samples",
+  "libraryId": "oceania-ii",
+  "instrumentId": "mens-choir",
+  "productVersion": "unspecified",
+  "completeness": "partial",
+  "scope": "Manufacturer-described performance patch behavior; mode and configuration matter. Installed versions and individual presets have not been independently tested.",
+  "source": {
+    "title": "Performance Samples Oceania II product manual",
+    "location": "https://www.performancesamples.com/oceaniaii/",
+    "access": "Public manufacturer product manual",
+    "pages": "Single web page"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 64
+      },
+      "parameter": "Select -s release",
+      "sourcePage": 1,
+      "notes": "In sustain-pedal release mode, holding the pedal during note release selects the -s ending. In velocity mode, note velocity selects the release instead. Sustain pedal is understood as standard MIDI CC64; the manual does not number it."
+    }
+  ]
+}

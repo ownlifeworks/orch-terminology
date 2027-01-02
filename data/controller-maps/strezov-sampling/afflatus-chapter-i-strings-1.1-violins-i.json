@@ -1,0 +1,61 @@
+{
+  "vendorId": "strezov-sampling",
+  "libraryId": "afflatus-chapter-i-strings",
+  "instrumentId": "violins-i",
+  "productVersion": "1.1 update",
+  "completeness": "partial",
+  "scope": "Documented version 1.1 controls for applicable standard orchestral section and ensemble patches; availability and pedal behavior depend on patch. Individual patches and installed version have not been independently tested.",
+  "source": {
+    "title": "Strezov Sampling Afflatus Chapter I Strings Instrument Update 1.1",
+    "location": "https://www.strezov-sampling.com/learn/articles/stories/afflatus-v1-1",
+    "access": "Public manufacturer update documentation",
+    "pages": "Single web page"
+  },
+  "mappings": [
+    {
+      "input": {
+        "type": "cc",
+        "number": 1
+      },
+      "parameter": "Dynamics",
+      "sourcePage": 1,
+      "notes": "Sustain/legato patches: mod wheel controls dynamics and remains active even when an additional controller is learned."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 22
+      },
+      "parameter": "Close microphone volume",
+      "sourcePage": 1,
+      "notes": "Version 1.1 update default for standard orchestral microphone assignments; PADS use these numbers for different channels."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 23
+      },
+      "parameter": "Decca microphone volume",
+      "sourcePage": 1,
+      "notes": "Version 1.1 update default for standard orchestral microphone assignments; PADS use these numbers for different channels."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 24
+      },
+      "parameter": "Hall microphone volume",
+      "sourcePage": 1,
+      "notes": "Version 1.1 update default for standard orchestral microphone assignments; PADS use these numbers for different channels."
+    },
+    {
+      "input": {
+        "type": "cc",
+        "number": 64
+      },
+      "parameter": "Divisi / sustained notes",
+      "sourcePage": 1,
+      "notes": "On sustain/legato patches with divisi, CC64 defaults to Divisi. Without divisi it defaults to Sustained Notes. Some special patches use it differently; assignments may be changed."
+    }
+  ]
+}

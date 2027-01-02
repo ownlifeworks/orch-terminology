@@ -1,0 +1,132 @@
+[
+  {
+    "vendorId": "8dio",
+    "libraryId": "aetheria-choir",
+    "instrumentId": "mens-choir",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "aah",
+          "eh",
+          "oh",
+          "mmh"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "aah",
+          "eeh",
+          "eh",
+          "oh",
+          "mmh"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "aah",
+          "eeh",
+          "eh",
+          "oh"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "aah",
+          "eeh",
+          "eh",
+          "oh"
+        ]
+      },
+      {
+        "articulationId": "arc",
+        "variantIds": [
+          "aah",
+          "eeh",
+          "eh",
+          "oh",
+          "mmh"
+        ]
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": [
+          "slow",
+          "fast"
+        ]
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      }
+    ]
+  },
+  {
+    "vendorId": "8dio",
+    "libraryId": "aetheria-choir",
+    "instrumentId": "womens-choir",
+    "articulations": [
+      {
+        "articulationId": "legato",
+        "variantIds": [
+          "aah",
+          "eh",
+          "oh",
+          "mmh"
+        ]
+      },
+      {
+        "articulationId": "sustains",
+        "variantIds": [
+          "aah",
+          "eeh",
+          "eh",
+          "oh",
+          "mmh"
+        ]
+      },
+      {
+        "articulationId": "staccato",
+        "variantIds": [
+          "aah",
+          "eeh",
+          "eh",
+          "oh"
+        ]
+      },
+      {
+        "articulationId": "marcato",
+        "variantIds": [
+          "aah",
+          "eeh",
+          "eh",
+          "oh"
+        ]
+      },
+      {
+        "articulationId": "arc",
+        "variantIds": [
+          "aah",
+          "eeh",
+          "eh",
+          "oh",
+          "mmh"
+        ]
+      },
+      {
+        "articulationId": "syllables",
+        "variantIds": [
+          "slow",
+          "fast"
+        ]
+      },
+      {
+        "articulationId": "effects",
+        "variantIds": []
+      }
+    ]
+  }
+]
